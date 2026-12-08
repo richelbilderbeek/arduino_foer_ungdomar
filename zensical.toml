@@ -114,6 +114,19 @@ nav = [
   ] },
 ]
 
+# Files that are part of the website, but not in the navigation
+not_in_nav = """
+scripts/build/*.md
+kapitel/x*
+kapitel/framsidor/framsida_*
+kapitel/BlinkSnelheid/README.md
+kapitel/tone/README.md
+reflections/2*
+kapitel/BlinkSnelheid/README.md
+kapitel/Regenboog/README.md
+kapitel/StroomdeeltjeSpelen1/README.md
+"""
+
 [project.theme]
 language = "sv"
 logo = "logo/arduino_community_logo_white_background.png"

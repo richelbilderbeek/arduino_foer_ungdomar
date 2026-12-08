@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # Remove all '\pagebreak',
-# so that they do not show up on the MkDocs website
+# so that they do not show up on the website
 #
 # Usage:
 #
