@@ -128,6 +128,8 @@ kapitel/StroomdeeltjeSpelen1/README.md
 """
 
 [project.theme]
+# Overrides of the theme, e.g. the 404 page
+custom_dir = "overrides"
 language = "sv"
 logo = "logo/arduino_community_logo_white_background.png"
 favicon = "logo/arduino_community_logo_white_background.png"
