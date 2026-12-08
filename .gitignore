@@ -38,5 +38,6 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 
-# Zensical website
-site/
+# Zensical website build output
+/site/
+.cache/
