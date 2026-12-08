@@ -3,7 +3,7 @@
 
 ![Bok 2](framsida_2.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|--------------------------------
 4  |Programmering av en lysdiod
 5  |Anslutning av flera lysdioder

@@ -3,7 +3,7 @@
 
 ![Bok 10: avståndssensor](framsida_10.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-------------------------
 28 |Mätning av en avståndssensor
 29 |Anslutning av en avståndssensor

@@ -1,31 +1,31 @@
-# KY-038 microfon
+# KY-038-mikrofon
 
-Under den här lektionen använder vi en KY-038 microfon.
+Under den här lektionen använder vi en KY-038-mikrofon.
 
-![En KY-038 microfon](ky-038_microfon.png)
+![En KY-038-mikrofon](ky-038_microfon.png)
 
 ## X.1 Uppgift
 
-Bygg up den här kretsen:
+Bygg upp den här kretsen:
 
 ![X.1. Krets](ky-038_microfon_elkrets.png)
 
-Programmerar:
+Programmera:
 
-- en `const` variabel `microfon_stift` på riktigt stift
-- att få värd av potmetern med `analogRead`
-- att skrivar värd av potmetern till Serial Monitor
-- vänta 100 millisecond varje `loop`
+- en `const`-variabel `microfon_stift` med rätt stift
+- att läsa av värdet från mikrofonen med `analogRead`
+- att skriva ut värdet från mikrofonen till Serial Monitor
+- att vänta 100 millisekunder varje `loop`
 
-Kollar på Serial Monitor eller Serial Plotter:
+Kolla i Serial Monitor eller Serial Plotter:
 
 ![Klicka på 'Serial Monitor'](serial_monitor_menu_item.png)
 
-> Serial Monitor är här
+> Så här ser Serial Monitor ut
 
 ![Klicka på 'Serial Plotter'](serial_plotter_menu_item.png)
 
-> Serial Plotter är här
+> Så här ser Serial Plotter ut
 
 \pagebreak
 
@@ -49,33 +49,33 @@ void loop()
 }
 ```
 
-Nadåt ser du en exempel hur Serial Monitor ser ut.
-Dina värd är annorlunda:
+Nedan ser du ett exempel på hur Serial Monitor ser ut.
+Dina värden blir annorlunda:
 
 ![X.2. Serial Monitor](serial_monitor_vaerd.png)
 
-Nadåt ser du en exempel hur Serial Plotter ser ut.
-Din ritning är annorlunda:
+Nedan ser du ett exempel på hur Serial Plotter ser ut.
+Din graf blir annorlunda:
 
 ![X.2. Serial Plotter](serial_plotter_graf.png)
 
 \pagebreak
 
-## X.3 Uppgift: ändra känslan
+## X.3 Uppgift: ändra känsligheten
 
-Vi ska ändra känsligt av KY-038 microfon.
+Vi ska ändra känsligheten på KY-038-mikrofonen.
 
-Det finns en skruv på den KY-038 microfon.
-Hittar en skruvmejsel.
+Det finns en skruv på KY-038-mikrofonen.
+Hämta en skruvmejsel.
 Kör Serial Monitor eller Serial Plotter.
-Vridar skruven till värdet ar typ 512.
-Nu har microfonen en bra känslan!
+Vrid på skruven tills värdet är ungefär 512.
+Nu har mikrofonen en bra känslighet!
 
-## X.4 Uppgifft: är det tyst?
+## X.4 Uppgift: är det tyst?
 
-Nu ska vi reagera på ljudnivå.
+Nu ska vi reagera på ljudnivån.
 
-Andra din kod till följande:
+Ändra din kod till följande:
 
 ```c++
 // ...
@@ -101,10 +101,10 @@ void loop()
 }
 ```
 
-Ändra numret `512`, så att microfon mäter bra om det är tyst eller inte.
+Ändra talet `512` så att mikrofonen märker om det är tyst eller inte.
 
 
-## Ansluter LED
+## Ansluta en lysdiod
 
 ```
 const int microfon_stift = A0;
@@ -133,7 +133,7 @@ void loop()
 }
 ```
 
-## Ansluter LEDs
+## Ansluta lysdioder
 
 
 ```
@@ -172,7 +172,7 @@ void loop()
 }
 ```
 
-## Ansluter piezo
+## Ansluta en piezo
 
 ```
 const int microfon_stift = A0;
@@ -194,6 +194,6 @@ void loop()
 ```
 
 
-## Hela stromkrets
+## Hela kretsen
 
-![Hela stromkrets](stromkrets_allt.png)
+![Hela kretsen](stromkrets_allt.png)

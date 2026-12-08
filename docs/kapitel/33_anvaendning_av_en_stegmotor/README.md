@@ -1,26 +1,26 @@
 # Lektion 33: Användning av en stegmotor
 
-En stegmotor är en motor man kan driva nogrann, snurra rund
-och har mycket kraft.
-I jämförselse med en DC motor är en stegmotor nogrannare,
-för att man kan driva en stegmotor stegsvis.
-Olikt en servormotor kan en stegmotor snurra runt.
-Det finns servormotor då, som kan också snurra runt,
+En stegmotor är en motor som man kan styra noggrant, som kan snurra runt
+och som har mycket kraft.
+Jämfört med en DC-motor är en stegmotor noggrannare,
+eftersom man kan styra en stegmotor stegvis.
+Till skillnad från en servomotor kan en stegmotor snurra runt.
+Det finns visserligen servomotorer som också kan snurra runt,
 men den är mindre kraftig än en stegmotor.
 
-Största nackdel med en stegmotor är att den behöver att har en **drivare**.
-En drivare, ofta en lite mönsterkort, försörjer och förenklar
-hur en stegmotor blir använd.
+Den största nackdelen med en stegmotor är att den behöver en **drivare**.
+En drivare, ofta ett litet kretskort, försörjer stegmotorn och gör
+den enklare att använda.
 
 ## 33.1. Att bygga elkretsen
 
-Bygg upp den här krets (förstorning finns på nästa sida):
+Bygg upp den här kretsen (en förstoring finns på nästa sida):
 
 ![Schematiskt](anvaendning_av_en_stegmotor_schematic.png)
 
 \pagebreak
 
-Här är förstorningen:
+Här är förstoringen:
 
 ![Schematiskt, zoom](anvaendning_av_en_stegmotor_schematic_zoom.png)
 
@@ -51,16 +51,16 @@ void loop()
 
 \pagebreak
 
-Om de inte har installerat `Stepper`, so får du en felmeldning så här:
+Om du inte har installerat `Stepper` får du ett felmeddelande som det här:
 
-![Felmeldning om du inte har installerat `Stepper`](anvaendning_av_en_stegmotor_have_not_installed_stepper.png)
+![Felmeddelande om du inte har installerat `Stepper`](anvaendning_av_en_stegmotor_have_not_installed_stepper.png)
 
 \pagebreak
 
-Installera `Stepper` so här:
+Installera `Stepper` så här:
 
 ![Installera `Stepper`](anvaendning_av_en_stegmotor_install_stepper.png)
 
 ## 33.3. Slutuppgift
 
-Får en stegmotor att fungerar.
+Få en stegmotor att fungera.

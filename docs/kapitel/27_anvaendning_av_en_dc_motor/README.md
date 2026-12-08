@@ -51,7 +51,7 @@ void loop() {
 
 Notera:
 
-- Vi använder `10` för att det är stiftet på Arduinon som är kopplat till relä 1
+- Vi använder `10` eftersom det är stiftet på Arduinon som är kopplat till relä 1
 - Det är `digitalWrite(10, LOW);` som sätter **på** DC-motorn
 
 ## 27.2. Två reläer

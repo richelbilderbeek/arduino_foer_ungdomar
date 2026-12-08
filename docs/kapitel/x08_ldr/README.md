@@ -1,19 +1,19 @@
 # 8. LDR
 
-Under den här lektionen använder vi en ljusberoende motstånd, kallas LDR.
+Under den här lektionen använder vi ett ljusberoende motstånd, som kallas LDR.
 
 ## 8.1 Uppgift
 
-Bygg up:
+Bygg upp:
 
-- en potmeter, på A0
+- en potentiometer, på A0
 
-Programmerar:
+Programmera:
 
-- en `const` variabel `potmeter_stift` på riktigt stift
-- att få värd av potmetern med `analogRead`
-- att skrivar värd av potmetern till Serial Monitor
-- vänta 100 millisecond varje `loop`
+- en `const`-variabel `potmeter_stift` med rätt stift
+- att läsa av värdet från potentiometern med `analogRead`
+- att skriva ut värdet från potentiometern till Serial Monitor
+- att vänta 100 millisekunder varje `loop`
 
 \pagebreak
 
@@ -41,14 +41,14 @@ void loop()
 
 ## 8.3 Uppgift
 
-Skriv om programmet litegran för att ha en funktion som häter `visar_potmeter`.
+Skriv om programmet lite så att det har en funktion som heter `visar_potmeter`.
 
-`visar_potmeter` kan redan:
+`visar_potmeter` gör redan följande:
 
-- att få värd av potmetern med `analogRead`
-- att skrivar värd av potmetern till Serial Monitor
+- läser av värdet från potentiometern med `analogRead`
+- skriver ut värdet från potentiometern till Serial Monitor
 
-Addera till `visar_potmeter`:
+Lägg till följande i `visar_potmeter`:
 
 ```
 if (analogRead(potmeter_stift) < 512)
@@ -63,9 +63,9 @@ else
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`<`|'litare än'
+`<`|'mindre än'
 
-![Smiley med fluga](EmojiBowtie.png) | `512` är bara i mitten från alla möjliga värder `analogRead` kan ger
+![Smiley med fluga](EmojiBowtie.png) | `512` ligger precis i mitten av alla möjliga värden som `analogRead` kan ge
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -105,17 +105,17 @@ void visar_potmeter()
 
 ## 8.5 Uppgift
 
-Byter potmeter om för en LDR.
-En LDR är ansluten sannalikt än en knapp:
+Byt ut potentiometern mot en LDR.
+En LDR ansluts ungefär som en knapp:
 
-- den första ben åker till 5V
-- den andra ben går till en motstand från 10 kOhm, som går till GND
-- den andra ben går till A0
+- det första benet går till 5V
+- det andra benet går till ett motstånd på 10 kOhm, som går till GND
+- det andra benet går också till A0
 
 Kör programmet med samma kod.
 
-Vilken värder har LDR om du sta ljus iväg med din hand?
-Vilken värder har LDR om ljus är helt på den?
+Vilka värden ger LDR:en om du skymmer ljuset med handen?
+Vilka värden ger LDR:en om den får fullt ljus?
 
 \pagebreak
 
@@ -127,15 +127,15 @@ Vilken värder har LDR om ljus är helt på den?
 
 ## 8.7 Slutuppgift
 
-Addera en LED på 13.
+Lägg till en LED på stift 13.
 
-Om du håller din hand över LDRen:
+Om du håller handen över LDR:en:
 
-- LEDen skulle ljuser upp
-- Serial monitor skull säga 'Det ar morkt'
+- ska LED:en tändas
+- ska Serial Monitor skriva 'Det ar morkt'
 
-Om du inte håller din hand över LDRen:
+Om du inte håller handen över LDR:en:
 
-- LEDen skulle vara släckt
-- Serial monitor skull säga 'Det ar ljus'
+- ska LED:en vara släckt
+- ska Serial Monitor skriva 'Det ar ljust'
 

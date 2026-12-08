@@ -1,26 +1,26 @@
 # Lektion 40: ArduinoISP
 
-Under den här lektionen ska vi bränna en bootloader på en ATMega328 chip,
-med slutmålet att har en 'bare bone Arduino' (som är nästa lektion).
+Under den här lektionen ska vi bränna en bootloader på ett ATMega328-chip,
+med slutmålet att få en 'bare bone Arduino' (som är nästa lektion).
 
-## 40.1. Ladda up ISP kod
+## 40.1. Ladda upp ISP-koden
 
-!['ArduinoISP' exempel code](arduino_ide_example.png)
+![Exemplet 'ArduinoISP'](arduino_ide_example.png)
 
-> Den 'ArduinoISP' exempel code
+> Exemplet 'ArduinoISP'
 
-Ladd up 'ArduinoISP' på en Arduino UNO.
+Ladda upp 'ArduinoISP' till en Arduino UNO.
 
 \pagebreak
 
 ## 40.2. Anslutning
 
-![Den hela stromkrets](ansluting_allt.png)
+![Hela kretsen](ansluting_allt.png)
 
-> Den hela stromkrets
+> Hela kretsen
 
-Bygga up den stromkrets, från bilden uppåt
-eller från tabellen nedåt.
+Bygg upp kretsen enligt bilden ovan
+eller enligt tabellen nedan.
 
 Sändare|Mottagare
 -------|----------
@@ -31,23 +31,23 @@ GND    |GND
 12     |12
 13     |13
 
-> Förbindningar
+> Kopplingar
 
-Glöm inte: mottagare skulle ha en löstagbar chip!
+Glöm inte: mottagaren ska ha ett löstagbart chip!
 
 \pagebreak
 
-## 40.3. Bränna bootloader
+## 40.3. Bränn bootloadern
 
-![Bränna bootloader](arduino_ide_burn_bootloader.png)
+![Bränn bootloadern](arduino_ide_burn_bootloader.png)
 
-> Bränna bootloader
+> Bränn bootloadern
 
-- I Arduino IDE, sätter 'Programmer' till 'Arduino as ISP'
-- Klick 'Burn Bootloader'
+- Ställ in 'Programmer' på 'Arduino as ISP' i Arduino IDE
+- Klicka på 'Burn Bootloader'
 
-På botten skulle kommer ingen felmeldning.
+Längst ner ska det inte komma något felmeddelande.
 
 ## 40.4. Slutuppgift
 
-Ladda upp en bootloader och övertyger att den funkade.
+Ladda upp en bootloader och övertyga dig om att det funkade.

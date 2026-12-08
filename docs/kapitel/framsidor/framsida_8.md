@@ -3,7 +3,7 @@
 
 ![Bok 8: relä](framsida_8.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-----------------------
 22 |Mätning av ett relä
 23 |Anslutning av ett relä

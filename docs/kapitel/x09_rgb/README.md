@@ -9,7 +9,7 @@ I den här lektionen ska vi programmera en regnbåge!
 
 Så här fungerar en regnbåge:
 
-![Rainbow](1c_MeerKleurFadeMetFor_regenboog.png)
+![Regnbåge](1c_MeerKleurFadeMetFor_regenboog.png)
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Gult ljus är rött och grönt ljus tillsammans.
 :-------------:|:----------------------------------------:
@@ -22,7 +22,7 @@ Anslut diagrammet nedan:
 
 ![Schema](1c_MeerKleurFadeMetFor.png)
 
-Använd denna kod:
+Använd den här koden:
 
 ```c++
 const int stift_rod = 9;
@@ -44,9 +44,9 @@ void loop()
 }
 ```
 
-Siffrorna bakom `stift_red`, `stift_green` och `stift_blue` är fel.
-Se till att dessa är rätt siffror.
-Hur? Koppla loss två ledningar och se vilken färg lysdioden får.
+Talen efter `stift_red`, `stift_green` och `stift_blue` är fel.
+Se till att de blir rätt.
+Hur? Koppla loss två sladdar och se vilken färg lysdioden får.
 
 ## 9.3 Lösning 1
 
@@ -54,9 +54,9 @@ Ha, det kan du ta reda på själv :-).
 
 \pagebreak
 
-## 9.4 För loop
+## 9.4 For-loop
 
-Vi börjar med denna kod:
+Vi börjar med den här koden:
 
 ```c++
 // ...
@@ -80,33 +80,33 @@ void loop()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`for (int i=0; i<256; ++i) { }`|'Bästa dator, låt ett tal `i` sträcka sig från 0 till 256 i steg om 1'
-`analogWrite(9, 255)`|'Bästa dator, slå på stift 9 fullt ut.'
-`analogWrite(9, 127)`|'Bästa dator, slå på stift 9 till hälften.'
-`analogWrite(9, 0)`|'Bästa dator, stäng av stift 9.'
-`analogWrite(9, i)`|'Bästa dator, låt stift 9 gå långsamt (måste ligga inom for-slingan ovan).'
+`for (int i=0; i<256; ++i) { }`|'Kära dator, låt ett tal `i` gå från 0 upp till 256 i steg om 1'
+`analogWrite(9, 255)`|'Kära dator, slå på stift 9 fullt ut.'
+`analogWrite(9, 127)`|'Kära dator, slå på stift 9 till hälften.'
+`analogWrite(9, 0)`|'Kära dator, stäng av stift 9.'
+`analogWrite(9, i)`|'Kära dator, låt stift 9 gradvis gå på (måste ligga inom for-loopen ovan).'
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Räknar till tre: '1, 2'. Räknar till tre: '1, 2, 3'
+![Smiley med solglasögon](EmojiSunglasses.png) | Räkna upp till tre: '1, 2'. Räkna till och med tre: '1, 2, 3'
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## 9.5 Övning 2
+## 9.5 Uppgift 2
 
 ![Första delen av regnbågen](1c_MeerKleurFadeMetFor_regenboog_1.png)
 
-Titta på den första delen av regnboken, figur 'Första delen av regnbågen'.
-Den röda linjen är där vid 255, den gröna linjen är långsam
+Titta på den första delen av regnbågen, figur 'Första delen av regnbågen'.
+Den röda linjen ligger på 255, den gröna linjen går långsamt
 från 0 till 255 och den blå linjen är noll.
 
 Justera koden så att ljuset går från rött till gult (rött och grönt).
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`for (int i=0; i<256; ++i) { }`|'Bästa dator, låt ett tal `i` sträcka sig från 0 till 256 i steg om 1'
-`analogWrite(9, 255)`|'Bästa dator, slå på stift 9 fullt ut.'
-`analogWrite(9, 0)`|'Bästa dator, stäng av stift 9.'
-`analogWrite(9, i)`|'Bästa dator, låt stift 9 gå långsamt (måste ligga inom for-slingan ovan).'
+`for (int i=0; i<256; ++i) { }`|'Kära dator, låt ett tal `i` gå från 0 upp till 256 i steg om 1'
+`analogWrite(9, 255)`|'Kära dator, slå på stift 9 fullt ut.'
+`analogWrite(9, 0)`|'Kära dator, stäng av stift 9.'
+`analogWrite(9, i)`|'Kära dator, låt stift 9 gradvis gå på (måste ligga inom for-loopen ovan).'
 
 \pagebreak
 
@@ -138,13 +138,13 @@ void loop()
 
 ![Andra delen av regnbågen](1c_MeerKleurFadeMetFor_regenboog_2.png)
 
-Titta på den andra delen av regnboken, figur "Andra delen av regnbågen".
-Den röda linjen går från 255 till 0, den gröna linjen är 255
+Titta på den andra delen av regnbågen, figur "Andra delen av regnbågen".
+Den röda linjen går från 255 till 0, den gröna linjen ligger på 255
 och den blå linjen är noll.
 
-Justera koden så att ljuset går från rött till gult (rött och grönt).
+Justera koden så att ljuset går från gult (rött och grönt) till grönt.
 
-Tips: lägg till denna kod:
+Tips: lägg till den här koden:
 
 ```c++
   for (int i=0; i<256; ++i)
@@ -158,10 +158,10 @@ Tips: lägg till denna kod:
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`for (int i=0; i<256; ++i) { }`|'Bästa dator, låt ett tal `i` sträcka sig från 0 till 256 i steg om 1'
-`analogWrite(9, 255)`|'Bästa dator, slå på stift 9 fullt ut.'
-`analogWrite(9, 0)`|'Bästa dator, stäng av stift 9.'
-`analogWrite(9, 255 - i)`|'Bästa dator, låt stift 9 gå ut långsamt (måste vara inom for-slingan ovan).'
+`for (int i=0; i<256; ++i) { }`|'Kära dator, låt ett tal `i` gå från 0 upp till 256 i steg om 1'
+`analogWrite(9, 255)`|'Kära dator, slå på stift 9 fullt ut.'
+`analogWrite(9, 0)`|'Kära dator, stäng av stift 9.'
+`analogWrite(9, 255 - i)`|'Kära dator, låt stift 9 gradvis gå av (måste ligga inom for-loopen ovan).'
 
 \pagebreak
 
@@ -192,4 +192,4 @@ void loop()
 
 Avsluta nu regnbågen.
 
-![Rainbow](1c_MeerKleurFadeMetFor_regenboog.png)
+![Regnbåge](1c_MeerKleurFadeMetFor_regenboog.png)

@@ -1,12 +1,12 @@
 # Lektion 6: Laddningsknapp
 
-I den här lektionen kommer vi att använda en knapp,
+I den här lektionen ska vi använda en knapp,
 lysdioder och en funktion som returnerar ett värde.
 
 ## 6.1 Laddningsknapp: uppgift 1
 
 - Du behöver inte ansluta någonting!
-- Ladda upp denna kod:
+- Ladda upp den här koden:
 
 ```c++
 const int vantetid = 1000;
@@ -23,7 +23,7 @@ void loop()
 }
 ```
 
-- Efter uppladdning, klicka på "Serial Monitor"
+- Efter uppladdningen klickar du på "Serial Monitor"
 
 ![Klicka på 'Serial Monitor'](6_serial_monitor.png)
 
@@ -33,16 +33,16 @@ Vad ser du?
 
 ## 6.2 Laddningsknapp: Lösning 1
 
-Du ser Arduino säga "Hej"!
+Du ser Arduinon säga "Hej"!
 
 ![Bild](6_serial_monitor_output.png)
 
-## 6.3 Ladda knapp: `vanta_lite` och `visar_knapp_varde`, uppgift
+## 6.3 Laddningsknapp: `vanta_lite` och `visar_knapp_varde`, uppgift
 
-- Skriv en funktion `vanta_lite`: i denna funktion väntar Arduino
-   "väntetid" millisekunder
-- Skriv en funktion `visar_knapp_varde`: i denna funktion säger
-   Arduino (fortfarande) "Hej"
+- Skriv en funktion `vanta_lite`: i den här funktionen väntar Arduinon
+   `vantetid` millisekunder
+- Skriv en funktion `visar_knapp_varde`: i den här funktionen säger
+   Arduinon (fortfarande) "Hej"
 - Använd `visar_knapp_varde` och sedan `vanta_lite` i `loop`
 
 \pagebreak
@@ -80,16 +80,16 @@ void loop()
 ## 6.5 Laddningsknapp: Knapp, Uppgift
 
 - Anslut en knapp till stift 2
-- Skapa variabel `knapp_stift`
-- I `setup`, säg med `pinMode` att `knapp_stift` är en `INPUT`
-- Ersätt `visar_knapp_varde` med denna kod:
+- Skapa en variabel `knapp_stift`
+- Ange i `setup` med `pinMode` att `knapp_stift` är en `INPUT`
+- Ersätt `visar_knapp_varde` med den här koden:
 
 ```c++
 void visar_knapp_varde()
 {
   if (digitalRead(knapp_stift) == HIGH)
   {
-    Serial.println("Knappen ar druckit");
+    Serial.println("Knappen ar nedtryckt");
   }
 }
 ```
@@ -98,7 +98,7 @@ void visar_knapp_varde()
 
 ## 6.6 Laddningsknapp: Knapp, lösning
 
-![6.6 Ladda knapp: knapp, lösning](6_6.png)
+![6.6 Laddningsknapp: knapp, lösning](6_6.png)
 
 \pagebreak
 
@@ -121,7 +121,7 @@ void visar_knapp_varde()
 {
   if (digitalRead(knapp_stift) == HIGH)
   {
-    Serial.println("Knappen ar druckit");
+    Serial.println("Knappen ar nedtryckt");
   }
 }
 
@@ -133,15 +133,15 @@ void loop()
 
 \pagebreak
 
-## 6.7 Laddningsknapp: släppknapp, uppgift
+## 6.7 Laddningsknapp: släpp knappen, uppgift
 
-- I `visar_knapp_varde`, om knappen inte är nedtryckt, visa
-   Arduino säg sedan "Knappen ar inte druckit"
+- Om knappen inte är nedtryckt i `visar_knapp_varde`, låt
+   Arduinon säga "Knappen ar inte nedtryckt"
 - Ändra `vantetid` till 100 millisekunder
 
 \pagebreak
 
-## 6.8 Laddningsknapp: släppknapp, lösning
+## 6.8 Laddningsknapp: släpp knappen, lösning
 
 ```c++
 const int vantetid = 100;
@@ -151,36 +151,36 @@ const int vantetid = 100;
 
 void visar_knapp_varde()
 {
-  if (/* knappen är druckit */)
+  if (/* knappen är nedtryckt */)
   {
-    // ... [berättar knappen är druckit]
+    // ... [säger att knappen är nedtryckt]
   }
   else
   {
-    Serial.println("Knappen ar inte druckit");
+    Serial.println("Knappen ar inte nedtryckt");
   }
 }
 ```
 
 \pagebreak
 
-## 6.9 Ladda knapp: `lastning,` uppgift
+## 6.9 Laddningsknapp: `lastning`, uppgift
 
-- Skapa en variabel `lastning`. Detta är ett heltal som kan ändras,
-   med initialt värde noll
-- Skapa en ny funktion, `visar_lastning_display`. I denna funktion,
-   värdet på `lastning` som skickas till den seriella monitorn.
-   Du programmerar detta med:
+- Skapa en variabel `lastning`. Det är ett heltal som kan ändras,
+   med startvärdet noll
+- Skapa en ny funktion, `visar_lastning`. I den här funktionen
+   skickas värdet på `lastning` till den seriella monitorn.
+   Du programmerar det med:
 
 ```
 Serial.println(lastning);
 ```
 
-- Använd `visar_knapp_varde', sedan`visar_lastning' och sedan `vanta_lite` i `loop`
+- Använd `visar_knapp_varde`, sedan `visar_lastning` och sedan `vanta_lite` i `loop`
 
 \pagebreak
 
-## 6.10 Ladda knapp: `lastning`, lösning
+## 6.10 Laddningsknapp: `lastning`, lösning
 
 ```c++
 // ...
@@ -201,22 +201,22 @@ void loop()
 
 \pagebreak
 
-## 6.11 Uppladdningsknapp: `reagera_pa_knappen`, uppgift
+## 6.11 Laddningsknapp: `reagera_pa_knappen`, uppgift
 
 - Skapa en ny funktion, `reagera_pa_knappen`.
    I `reagera_pa_knappen`: om knappen trycks ned,
-   blir `lastning` 1 till. Du programmerar detta med:
+   ökar `lastning` med 1. Du programmerar det med:
 
 ```
 lastning = lastning + 1;
 ```
 
-- Använd `reagera_pa_knapp` mellan `visar_knapp_varde` och `visar_lastning`
+- Använd `reagera_pa_knappen` mellan `visar_knapp_varde` och `visar_lastning`
    i `loop`
 
 \pagebreak
 
-## 6.12 Lösning
+## 6.12 Laddningsknapp: `reagera_pa_knappen`, lösning
 
 ```c++
 void reagera_pa_knappen()
@@ -241,7 +241,7 @@ void loop()
 
 - I `reagera_pa_knappen`: om knappen släpps blir `lastning` noll igen
 - Anslut en LED till stift 13
-- LEDen tänds endast när `lastning` är mer än tio. Använd detta `if`-sats:
+- LED:en tänds bara när `lastning` är större än tio. Använd den här `if`-satsen:
 
 ```c++
 if (lastning > 10)

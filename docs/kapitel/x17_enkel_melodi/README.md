@@ -1,7 +1,7 @@
 # Lektion 17: Enkel melodi
 
-I den här lektionen ska vi göra en enkel melodi, som är Fader Jakob!
-På Nederländsk häter den låt 'Vader Jacob'.
+I den här lektionen ska vi göra en enkel melodi, nämligen Broder Jakob!
+På nederländska heter sången 'Vader Jacob', och bilderna har den nederländska texten.
 
 ![Bild](17_vader_jacob.jpg)
 
@@ -11,13 +11,13 @@ På Nederländsk häter den låt 'Vader Jacob'.
 
 ## Lektion 17: Enkel melodi: Uppgift 1
 
-Anslut figuren 'Ansluta en högtalare'.
+Koppla enligt figuren 'Ansluta en högtalare'.
 
 ![Bild](17_aansluiten.png)
 
 > Ansluta en högtalare
 
-Sätt den här koden på din Arduino:
+Ladda upp den här koden till din Arduino:
 
 ```c++
 const int speaker_pin = 8;
@@ -40,14 +40,14 @@ Vad hör du?
 
 ## Lektion 17: Enkel melodi: Lösning 1
 
-Du hör den första tonen av fader Jakob!
+Du hör den första tonen i Broder Jakob!
 
-I figuren 'Fader Jacobs första ton' ser du den första tonen som noter.
-Under noten finns texten, därunder tonhöjden i Hertz.
+I figuren 'Vader Jacobs första ton' ser du den första tonen som en not.
+Under noten står texten, och under den tonhöjden i Hertz.
 
 ![Bild](17_va.png)
 
-> Fader Jacobs första ton
+> Vader Jacobs första ton
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | 131 Hertz är tonhöjden för tonen C.
 :-------------:|:----------------------------------------:
@@ -60,13 +60,13 @@ Under noten finns texten, därunder tonhöjden i Hertz.
 
 ## Lektion 17: Enkel melodi: Uppgift 2
 
-Den första tonen av Vader Jacob har en tonhöjd på 131 Hertz.
-Den andra tonen av Vader Jacob har en tonhöjd på 147 Hertz.
-Programmera de två första tonerna av Vader Jacob.
+Den första tonen i Broder Jakob har en tonhöjd på 131 Hertz.
+Den andra tonen i Broder Jakob har en tonhöjd på 147 Hertz.
+Programmera de två första tonerna i Broder Jakob.
 
-![De två första tonerna av Vader Jacob](17_vader.png)
+![De två första tonerna i Vader Jacob](17_vader.png)
 
-> De två första tonerna av Vader Jacob
+> De två första tonerna i Vader Jacob
 
 ![Nej, låten handlar inte om honom](17_darth-vader.jpg)
 
@@ -104,12 +104,12 @@ void loop()
 
 ## Lektion 17: Enkel melodi: Uppgift 3
 
-Den tredje tonen av Vader Jacob har en tonhöjd på 165 Hertz.
-Programmera de tre första tonerna av Fader Jakob.
+Den tredje tonen i Broder Jakob har en tonhöjd på 165 Hertz.
+Programmera de tre första tonerna i Broder Jakob.
 
-![De tre första tonerna av Fader Jacob](17_vader_ja.png)
+![De tre första tonerna i Vader Jacob](17_vader_ja.png)
 
-> De tre första tonerna av Fader Jacob
+> De tre första tonerna i Vader Jacob
 
 ![En riktig Groninger avslutar de flesta meningar med 'ja'](17_kim_feenstra.jpg)
 
@@ -138,7 +138,7 @@ void loop()
 }
 ```
 
-![Smiley med solglasögon](EmojiSunglasses.png) | 165 Hertz är tonhöjden för noten E.
+![Smiley med solglasögon](EmojiSunglasses.png) | 165 Hertz är tonhöjden för tonen E.
 :-------------:|:----------------------------------------:
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
@@ -149,12 +149,12 @@ void loop()
 
 ## Lektion 17: Enkel melodi: Uppgift 4
 
-Den fjärde tonen av Vader Jacob har samma tonhöjd som den första.
-Programmera den fjärde tonen av Fader Jakob.
+Den fjärde tonen i Broder Jakob har samma tonhöjd som den första.
+Programmera den fjärde tonen i Broder Jakob.
 
-![De första fyra tonerna av Vader Jacob](17_vader_jacob.png)
+![De första fyra tonerna i Vader Jacob](17_vader_jacob.png)
 
-> De första fyra tonerna av Vader Jacob
+> De första fyra tonerna i Vader Jacob
 
 ![Jacob Black kan förvandlas till en varg](17_jacob_black.jpg)
 
@@ -162,7 +162,7 @@ Programmera den fjärde tonen av Fader Jakob.
 
 \pagebreak
 
-## Lösning 4
+## Lektion 17: Enkel melodi: Lösning 4
 
 ```c++
 const int speaker_pin = 8;
@@ -193,15 +193,15 @@ void loop()
 
 ## Lektion 17: Enkel melodi: Uppgift 5
 
-De femte, sjätte, sjunde och åttonde noterna är desamma som de fyra första. Programmera detta.
+Den femte, sjätte, sjunde och åttonde tonen är desamma som de fyra första. Programmera det.
 
-![De första åtta tonerna av Vader Jacob](17_vader_jacob_2x.png)
+![De första åtta tonerna i Vader Jacob](17_vader_jacob_2x.png)
 
-> De första åtta tonerna av Vader Jacob
+> De första åtta tonerna i Vader Jacob
 
-![Tvillingar är typ av återkommande ensamvargar](17_twins.jpeg)
+![Tvillingar är ett slags återkommande ensamvargar](17_twins.jpeg)
 
-> Tvillingar är typ av återkommande ensamvargar
+> Tvillingar är ett slags återkommande ensamvargar
 
 \pagebreak
 
@@ -236,24 +236,24 @@ void loop()
 }
 ```
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Du kan också lägga upprepningen i en 'för'-loop!
+![Smiley med solglasögon](EmojiSunglasses.png) | Du kan också lägga upprepningen i en `for`-loop!
 :-------------:|:----------------------------------------:
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`för (int i = 0; i < 2; ++i) { ... }`| "Gör vad som står i hängslen två gånger"
+`for (int i = 0; i < 2; ++i) { ... }`| 'Gör det som står inom måsvingarna två gånger'
 
 \pagebreak
 
 ## Lektion 17: Enkel melodi: Uppgift 6
 
-Nu kommer två gånger 'Sover du fortfarande'. 'Sov' samma höjd som 'Ja', 'du' är 175 Hertz, 'fortfarande' är 196 Hertz.
-Fram till nu varade alla anteckningar i 250 millisekunder.
-Den tredje tonen, "ännu", bör vara i 500 millisekunder.
+Nu kommer 'Sover du?' två gånger. 'So-' har samma tonhöjd som 'Ja-', 'ver' är 175 Hertz och 'du' är 196 Hertz.
+Hittills har alla toner varat i 250 millisekunder.
+Den tredje tonen, 'du', ska vara i 500 millisekunder.
 
-![Sover du fortfarande](17_slaapt_gij_nog_2x.png)
+![Sover du?](17_slaapt_gij_nog_2x.png)
 
-> Sover du fortfarande
+> Sover du?
 
 ![Vissa människor har blivit mycket kända för att sova](17_sleeping_beauty.jpg)
 
@@ -263,7 +263,7 @@ Den tredje tonen, "ännu", bör vara i 500 millisekunder.
 
 ## Lektion 17: Enkel melodi: Lösning 6
 
-Koden läser nu `//...`. Det betyder att den gamla koden måste finnas kvar.
+Koden innehåller nu `//...`. Det betyder att den gamla koden ska finnas kvar.
 
 ```c++
 const int speaker_pin = 8;
@@ -291,20 +291,20 @@ void loop()
 }
 ```
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Du kan också lägga upprepningen i en 'för'-loop!
+![Smiley med solglasögon](EmojiSunglasses.png) | Du kan också lägga upprepningen i en `for`-loop!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## Lektion 17: Enkel melodi: Uppgift 7
 
-Nu kommer två gånger "Alla klockor ringer".
-Platserna visas i figuren 'Alla klockor ringer'.
-De toner som är sammanfogade ('Alla klockor') är var och en 125 millisekunder långa.
+Nu kommer 'Hör du inte klockan?' två gånger.
+Tonerna visas i figuren 'Hör du inte klockan?'.
+Tonerna som sitter ihop ('Hör du inte') är 125 millisekunder långa var.
 
-![Alla klockor ringer](17_alle_klokken_2x.png)
+![Hör du inte klockan?](17_alle_klokken_2x.png)
 
-> Alla klockor ringer
+> Hör du inte klockan?
 
 ![Du kan också bli berömd genom att ringa klockor](17_klokkenluider.png)
 
@@ -340,18 +340,18 @@ void loop()
 }
 ```
 
-![Smiley med fluga](EmojiBowtie.png) | (sjunger) Fader Jakob, Fader Jakob! (men inte särskilt bra)
+![Smiley med fluga](EmojiBowtie.png) | (sjunger) Broder Jakob, broder Jakob! (men inte särskilt bra)
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## Lektion 17: Enkel melodi: Slutuppgift
 
-Komplettera låten Fader Jacob. Se figur 'Fader Jacob noter' hur de sista tonerna ska vara.
+Gör klart sången Broder Jakob. Se figuren 'Noter till Vader Jacob' för hur de sista tonerna ska vara.
 
-![Fader Jacob noter](17_compleet.png)
+![Noter till Vader Jacob](17_compleet.png)
 
-> Fader Jacob noter
+> Noter till Vader Jacob
 
 ![Frekvenser](17_frequenties.png)
 

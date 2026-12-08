@@ -6,7 +6,7 @@ till exempel DC-motorer.
 
 Under den här lektionen ska vi använda en Arduino för att styra det.
 
-Vi använder ett 4-relä kort: ett kretskort som har fyra reläer.
+Vi använder ett 4-reläkort: ett kretskort som har fyra reläer.
 
 ## 24.1. Blink
 
@@ -21,7 +21,7 @@ Anslut andra delen av reläkortet till ett batteri så här:
 Skriv ett program som får lysdioden att blinka så här:
 
 - lyser 5 sekunder
-- släcker 1 sekund
+- är släckt 1 sekund
 
 ![Smiley med fluga](EmojiBowtie.png) | Se upp: reläet är kopplat till `10`
 :-------------:|:----------------------------------------:
@@ -48,7 +48,7 @@ void loop() {
 
 Notera:
 
-- Vi använder `10` för det är stiftet på Arduinon som är kopplat till relä 1
+- Vi använder `10` eftersom det är stiftet på Arduinon som är kopplat till relä 1
 - Det är `digitalWrite(10, LOW);` som sätter **på** lysdioden
 
 ## 24.2. Två reläer
@@ -66,7 +66,7 @@ Anslut andra delen av reläkortet till ett batteri så här:
 Skriv ett program som får lysdioden att blinka så här:
 
 - lyser 5 sekunder
-- släcker 1 sekund
+- är släckt 1 sekund
 
 \pagebreak
 
@@ -94,7 +94,7 @@ Nu behövs både stift 10 och 11 på Arduinon.
 ## 24.3. Slutuppgift
 
 Den här slutuppgiften har ingen tidsgräns.
-Visa bara resultatet till en person som får ge
+Visa bara resultatet för en person som får ge
 en underskrift. Lycka till!
 
 Anslut en Arduino till reläkortet så här:
@@ -110,9 +110,9 @@ Anslut andra delen av reläkortet till ett batteri så här:
 Skriv ett program som får lysdioderna att blinka så här:
 
 - den blåa lysdioden lyser 1 sekund
-- släcker allt 1 sekund
+- allt är släckt 1 sekund
 - den gröna lysdioden lyser 1 sekund
-- släcker allt 1 sekund
+- allt är släckt 1 sekund
 
 Förklara varför det är viktigt att allt är släckt mellan att man tänder de olika lysdioderna.
 Vad kan hända om vi gör det snabbare?

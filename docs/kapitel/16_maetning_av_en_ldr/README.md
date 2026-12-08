@@ -2,15 +2,15 @@
 
 Under den här lektionen ska vi mäta en LDR!
 
-## 16.1. Att mäta motståndet av en LDR med en multimeter
+## 16.1. Att mäta motståndet hos en LDR med en multimeter
 
 ![Att mäta en LDR med en multimeter](maetning_av_en_ldr_1.png)
 
-Vrid vridknappen på multimetern till Ohm symbolen.
+Vrid vredet på multimetern till ohm-symbolen.
 Sätt på multimetern och koppla:
 
-- röda mätpinnen på den vänstra benen av LDRen
-- svarta mätpinnen på den högra benen av LDRen
+- röda mätpinnen på det vänstra benet på LDR:en
+- svarta mätpinnen på det högra benet på LDR:en
 
 Vad visar mätningen?
 
@@ -18,105 +18,105 @@ Vad visar mätningen?
 
 ### 16.1. Svar
 
-Multimetern visar en motstånd för vanligt ljus (om inte: fråga hjälp!).
+Multimetern visar motståndet vid vanligt ljus (om inte: be om hjälp!).
 
-Vi fick 1.7 kOhm, dvs 1700 Ohm.
+Vi fick 1,7 kOhm, dvs. 1 700 Ohm.
 
-## 16.2. Att mäta motståndet av en LDR med en multimeter
+## 16.2. Att mäta motståndet hos en LDR med en multimeter
 
-Hålla LDRen nära en lampa. Vad visar mätningen?
+Håll LDR:en nära en lampa. Vad visar mätningen?
 
 \pagebreak
 
 ### 16.2. Svar
 
-Vi fick 0.68 kOhm, dvs 680 Ohm.
+Vi fick 0,68 kOhm, dvs. 680 Ohm.
 
-I ljuset har en LDR minsta motstånd
+I ljus har en LDR lägst motstånd.
 
-## 16.3. Att mäta motståndet av en LDR med en multimeter
+## 16.3. Att mäta motståndet hos en LDR med en multimeter
 
-Ta bort ljuset till LDRen med, t.ex. din hand. Vad visar mätningen?
+Skugga LDR:en, t.ex. med din hand. Vad visar mätningen?
 
 \pagebreak
 
 ### 16.3. Svar
 
-I mörkret har en LDR högsta motstånd
+I mörker har en LDR högst motstånd.
 
-Vi fick 68 kOhm, dvs 68.000 Ohm.
+Vi fick 68 kOhm, dvs. 68 000 Ohm.
 
-## 16.4. Att mäta spänningen av en LDR med en oscilloskop
+## 16.4. Att mäta spänningen hos en LDR med ett oscilloskop
 
-Bygga elkretsen nadåt:
+Bygg kretsen nedan:
 
-![Att mäta en LDR med en oscilloskop](maetning_av_en_ldr_2.png)
+![Att mäta en LDR med ett oscilloskop](maetning_av_en_ldr_2.png)
 
-Röda proben gå till en oscilloskop.
+Den röda proben går till ett oscilloskop.
 
-På oscilloskopen gör:
+Gör så här på oscilloskopet:
 
-- Sätt tidskalan till 1 sekund
-- Sätt spänningsskalan till 2 volts
+- Sätt tidsskalan till 1 sekund
+- Sätt spänningsskalan till 2 volt
 
-Vilken spänning visar oscilloskopen?
+Vilken spänning visar oscilloskopet?
 
 \pagebreak
 
 ### 16.4. Svar
 
-Det skulle vara en spänning mellan 0 och 5 volt,
-för att detta är spänningen av Arduinon
+Det ska vara en spänning mellan 0 och 5 volt,
+eftersom det är Arduinons spänning.
 
-Vi fick 2.12 volt
+Vi fick 2,12 volt.
 
-## 16.5. Att mäta spänningen av en LDR med en oscilloskop
+## 16.5. Att mäta spänningen hos en LDR med ett oscilloskop
 
-Hålla LDRen nära en lampa.
-Vilken spänning visar oscilloskopen nu?
+Håll LDR:en nära en lampa.
+Vilken spänning visar oscilloskopet nu?
 
 \pagebreak
 
 ### 16.5. Svar
 
-Spänningen öker, men aldrig högre än 5 volt
+Spänningen ökar, men blir aldrig högre än 5 volt.
 
-Vi fick 3.1 volt.
+Vi fick 3,1 volt.
 
-## 16.6. Att mäta spänningen av en LDR med en oscilloskop
+## 16.6. Att mäta spänningen hos en LDR med ett oscilloskop
 
-Ta bort ljuset till LDRen med, t.ex. din hand.
-Vilken spänning visar oscilloskopen nu?
+Skugga LDR:en, t.ex. med din hand.
+Vilken spänning visar oscilloskopet nu?
 
 \pagebreak
 
 ### 16.6. Svar
 
-Spänningen sänker,  men aldrig mindre än 0 volt
+Spänningen sjunker, men blir aldrig lägre än 0 volt.
 
-Vi fick 0.28 volt.
+Vi fick 0,28 volt.
 
-## 16.7. Att mäta en LDR med en oscilloskop
+## 16.7. Att mäta en LDR med ett oscilloskop
 
-Bygga elkretsen nadåt:
+Bygg kretsen nedan:
 
-![Att mäta en LDR med en oscilloskop](maetning_av_en_ldr_2.png)
+![Att mäta en LDR med ett oscilloskop](maetning_av_en_ldr_2.png)
 
 \pagebreak
 
 Så ser det ut:
 
-![Att mäta en LDR med en oscilloskop](maetning_av_en_ldr_med_skop.png)
+![Att mäta en LDR med ett oscilloskop](maetning_av_en_ldr_med_skop.png)
 
-Probens röda sladd gå till mellan LDR och motstånd.
-Probens svarta sladd gå till GND.
+Probens röda sladd går till punkten mellan LDR:en och motståndet.
+Probens svarta sladd går till GND.
 
-På oscilloskopen gör:
+Gör så här på oscilloskopet:
 
-- Sätt tidskalan till 1 sekund
-- Sätt spänningsskalan till 2 volts
+- Sätt tidsskalan till 1 sekund
+- Sätt spänningsskalan till 2 volt
 
-Vilken spänning visar oscilloskopen?
+Vilken spänning visar oscilloskopet?
 
 \pagebreak
 
@@ -124,40 +124,40 @@ Vilken spänning visar oscilloskopen?
 
 ![Vanligt ljus](maetning_av_en_ldr_vanligt_ljus.jpg)
 
-Det skulle vara en spänning mellan 0 och 5 volt,
-för att detta är spänningen av Arduinon
+Det ska vara en spänning mellan 0 och 5 volt,
+eftersom det är Arduinons spänning.
 
-Vi fick 2.12 volt
+Vi fick 2,12 volt.
 
-## 16.8. Att mäta en LDR med en oscilloskop
+## 16.8. Att mäta en LDR med ett oscilloskop
 
-Hålla LDRen nära en lampa.
-Vilken spänning visar oscilloskopen nu?
+Håll LDR:en nära en lampa.
+Vilken spänning visar oscilloskopet nu?
 
 \pagebreak
 
 ### 16.8. Svar
 
-![Upplysning av en LDR](maetning_av_en_ldr_upplysing.png)
+![En LDR som får ljus](maetning_av_en_ldr_upplysing.png)
 
-Spänningen öker, men aldrig högre än 5 volt
+Spänningen ökar, men blir aldrig högre än 5 volt.
 
-Vi fick 3.1 volt.
+Vi fick 3,1 volt.
 
-## 16.9. Att mäta en LDR med en oscilloskop
+## 16.9. Att mäta en LDR med ett oscilloskop
 
-Ta bort ljuset till LDRen med, t.ex. din hand.
-Vilken spänning visar oscilloskopen nu?
+Skugga LDR:en, t.ex. med din hand.
+Vilken spänning visar oscilloskopet nu?
 
 \pagebreak
 
 ### 16.9. Svar
 
-![Fördystring av LDR](maetning_av_en_ldr_foerdystring.png)
+![En LDR som skuggas](maetning_av_en_ldr_foerdystring.png)
 
-Spänningen sänker,  men aldrig mindre än 0 volt
+Spänningen sjunker, men blir aldrig lägre än 0 volt.
 
-Vi fick 0.28 volt.
+Vi fick 0,28 volt.
 
 \pagebreak
 
@@ -169,16 +169,16 @@ Hämta:
 - 1 st oscilloskop
 - 1 st LDR
 - 4 st sladdar
-- 1 st 1000 Ohm motstånd (rött, brun, svart, guld)
+- 1 st motstånd på 1 000 Ohm (brunt, svart, rött, guld)
 
 Läs igenom slutuppgiften först, för du har 10 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
 Starta en timer och gör följande:
 
-- Steg 2: Visar hur att öka och sänka motståndsvärde av LDRen på multimetern
+- Steg 2: Visa hur man ökar och minskar LDR:ens motstånd på multimetern
 
-- Steg 3: Visar hur att öka och sänka spänningen av LDRen på multimetern
+- Steg 3: Visa hur man ökar och minskar spänningen över LDR:en på multimetern
 
-- Steg 4: Visar hur att öka och sänka spänningen av LDRen på oscilloskopen
+- Steg 4: Visa hur man ökar och minskar spänningen över LDR:en på oscilloskopet

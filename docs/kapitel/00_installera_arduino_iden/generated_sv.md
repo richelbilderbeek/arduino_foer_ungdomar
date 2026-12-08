@@ -1,24 +1,24 @@
-# Att installera Arduino IDEn
+# Att installera Arduino IDE
 
-Vi använder en programm för att programmera en Arduino.
-Program heter 'Arduino IDEn'. En 'IDE' (som är en förkortning
-av 'Integrated Development Environment') är typ 'programmeringsprogram'.
+Vi använder ett program för att programmera en Arduino.
+Programmet heter 'Arduino IDE'. En 'IDE' (som är en förkortning
+av 'Integrated Development Environment') är ett slags 'programmeringsprogram'.
 
-## 0.1. Surf till Arduino hemsida
+## 0.1. Surfa till Arduinos webbplats
 
-I en internet browser, surf till
+Surfa till följande adress i en webbläsare:
 [`https://www.arduino.cc`](https://www.arduino.cc).
 
 ![`https://www.arduino.cc`](home.png)
 
-## 0.2. Surf till Arduino IDE sida
+## 0.2. Surfa till sidan för Arduino IDE
 
-Söka efter 'Arduino IDE' eller gå direkt till
+Sök efter 'Arduino IDE' eller gå direkt till
 [`https://www.arduino.cc/en/software/#ide`](https://www.arduino.cc/en/software/#ide).
 
-![Klicka 'Arduino IDE'](click_products_arduino_ide.png)
+![Klicka på 'Arduino IDE'](click_products_arduino_ide.png)
 
-## 0.3. Ladd ner Arduino IDE
+## 0.3. Ladda ner Arduino IDE
 
 Klicka på 'Download'.
 
@@ -26,8 +26,8 @@ Klicka på 'Download'.
 
 ## 0.4. Installera
 
-Kör den filen som är nerladdad.
-Under installationen, bara klicka 'Next' ('Nästa')
+Kör filen som du har laddat ner.
+Under installationen klickar du bara på 'Next' ('Nästa')
 hela tiden.
 
-Efter installation kan du nu starta Arduino IDE.
+Efter installationen kan du starta Arduino IDE.

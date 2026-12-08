@@ -73,7 +73,7 @@ ger en LDR ingen spänning.
 Men om du håller din hand nära syns en liten skillnad,
 men det beror inte på LDR:en: det beror på din hand (!)
 
-![Smiley med fluga](EmojiBowtie.png) | I boken 'Kapacitativ knapp' använder vi den här principen!
+![Smiley med fluga](EmojiBowtie.png) | I boken 'Kapacitiv knapp' använder vi den här principen!
 :-------------:|:----------------------------------------:
 
 
@@ -119,7 +119,7 @@ till **minus** 30 millivolt. Det betyder att strömmen byter riktning!
 
 Eftersom strömriktningen vänder kan en DC-motor skada en Arduino.
 
-![Smiley med fluga](EmojiBowtie.png) | Koppla alltid Arduino och DC-motor separerade!
+![Smiley med fluga](EmojiBowtie.png) | Håll alltid Arduinon och DC-motorn åtskilda!
 :-------------:|:----------------------------------------:
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Använd reläer för att skydda din Arduino

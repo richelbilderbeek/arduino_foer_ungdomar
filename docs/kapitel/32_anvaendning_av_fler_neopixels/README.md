@@ -1,26 +1,26 @@
-# Lektion 32: Användning av fler neopixels
+# Lektion 32: Användning av fler NeoPixels
 
-Syftet att NeoPixels är att man lätt kan koppla ihop dem.
-Under den her lektionen gör vi just detta.
+Det fina med NeoPixels är att man lätt kan koppla ihop dem.
+Under den här lektionen gör vi just det.
 
 ## 32.1. Att koppla fler NeoPixlar
 
 Koppla NeoPixlar till din Arduino:
 
-![En rad NeoPixlar kopplat till en Arduino](anvaendning_av_fler_neopixels_schematic_1.png)
+![En rad NeoPixlar kopplad till en Arduino](anvaendning_av_fler_neopixels_schematic_1.png)
 
 \pagebreak
 
-Syfted med en NeoPixlar är att man kann koppla NeoPixlar
-till fler NeoPixlar. Koppa en rad NeoPixlar till.
+Det fina med NeoPixlar är att man kan koppla NeoPixlar
+till fler NeoPixlar. Koppla in en rad NeoPixlar till.
 
-![Två rad NeoPixlar kopplat till en Arduino](anvaendning_av_fler_neopixels_schematic_2.png)
+![Två rader NeoPixlar kopplade till en Arduino](anvaendning_av_fler_neopixels_schematic_2.png)
 
 \pagebreak
 
 ## 32.2. Att använda fler NeoPixlar
 
-Ladd upp den här kod:
+Ladda upp den här koden:
 
 ```c++
 #include <Adafruit_NeoPixel.h>
@@ -54,7 +54,7 @@ void loop()
 }
 ```
 
-Ändra koden så att all NeoPixlar blir använda.
+Ändra koden så att alla NeoPixlar används.
 
 \pagebreak
 
@@ -66,43 +66,43 @@ Raden som måste ändras är:
 const int antal_pixlar = 8;
 ```
 
-Ändra siffret till hur mycket pixlar den är.
+Ändra talet till så många pixlar som det finns.
 
-## 33.3. Att mäta ström
+## 32.3. Att mäta ström
 
-Elektricitet är fler egenskaper.
-En av den är **hur mycket** elektroner (dem är lille partiklar)
-flöder igenom elkretsen.
-Just det ska vi mäta: vi ska mäta **strömstyrka**.
-Strömstyrka är uttryckt i **Ampere** med symbolet **A**.
-Man kann säga 'Mitt laptop använder 13 Ampere'
-eller 'En Arduino kan amvända maximalt 0,2 A'.
+Elektricitet har flera egenskaper.
+En av dem är **hur många** elektroner (som är små partiklar)
+som flödar genom kretsen.
+Det är just det vi ska mäta: vi ska mäta **strömstyrka**.
+Strömstyrka mäts i **ampere**, med symbolen **A**.
+Man kan säga 'Min laptop använder 13 ampere'
+eller 'En Arduino kan använda högst 0,2 A'.
 
-För att mäta strömstyrkan, multimetern måste vara del av kretsen.
-På grund av detta har multimetern en tredje ingång för just detta.
+För att mäta strömstyrkan måste multimetern vara en del av kretsen.
+Därför har multimetern en tredje ingång just för det.
 
 \pagebreak
 
-Koppla multimetern i kretsen som här:
+Koppla in multimetern i kretsen så här:
 
 ![Koppla multimetern i kretsen](anvaendning_av_fler_neopixels_schematic_3.png)
 
-Sätt multimetern i rätta stånd: en A (av Ampere) med två raka linjer
-ovanpå den:
+Ställ multimetern i rätt läge: ett A (för ampere) med två raka linjer
+ovanför:
 
-![Multimetern i rätta stånd](anvaendning_av_fler_neopixels_correct_multimeter_setting.png)
+![Multimetern i rätt läge](anvaendning_av_fler_neopixels_correct_multimeter_setting.png)
 
 Slå på Arduinon och kör programmet.
 
 \pagebreak
 
-## 33.4. Slutuppgift
+## 32.4. Slutuppgift
 
-Fråga någon för att var domare. Til hen, svara den här frågorna:
+Be någon att vara domare. Svara på de här frågorna för hen:
 
-- Hur mycket ström använder varje Neopixel?
-- Om Arduino kan använda maximalt 0,2 A,
-  hur mycket NeoPixlar kan man koppla till en Arduino?
-- Har du kopplat för mycket NeoPixlar till Arduinon?
+- Hur mycket ström använder varje NeoPixel?
+- Om en Arduino kan använda högst 0,2 A,
+  hur många NeoPixlar kan man koppla till en Arduino?
+- Har du kopplat för många NeoPixlar till Arduinon?
 
-Visar eller berättar dina beräkningar.
+Visa eller berätta om dina beräkningar.

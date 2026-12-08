@@ -19,8 +19,8 @@ Koppla reläkortet till Arduinon så här:
 
 ![26.1. Koppla spänning till kretskortet](26_anslutning_av_en_dc_motor_1_knapp_1.png)
 
-- Koppla `5V` på Arduino till `VCC` på reläkortet
-- Koppla `GND` på Arduino till `GND` på reläkortet
+- Koppla `5V` på Arduinon till `VCC` på reläkortet
+- Koppla `GND` på Arduinon till `GND` på reläkortet
 - Koppla `GND` till ena sidan av knappen
 - Koppla `IN1` på reläkortet till andra sidan av knappen
 
@@ -40,11 +40,11 @@ Det beror på att stift `IN1` kopplas till `GND` när knappen är nedtryckt.
 
 Här använder vi ett 9V-batteri och en DC-motor.
 
-Koppla den enkla kretsen som här:
+Koppla den enkla kretsen så här:
 
 ![26.1](26_anslutning_av_en_dc_motor_1.png)
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Vi kan koppla nästan vad som helst till ett relä: elkretsarna är separerade!
+![Smiley med solglasögon](EmojiSunglasses.png) | Vi kan koppla nästan vad som helst till ett relä: elkretsarna är åtskilda!
 :-------------:|:----------------------------------------:
 
 ![Smiley med fluga](EmojiBowtie.png) | Ett batteri har inget problem med den negativa spänning som en DC-motor orsakar
@@ -63,7 +63,7 @@ När relä 1 är slutet blir kretsen komplett och DC-motorn kan snurra.
 
 ## 26.3. Två reläer styrs av en knapp
 
-Koppla till en sladd för styrning av reläkortet:
+Koppla in ytterligare en sladd för att styra reläkortet:
 
 ![26.1. Koppla spänning till kretskortet](26_anslutning_av_en_dc_motor_1_knapp_2.png)
 
@@ -87,12 +87,12 @@ Vad är meningen med en H-brygga igen?
 
 ### 26.4. Svar
 
-Målet med en H-brygga är att möjliggöra att ström kan gå
-igenom något i båda riktningarna.
+Målet med en H-brygga är att ström ska kunna gå
+genom något i båda riktningarna.
 
 ## 26.5. Två knappar som aldrig får tryckas in samtidigt
 
-Koppla till en knapp till, som styr relä 3 och 4:
+Koppla in en knapp till, som styr relä 3 och 4:
 
 ![26.1. Koppla spänning till kretskortet](26_anslutning_av_en_dc_motor_2_knapp_4.png)
 
@@ -102,7 +102,7 @@ Varför får man aldrig trycka på båda knapparna i en H-brygga?
 
 ### 26.5. Svar
 
-För att det orsakar kortslutning.
+Eftersom det orsakar kortslutning.
 
 ![Smiley med fluga](EmojiBowtie.png) | Om något blir hett, ta genast bort batteriet!
 :-------------:|:----------------------------------------:
@@ -121,7 +121,7 @@ Nu kan du styra DC-motorn åt båda hållen! Grattis!
 
 ### 26.6. Svar
 
-För att det orsakar kortslutning.
+Eftersom det orsakar kortslutning.
 
 ![Smiley med fluga](EmojiBowtie.png) | Om något blir hett, ta genast bort batteriet!
 :-------------:|:----------------------------------------:

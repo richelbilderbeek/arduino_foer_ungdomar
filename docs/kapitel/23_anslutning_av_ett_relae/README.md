@@ -6,7 +6,7 @@ till exempel DC-motorer.
 
 Under den här lektionen ska vi se hur det fungerar.
 
-Vi använder ett 4-relä kort: ett kretskort som har fyra reläer.
+Vi använder ett 4-reläkort: ett kretskort som har fyra reläer.
 
 ## 23.1. Koppla spänning till kretskortet
 
@@ -14,8 +14,8 @@ Koppla spänning till reläerna så här:
 
 ![23.1. Koppla spänning till kretskortet](23_ansluting_av_en_relae_power.png)
 
-- Koppla `5V` på Arduino med `VCC` på kretskortet
-- Koppla `GND` på Arduino med `GND` på kretskortet
+- Koppla `5V` på Arduinon till `VCC` på kretskortet
+- Koppla `GND` på Arduinon till `GND` på kretskortet
 
 Koppla en lysdiod till relä 1 så här:
 
@@ -28,11 +28,11 @@ Koppla en lysdiod till relä 1 så här:
 :-------------:|:----------------------------------------:
 
 - Koppla `+` från 9V-batteriet till det långa benet på lysdioden
-- Koppla det korta benet på lysdioden till ena sidan av ett 1000 Ohm motstånd
-- Koppla den andra sidan av motståndet till hål 3 (det hål längst upp på figuren)
+- Koppla det korta benet på lysdioden till ena sidan av ett motstånd på 1 000 Ohm
+- Koppla den andra sidan av motståndet till hål 3 (hålet längst upp på figuren)
   på relä 1
   (reläet längst ner på figuren)
-- Koppla `-` från 9V-batteriet med hål 2 på relä 1
+- Koppla `-` från 9V-batteriet till hål 2 på relä 1
 
 Lyser lysdioden? Varför?
 
@@ -44,11 +44,11 @@ Nej, den lyser inte. Vi har sett det i föregående lektion också.
 
 ## 23.2. Koppla GND till ingången på reläkortet
 
-Koppla `GND` på Arduino med `IN1` på reläkortet.
+Koppla `GND` på Arduinon till `IN1` på reläkortet.
 
 Vad ser och hör du när du gör det?
 
-![Koppla `GND` på Arduino med `IN1` på reläkortet](23_ansluting_av_en_relae_connect_1_pin.png)
+![Koppla `GND` på Arduinon till `IN1` på reläkortet](23_ansluting_av_en_relae_connect_1_pin.png)
 
 \pagebreak
 
@@ -65,7 +65,7 @@ Bygg den här kretsen:
 
 ![23.3 Två lysdioder](23_ansluting_av_en_relae_pre_h_bridge.png)
 
-- Koppla `+` från 9V-batteriet till ena sidan av ett 1000 Ohm motstånd
+- Koppla `+` från 9V-batteriet till ena sidan av ett motstånd på 1 000 Ohm
 - Koppla den andra sidan av motståndet till det långa benet
   på den blåa lysdioden
 - Koppla det korta benet på den blåa lysdioden till `-` från 9V-batteriet
@@ -80,7 +80,7 @@ Hur många lysdioder ska lysa? Varför?
 
 ### 23.3. Svar
 
-En av de två. Bara en lysdiod lyser för att el bara kan gå i en riktning
+En av de två. Bara en lysdiod lyser, eftersom el bara kan gå i en riktning
 genom en lysdiod. Eftersom lysdioderna har olika riktningar,
 kan bara en av dem lysa samtidigt.
 
@@ -125,8 +125,8 @@ Tecken|Betydelse
 <!-- markdownlint-enable MD013 -->
 
 Elen går, som alltid,
-från plus (dvs `VCC`) till minus (dvs `GND`). Sladdarna med numren
-kan vara kopplade eller inte, samma effekt som att en knapp
+från plus (dvs. `VCC`) till minus (dvs. `GND`). Sladdarna med numren
+kan vara kopplade eller inte, med samma effekt som att en knapp
 är intryckt eller inte.
 
 - I vilken riktning går elen när S1 och S4 är kopplade?
@@ -146,9 +146,9 @@ S2       |S3       |Elen går åt vänster genom mittendelen
 S1       |S3       |Kortslutning!
 S2       |S4       |Kortslutning!
 
-En H-brygga är farlig för att det är lätt att få kortslutning.
+En H-brygga är farlig eftersom det är lätt att få kortslutning.
 
-![Smiley](EmojiSmiley.png) | Kortslutning betyder att el kan gå fritt (dvs utan motstånd) från plus till minus
+![Smiley](EmojiSmiley.png) | Kortslutning betyder att el kan gå fritt (dvs. utan motstånd) från plus till minus
 :-------------:|:----------------------------------------:
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Fritt gående el värmer upp sladdarna
@@ -173,7 +173,7 @@ S2  |?
 S3  |?
 S4  |?
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det är förvirrande att 'S1' hör till ett relä (istället för en sladd). Inget problem för oss då!
+![Smiley med solglasögon](EmojiSunglasses.png) | Det är förvirrande att 'S1' hör till ett relä (i stället för en sladd). Inget problem för oss då!
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -184,8 +184,8 @@ Relä|Sladd |Varför
 ----|------|--------------------------------------------------------------------
 S1  |4     |Kopplat till GND och det korta benet på den blåa lysdioden
 S2  |1     |Kopplat till 5V och det långa benet på den blåa lysdioden
-S3  |3     |Kopplat till GND och 'fel minus sida' (långa benet) på den blåa lysdioden
-S4  |2     |Kopplat till 5V och 'fel plus sida' (korta benet) på den blåa lysdioden
+S3  |3     |Kopplat till GND och 'fel minussida' (långa benet) på den blåa lysdioden
+S4  |2     |Kopplat till 5V och 'fel plussida' (korta benet) på den blåa lysdioden
 
 ## 23.7. Slutuppgift
 

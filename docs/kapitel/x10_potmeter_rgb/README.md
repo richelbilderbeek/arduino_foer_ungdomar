@@ -1,11 +1,11 @@
 # 10. Potentiometer
 
-Med en potentiometer kan du skicka en spänning till Arduino.
-Du kan använda denna som till exempel en volymratt.
+Med en potentiometer kan du skicka en spänning till Arduinon.
+Du kan använda den till exempel som en volymratt.
 
 ![En potentiometer](Potmeter_potmeter.jpg)
 
-I den här lektionen kommer du att lära dig:
+I den här lektionen lär du dig:
 
 - Vad en potentiometer är
 - Hur man använder en potentiometer
@@ -14,13 +14,13 @@ I den här lektionen kommer du att lära dig:
 
 Först ansluter vi bara en Arduino:
 
-![Anslut potentiometer](Potmeter_potmeter.png)
+![Anslut en potentiometer](Potmeter_potmeter.png)
 
-Jag tycker att det här borde fungera :-)
+Jag tror att det här borde fungera :-)
 
-## 10.2 Kod: avläs potentiometer med seriell monitor
+## 10.2 Kod: läs av potentiometern med den seriella monitorn
 
-Vi mäter potentiometerns position med denna kod:
+Vi mäter potentiometerns läge med den här koden:
 
 ```c++
 void setup()
@@ -36,39 +36,39 @@ void loop()
 }
 ```
 
-Detta är vad koden gör:
+Så här gör koden:
 
-- Två saker händer i "setup"-funktionen
+- Två saker händer i funktionen `setup`
     - `pinMode(A0, INPUT)`: stiftet `A0` är ett stift som läser, en ingång
-    - `Serial.begin(9600)`: den seriella monitorn skickar 9600 bitar ('nollor och ettor') per sekund
-- Två saker händer i 'loop'-funktionen
-    - `Serial.println(analogRead(A0))`: läs stift `A0` och skriv det till seriell monitor
+    - `Serial.begin(9600)`: den seriella monitorn tar emot 9600 bitar ('nollor och ettor') per sekund
+- Två saker händer i funktionen `loop`
+    - `Serial.println(analogRead(A0))`: läs av stift `A0` och skriv ut värdet till den seriella monitorn
     - `delay(100)`: vänta hundra millisekunder
 
 ## 10.3 Uppgifter
 
- 1. Ladda upp programmet. I Arduino IDE, klicka på "Serial Monitor" uppe till höger. Vad ser du?
+ 1. Ladda upp programmet. Klicka på 'Serial Monitor' uppe till höger i Arduino IDE. Vad ser du?
  2. Vrid potentiometern hela vägen åt vänster (moturs). Vilket värde ser du på den seriella monitorn?
  3. Vrid potentiometern hela vägen åt höger (medurs). Vilket värde ser du på den seriella monitorn?
 
 ## 10.4 Lösningar
 
- 1. Du ser ett tal från noll till 1024, beroende på potentiometerns position
- 2. Du ser siffran noll
- 3. Du ser numret 1023
+ 1. Du ser ett tal från noll till 1023, beroende på potentiometerns läge
+ 2. Du ser talet noll
+ 3. Du ser talet 1023
 
-## 10.5 Anslutningspotentiometer med LED
+## 10.5 Anslut potentiometern och en LED
 
 Nu ansluter vi även en LED:
 
-![Potmeter med LED](Potmeter_potmeter_en_led.png)
+![Potentiometer med LED](Potmeter_potmeter_en_led.png)
 
-OBS:
+Obs:
 
-- resistorn på lysdioden är tusen ohm (brun-svart-röd-guld)
-- LED-lampan måste vara på ett stift med PWM ('a wave')
+- motståndet till lysdioden är på tusen ohm (brunt-svart-rött-guld)
+- lysdioden måste sitta på ett stift med PWM (ett '~')
 
-## Svara på potentiometern
+## Reagera på potentiometern
 
 Nu ska vi få lysdioden att reagera på potentiometern:
 
@@ -86,36 +86,36 @@ void loop()
 }
 ```
 
-Detta är vad koden gör
+Så här gör koden:
 
-- Tre saker händer i "setup"-funktionen:
+- Två saker händer i funktionen `setup`:
     - `pinMode(A0, INPUT)`: stiftet `A0` är ett stift som läser, en ingång
-    - `pinMode(9, OUTPUT)`: stift `9` är ett stift där ström kommer ut, en utgång
-- Två saker händer i "loop"-funktionen:
-    - `analogWrite(9, analogRead(A0) / 8)`: sätt en spänning på stift 9
+    - `pinMode(9, OUTPUT)`: stift `9` är ett stift där spänning kommer ut, en utgång
+- Två saker händer i funktionen `loop`:
+    - `analogWrite(9, analogRead(A0) / 8)`: sätt spänningen på stift 9 till
      `analogRead(A0) / 8`. `analogRead(A0) / 8` betyder: läs värdet från A0
-     dividerat med åtta ('/' är en divisionsstapel).
+     delat med åtta ('/' är ett divisionstecken).
     - `delay(100)`: vänta hundra millisekunder
 
-## 10.6 Uppdrag
+## 10.6 Uppgifter
 
-- Vad händer om du ändrar divisionsnumret?
-- Vilket är det bästa värdet av talet för division/
+- Vad händer om du ändrar talet du delar med?
+- Vilket tal är bäst att dela med?
 
 ## 10.7 Lösningar
 
- 1. Med en högre siffra går ljuset mindre och mindre snabbt i fullt läge.
-    Om siffran är lägre än fyra kommer ljuset att reagera konstigt: ljuset kommer först att gå snabbare,
-    sedan av och högre igen osv
- 2. Bästa siffran är fyra. Eftersom från `analogRead` kommer som mest 1023, medan med `analogWrite`
-    kan skriva högst 255. 1023 dividerat med 4 är 255 resterande 3. Ardiono gör 255 av det
+ 1. Med ett högre tal når ljuset aldrig full styrka.
+    Om talet är lägre än fyra reagerar ljuset konstigt: ljuset blir först starkare,
+    sedan släcks det och blir starkare igen osv.
+ 2. Det bästa talet är fyra. `analogRead` ger som mest 1023, medan `analogWrite`
+    kan skriva högst 255. 1023 delat med 4 är 255, med resten 3. Arduinon gör 255 av det.
 
 ## 10.8 Slutuppgift
 
 - Anslut fyra lysdioder: en röd, gul, grön och blå
-- Om potentiometern är ända till vänster ska ingen lysdiod lysa.
-- När potentiometern vrids mer åt höger tänds den gröna lysdioden
-- Om potentiometern vrids ännu mer åt höger, tänds den gula lysdioden
-- Om potentiometern vrids ännu mer åt höger, tänds den röda lysdioden
-- Den blå lysdioden lyser långsamt när du svänger mer åt höger
+- Om potentiometern är vriden helt till vänster ska ingen lysdiod lysa.
+- När potentiometern vrids mer åt höger tänds den gröna lysdioden.
+- Om potentiometern vrids ännu mer åt höger tänds den gula lysdioden.
+- Om potentiometern vrids ännu mer åt höger tänds den röda lysdioden.
+- Den blå lysdioden lyser starkare och starkare ju mer du vrider åt höger.
 

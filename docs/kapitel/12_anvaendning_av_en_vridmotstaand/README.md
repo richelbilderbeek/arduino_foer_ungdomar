@@ -1,4 +1,4 @@
-# Lektion 12: Användning av en vridmotstånd
+# Lektion 12: Användning av ett vridmotstånd
 
 Under den här lektionen ska vi ansluta vridmotstånd till en Arduino!
 
@@ -8,15 +8,15 @@ Bygg upp den här kretsen:
 
 ![12.1. Krets 1](anvaendning_av_en_vridmotstaand_1.png)
 
-Skulle lysdioder lysa hela tiden? Gör vridmotstånd nåt?
+Borde lysdioderna lysa hela tiden? Gör vridmotstånden något?
 
 \pagebreak
 
 ### 12.1. Svar
 
-Båda lysioder skulle hela tiden lysa.
-Båda vridmotstånd gör ingenting.
-Nu är vi säkert att lysdioder funkar!
+Båda lysdioderna ska lysa hela tiden.
+Vridmotstånden gör ingenting.
+Nu vet vi säkert att lysdioderna funkar!
 
 Om inte, fråga om hjälp!
 
@@ -26,17 +26,17 @@ Bygg upp den här kretsen:
 
 ![12.2. Krets 2](anvaendning_av_en_vridmotstaand_2.png)
 
-Skulle lysdioder lysa hela tiden? Gör vridmotstånd nåt?
+Borde lysdioderna lysa hela tiden? Gör vridmotstånden något?
 
 \pagebreak
 
 ### 12.2. Svar
 
-Lysdioden på höger skulle lysar om vridmotståndet på höger är vridat
-helt till vänster (dws. emot klockan).
-Lysdioden på vänster skulle lysar om vridmotståndet på vänster är vridat
-helt till höger (dws. med klockan).
-Nu är vi säkert att vridmotstånd funkar!
+Den högra lysdioden ska lysa om det högra vridmotståndet är vridet
+helt till vänster (dvs. moturs).
+Den vänstra lysdioden ska lysa om det vänstra vridmotståndet är vridet
+helt till höger (dvs. medurs).
+Nu vet vi säkert att vridmotstånden funkar!
 
 Om inte, fråga om hjälp!
 
@@ -46,18 +46,18 @@ Bygg upp den här kretsen:
 
 ![12.3. Krets 3](anvaendning_av_en_vridmotstaand_3.png)
 
-Skulle lysdioder lysa hela tiden? Gör vridmotstånd nåt?
+Borde lysdioderna lysa hela tiden? Gör vridmotstånden något?
 
 \pagebreak
 
 ### 12.3. Svar
 
-Lysdioden lyser aldrig, för den får ingen 5V.
-Båda vridmotstånd gör ingenting.
+Lysdioderna lyser aldrig, eftersom de inte får några 5 V.
+Vridmotstånden gör ingenting.
 
 ## 12.4. Kod 1
 
-Uploada den här koden:
+Ladda upp den här koden:
 
 ```c++
 void setup()
@@ -72,29 +72,29 @@ void loop()
 }
 ```
 
-Efter uploadning, klick på 'Tools | Serial Plotter':
+Efter uppladdningen klickar du på 'Tools | Serial Plotter':
 
-![Klick på 'Tools | Serial Plotter'](anvaendning_av_en_vridmotstaand_serial_plotter.png)
+![Klicka på 'Tools | Serial Plotter'](anvaendning_av_en_vridmotstaand_serial_plotter.png)
 
-Vad ser du när du vrider vridmotstånd åt vänster?
-Vad ser du när du vrider vridmotstånd åt höger?
+Vad ser du när du vrider vridmotstånden åt vänster?
+Vad ser du när du vrider vridmotstånden åt höger?
 Varför är det så?
 
 \pagebreak
 
 ### 12.4. Svar
 
-![12.4. Serial Plotter visar att saker ändrar sig](anvaendning_av_en_vridmotstaand_serial_plot_1.png)
+![12.4. Serial Plotter visar att värdena ändras](anvaendning_av_en_vridmotstaand_serial_plot_1.png)
 
-När du vrider vänstra vridmotståndet ändrar värden i Serial Plotter.
-Det är för att detta vridmotståndet är använt i programmet: den är
-sammenkopplat till stiftet `A0`.
+När du vrider det vänstra vridmotståndet ändras värdena i Serial Plotter.
+Det beror på att det här vridmotståndet används i programmet: det är
+kopplat till stiftet `A0`.
 
-Vridmotståndet åt höger gör ingenting: vi aldrig använder `A1` i programmet.
+Det högra vridmotståndet gör ingenting: vi använder aldrig `A1` i programmet.
 
 ## 12.5. Kod 2
 
-Uploada den här koden:
+Ladda upp den här koden:
 
 ```c++
 void setup()
@@ -109,28 +109,28 @@ void loop()
 }
 ```
 
-Vad gissar du att du ska ser när du vrider vänstra vridmotståndet?
-Vad gissar du att du ska ser när du vrider högra vridmotståndet?
+Vad gissar du att du kommer att se när du vrider det vänstra vridmotståndet?
+Vad gissar du att du kommer att se när du vrider det högra vridmotståndet?
 Varför trodde du det?
 
 \pagebreak
 
 ### 12.5. Svar
 
-![12.5. Serial Plotter visar att saker inte ändrar sig](anvaendning_av_en_vridmotstaand_serial_plot_2.png)
+![12.5. Serial Plotter visar att värdena inte ändras](anvaendning_av_en_vridmotstaand_serial_plot_2.png)
 
-Vänstervridmotståndet gör ingenting, för att den är inte använt
+Det vänstra vridmotståndet gör ingenting, eftersom det inte används
 i programmet.
 
-När du vrider högra vridmotståndet ändrar värden i Serial Plotter.
-Det är för att detta vridmotståndet är använt i programmet: den är
-sammenkopplat till stiftet `A1`.
-Skillnad är att värder i Serial Plotter gå i annat riktning när du vrider
-vridmotståndet i relation med andra vridmotståndet.
+När du vrider det högra vridmotståndet ändras värdena i Serial Plotter.
+Det beror på att det här vridmotståndet används i programmet: det är
+kopplat till stiftet `A1`.
+Skillnaden är att värdena i Serial Plotter går åt andra hållet när du vrider
+det här vridmotståndet, jämfört med det andra vridmotståndet.
 
 ## 12.6. Kod 3
 
-Uploada den här koden:
+Ladda upp den här koden:
 
 ```c++
 void setup()
@@ -156,7 +156,7 @@ Vad gissar du att koden gör? Vad händer? Varför?
 
 ![12.6. Serial Plotter visar två linjer](anvaendning_av_en_vridmotstaand_serial_plot_3.png)
 
-Nu ser du båda två linjer i Serial Plotter tillsammans.
+Nu ser du båda linjerna i Serial Plotter samtidigt.
 
 ## 12.7. Krets 4
 
@@ -164,8 +164,8 @@ Bygg upp den här kretsen:
 
 ![12.7. Krets 4](anvaendning_av_en_vridmotstaand_4.png)
 
-Upload koden igen och kolla i Serial Plotter.
-Kan du gissar hur Serial Plotter ser ut nu? Varför?
+Ladda upp koden igen och kolla i Serial Plotter.
+Kan du gissa hur Serial Plotter ser ut nu? Varför?
 
 \pagebreak
 
@@ -173,8 +173,8 @@ Kan du gissar hur Serial Plotter ser ut nu? Varför?
 
 ![12.7. Svar](anvaendning_av_en_vridmotstaand_serial_plot_4.png)
 
-Nu har båda vridmotstånd samma effect på värde i Serial Plotter.
-På den här vis funkar vridmotstånd som man tror att det skulle.
+Nu har båda vridmotstånden samma effekt på värdena i Serial Plotter.
+På det här sättet funkar vridmotstånden som man tror att de ska.
 
 ## 12.8. Krets 5
 
@@ -182,18 +182,18 @@ Bygg upp den här kretsen:
 
 ![12.8. Krets 5](anvaendning_av_en_vridmotstaand_5.png)
 
-Upload koden igen och kolla i Serial Plotter.
-Kan du gissar vad lysdioder ska göra nu? Varför?
+Ladda upp koden igen och kolla i Serial Plotter.
+Kan du gissa vad lysdioderna ska göra nu? Varför?
 
 \pagebreak
 
 ### 12.8. Svar
 
-Lysdioder fortfarande gör ingenting, för at den är aldrig använd i koden.
+Lysdioderna gör fortfarande ingenting, eftersom de aldrig används i koden.
 
 ## 12.9. Kod 4
 
-Uploada den här koden:
+Ladda upp den här koden:
 
 ```c++
 void setup()
@@ -217,28 +217,28 @@ Vad gissar du att koden gör? Vad händer? Varför?
 
 ### 12.9. Svar
 
-Nu funkar vänstra vridmotstånd som en dimmer för vänstra lysdioden.
-Det gäller för högra vridmotståndet och lysdioden också.
+Nu funkar det vänstra vridmotståndet som en dimmer för den vänstra lysdioden.
+Samma sak gäller för det högra vridmotståndet och den högra lysdioden.
 
 ## 12.10. Slutuppgift
 
-Försammla:
+Hämta:
 
 - 1 dator
 - 1 Arduino
-- 1 USB sladd
+- 1 USB-sladd
 - 1 kopplingsdäck
-- 2 1.000 Ohm motstånd
-- 2 lysdiod
+- 2 motstånd på 1 000 Ohm
+- 2 lysdioder
 - 2 vridmotstånd
-- tillräckligt mycket sladdar
+- tillräckligt många sladdar
 
-På dator: har redo koden!
+På datorn: ha koden redo!
 
-Läs slutuppgift först, för att du har 15 minuten.
+Läs slutuppgiften först, för du har 15 minuter på dig.
 
-- Steg 1: Fråga någon för att examinera. Den där person får inte hjälpa dig!
+- Steg 1: Be någon att examinera dig. Den personen får inte hjälpa dig!
 
-Start en timer och gör följande:
+Starta en timer och gör följande:
 
-- Steg 2: Bygg upp sista krets från början, uploada koden och visar att allt funkar
+- Steg 2: Bygg upp den sista kretsen från början, ladda upp koden och visa att allt funkar

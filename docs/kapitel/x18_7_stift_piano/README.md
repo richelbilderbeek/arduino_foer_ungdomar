@@ -1,20 +1,20 @@
-# Lektion 18: 7-stifts piano
+# Lektion 18: 7-stiftspiano
 
-I den här lektionen ska vi göra ett enkelt piano som använder 7 stift.
+I den här lektionen ska vi bygga ett enkelt piano som använder 7 stift.
 
-![En pino](18_pino.jpg)
+![Ett piano](18_pino.jpg)
 
-> En pino
+> Ett piano
 
 \pagebreak
 
-## Lektion 18: 7-stifts piano: Uppgift 1
+## Lektion 18: 7-stiftspiano: Uppgift 1
 
-Anslut figuren 'A pin'.
+Koppla enligt figuren 'Ett stift'.
 
-![En nål](18_7_pin_piano_1.png)
+![Ett stift](18_7_pin_piano_1.png)
 
-Sätt den här koden på din Arduino:
+Ladda upp den här koden till din Arduino:
 
 ```c++
 const int speaker_pin = 8;
@@ -36,12 +36,12 @@ void loop()
 }
 ```
 
-Vi gör ett piano. Detta är den första tangenten med en tonhöjd på 175 Hertz.
-Men det finns ett fel i koden! Fixa koden.
+Vi bygger ett piano. Det här är den första tangenten, med en tonhöjd på 175 Hertz.
+Men det finns ett fel i koden! Rätta koden.
 
 \pagebreak
 
-## Lektion 18: 7-stifts piano: Lösning 1
+## Lektion 18: 7-stiftspiano: Lösning 1
 
 ```c++
 const int speaker_pin = 8;
@@ -63,29 +63,29 @@ void loop()
 }
 ```
 
-![Smiley med fluga](EmojiBowtie.png) | Ah, 'digitalRead' ska vara 'HIGH' istället för 'LOW'!
+![Smiley med fluga](EmojiBowtie.png) | Ah, `LOW` ska vara `HIGH` vid `digitalRead`!
 :-------------:|:----------------------------------------:
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Om koden *fungerade*, vände du GND och 5V
+![Smiley med solglasögon](EmojiSunglasses.png) | Om koden *fungerade* har du kastat om GND och 5V
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## Lektion 18: 7-stifts piano: Uppgift 2
+## Lektion 18: 7-stiftspiano: Uppgift 2
 
-Bygg en andra nyckel på stift 3.
+Bygg en andra tangent på stift 3.
 Den behöver också ett eget motstånd.
-Detta bör ha en tonhöjd på 196 Hertz.
+Den ska ha en tonhöjd på 196 Hertz.
 
-![Smiley med fluga](EmojiBowtie.png) | Att bygga en andra knapp är precis som den första
+![Smiley med fluga](EmojiBowtie.png) | Att bygga en andra knapp går till precis som med den första
 :-------------:|:----------------------------------------:
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Koden för den andra knappen går också som den första
+![Smiley med solglasögon](EmojiSunglasses.png) | Koden för den andra knappen fungerar också som för den första
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## Lektion 18: 7-stifts piano: Lösning 2
+## Lektion 18: 7-stiftspiano: Lösning 2
 
 ![Lösning 2](18_7_pin_piano_2.png)
 
@@ -118,19 +118,19 @@ void loop()
 
 \pagebreak
 
-## Lektion 18: 7-stifts piano: Uppgift 3
+## Lektion 18: 7-stiftspiano: Uppgift 3
 
-Bygg en tredje nyckel på stift 4.
+Bygg en tredje tangent på stift 4.
 Den behöver också ett eget motstånd.
-Nyckeln ska ha en stigning på 220 Hertz.
+Tangenten ska ha en tonhöjd på 220 Hertz.
 
-![En riktig Grunninger kan redan bli vild!](18_kim_feenstra_vader_ja.png)
+![En riktig Groninger kan redan spela vilt!](18_kim_feenstra_vader_ja.png)
 
-> En riktig Grunninger kan redan bli vild!
+> En riktig Groninger kan redan spela vilt!
 
 \pagebreak
 
-## Lektion 18: 7-stifts piano: Lösning 3
+## Lektion 18: 7-stiftspiano: Lösning 3
 
 ![Lösning 3](18_7_pin_piano_3.png)
 
@@ -170,14 +170,14 @@ void loop()
 
 \pagebreak
 
-## Lektion 18: 7-pin Piano: Final Assignment
+## Lektion 18: 7-stiftspiano: Slutuppgift
 
-Gör ett piano med sju tangenter. Se figur 'Frekvenser' för övriga nummer.
+Bygg ett piano med sju tangenter. Se figuren 'Frekvenser' för resten av tonerna.
 
-![Frequenser](18_frequenties.png)
+![Frekvenser](18_frequenties.png)
 
-> Frequenser
+> Frekvenser
 
-![Pianister går vilda på ditt piano!](18_jan_vayne.jpeg)
+![Pianister blir vilda av ditt piano!](18_jan_vayne.jpeg)
 
-> Pianister går vilda på ditt piano!
+> Pianister blir vilda av ditt piano!

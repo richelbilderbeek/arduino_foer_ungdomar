@@ -3,7 +3,7 @@
 
 ![Bok 14: bare-bone Arduino](framsida_14.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|--------------------------------
 40 |Arduino som ISP
 41 |Bare-bone Arduino

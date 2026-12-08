@@ -4,16 +4,16 @@ Under den här lektionen ska vi använda en joystick!
 
 ## 15.1. Elkretsen
 
-![Schemat av kopplingen](anvaendning_av_en_joystick_schema.png)
+![Kopplingsschemat](anvaendning_av_en_joystick_schema.png)
 
-> Schemat av kopplingen
+> Kopplingsschemat
 
-Koppla tillsammans som schemat och förbind Arduino till en dator.
-Det er den långsta ben av RGB ljusdiod som skulle kopplades till GND.
+Koppla ihop enligt schemat och anslut Arduinon till en dator.
+Det längsta benet på RGB-lysdioden ska kopplas till GND.
 
 \pagebreak
 
-## 15.2. Ett lysdiod
+## 15.2. En lysdiod
 
 Ladda upp den här koden:
 
@@ -39,17 +39,17 @@ Kör koden och rör joysticken. Vad ser du?
 
 ### 15.2. Svar
 
-Om du inte rör joysticken är färgen röd, eller grön eller blå:
-det beror på typ av RGB lysdiod (bäst vore den röd, för att det
-skulle stämma med koden).
-Om du rör joysticken i ena rikting kan du ändra ljusstyrka.
-Om du rör joysticken i andra rikting ändrar färgen sig inte.
+Om du inte rör joysticken är färgen röd, grön eller blå:
+det beror på vilken typ av RGB-lysdiod du har (helst röd, eftersom det
+stämmer med koden).
+Om du rör joysticken i ena riktningen kan du ändra ljusstyrkan.
+Om du rör joysticken i den andra riktningen ändras ingenting.
 
 ## 15.3. Vad koden betyder
 
-Kolla igenom kod.
+Läs igenom koden.
 
-Kan du översätta varje mening till svenska?
+Kan du översätta varje rad till svenska?
 
 ### 15.3. Svar
 
@@ -57,22 +57,22 @@ Kan du översätta varje mening till svenska?
 const int pin_joy_x{A0};
 ```
 
-> Kära dator, minns en variabel kallades `pin_joy_x`, som
-> är en helvärtstal som kan inte ändrar sig, med initiälvärd `A0`
+> Kära dator, kom ihåg en variabel som heter `pin_joy_x`, som
+> är ett heltal som inte kan ändras, med startvärdet `A0`
 
 ```c++
 const int pin_led_r{9};
 ```
 
-> Kära dator, minns en variabel kallades `pin_led_r`, som
-> är en helvärtstal som kan inte ändrar sig, med initiälvärd `9`
+> Kära dator, kom ihåg en variabel som heter `pin_led_r`, som
+> är ett heltal som inte kan ändras, med startvärdet `9`
 
 ```c++
 void setup() {}
 ```
 
-> Kära dator, göra detta mellan parantheser
-> ett gång i början av programmet
+> Kära dator, gör det som står inom måsvingarna
+> en gång i början av programmet
 
 \pagebreak
 
@@ -80,51 +80,51 @@ void setup() {}
 pinMode(pin_joy_x, INPUT);
 ```
 
-> Kära dator, Arduino stift `pin_joy_x` är för att mäta el
+> Kära dator, Arduinons stift `pin_joy_x` är till för att mäta el
 
 ```c++
 pinMode(pin_led_r, OUTPUT);
 ```
 
-> Kära dator, Arduino stift `pin_led_r` är för att schicka el
+> Kära dator, Arduinons stift `pin_led_r` är till för att skicka ut el
 
 ```c++
 void loop() {}
 ```
 
-> Kära dator, göra detta mellan parantheser
-> för evigt, efter `setup` är färdigt
+> Kära dator, gör det som står inom måsvingarna
+> för evigt, efter att `setup` är klar
 
 ```c++
 const int joy_x{analogRead(pin_joy_x)};
 ```
 
-> Kära dator, minns en variabel kallades `joy_x`, som
-> är en helvärtstal som kan inte ändrar sig, med initiälvärd
-> det som Arduino läser av stift `pin_joy_x`
+> Kära dator, kom ihåg en variabel som heter `joy_x`, som
+> är ett heltal som inte kan ändras, med startvärdet
+> det som Arduinon läser av på stift `pin_joy_x`
 
 ```c++
 const int ljus_styrka_r{joy_x / 4};
 ```
 
-> Kära dator, minns en variabel kallades `ljus_styrka_r`, som
-> är en helvärtstal som kan inte ändrar sig, med initiälvärd
-> `ljus_styrka_r` delad med fyra
+> Kära dator, kom ihåg en variabel som heter `ljus_styrka_r`, som
+> är ett heltal som inte kan ändras, med startvärdet
+> `joy_x` delat med fyra
 
 ```c++
 analogWrite(pin_led_r, ljus_styrka_r);
 ```
 
-> Kära dator, schick `ljus_styrka_r` el till Arduino stiften `pin_led_r`
+> Kära dator, skicka `ljus_styrka_r` el till Arduinons stift `pin_led_r`
 
-## 15.4. Två lysdiod
+## 15.4. Två lysdioder
 
-Lägga till:
+Lägg till:
 
-- en variabel kallades `pin_joy_y` med initiälvärde `A1`
-- en variabel kallades `pin_led_g` med initiälvärde `10`
-- Få andra riktning av joysticken att ändra en annat färg,
-  likadant första riktning med första färg
+- en variabel som heter `pin_joy_y` med startvärdet `A1`
+- en variabel som heter `pin_led_g` med startvärdet `10`
+- Få den andra riktningen på joysticken att ändra en annan färg,
+  på samma sätt som den första riktningen ändrar den första färgen
 
 \pagebreak
 
@@ -154,14 +154,14 @@ void loop() {
 }
 ```
 
-## 15.5. Tre lysdiod
+## 15.5. Tre lysdioder
 
-Lägga till:
+Lägg till:
 
-- en variabel kallades `pin_joy_sw` med initiälvärde `A2`
-- en variabel kallades `pin_led_b` med initiälvärde `11`
-- Få knappen av joysticken att ändra en annat färg,
-  likadant första riktning med första färg
+- en variabel som heter `pin_joy_sw` med startvärdet `A2`
+- en variabel som heter `pin_led_b` med startvärdet `11`
+- Få joystickens knapp att ändra en annan färg,
+  på samma sätt som den första riktningen ändrar den första färgen
 
 \pagebreak
 
@@ -206,9 +206,9 @@ Ta bort alla sladdar.
 
 Läs igenom slutuppgiften först, för du har 10 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
 Starta en timer och gör följande:
 
-- Steg 2: Koppla allt tillsammans igen
-- Steg 3: Visar att joystick funkar: båda om du vrider och om du trycker på knappen
+- Steg 2: Koppla ihop allt igen
+- Steg 3: Visa att joysticken funkar, både när du vrider på den och när du trycker på knappen

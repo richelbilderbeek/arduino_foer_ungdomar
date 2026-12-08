@@ -1,40 +1,40 @@
 # Lektion 30: Användning av en avståndssensor
 
-En avståndssensor är en modul som kan känna om det finns en objekt
-före den.
+En avståndssensor är en modul som kan känna av om det finns ett föremål
+framför den.
 
 Under den här lektionen ska vi koppla en avståndssensor till en Arduino
-och använda den på att smidigt sätt.
+och använda den på ett smart sätt.
 
-## 30.1. Vad att koppla till stift 13
+## 30.1. Vad ska kopplas till stift 13?
 
 Anslut en Arduino till en avståndssensor och lysdiod så här:
 
-![30.1. Anslut en Arduino till avståndssensor och lysdiod](30_anvaendning_av_en_avstaandssensor.png)
+![30.1. Anslut en Arduino till en avståndssensor och en lysdiod](30_anvaendning_av_en_avstaandssensor.png)
 
-Vi ser att utgången av avståndssensor är kopplat till stift 13.
-Vi vet att stift 13 är också kopplad till den lysdioden
-som är inbyggd in Arduinon.
+Vi ser att avståndssensorns utgång är kopplad till stift 13.
+Vi vet att stift 13 också är kopplat till lysdioden
+som är inbyggd i Arduinon.
 
-Varför är det klokt att koppla avståndssensorn till stift 13 (istället
-för att koppla den röda lysioden)?
+Varför är det klokt att koppla avståndssensorn till stift 13 (i stället
+för den röda lysdioden)?
 
 \pagebreak
 
 ### 30.1. Svar
 
 Det är klokt att koppla avståndssensorn till stift 13,
-så att vi kan ser **mer**: den inbyggda lysioden visar när
+så att vi kan se **mer**: den inbyggda lysdioden visar när
 avståndssensorn ger en signal.
 
-Hade vi kopplat den röda lysdioden kopplat till stift 13,
-ser vi när Arduino schickar en signal till lysdioden.
-Att visar när en signal till lysdioden händer är dubbelt,
-för att en lysdiod lyser redan själva :-) .
+Om vi hade kopplat den röda lysdioden till stift 13
+skulle vi se när Arduinon skickar en signal till lysdioden.
+Att visa när en signal skickas till lysdioden är onödigt,
+eftersom lysdioden ju redan lyser själv :-) .
 
 ## 30.2. Att ladda upp koden
 
-Laddar upp följande kod:
+Ladda upp följande kod:
 
 ```c++
 int n = 0;
@@ -68,17 +68,17 @@ Vad händer?
 ### 30.2. Svar
 
 Lysdioden lyser när inget är i närheten
-och släcker när något är nära.
+och slocknar när något är nära.
 
-## 30.3. Vad gör saker 1?
+## 30.3. Vad gör saker? Del 1
 
-Letar efter följande radet:
+Leta efter följande rad:
 
 ```c++
 n = 100;
 ```
 
-Andrar den till:
+Ändra den till:
 
 ```c++
 n = 1000;
@@ -88,22 +88,22 @@ Vad är annorlunda nu?
 
 ### 30.3. Svar
 
-Det tar (10 gånger) längra för lysdioden att släcka efter
-en föremål har kommt för nära.
+Det tar (10 gånger) längre tid för lysdioden att slockna efter
+att ett föremål har kommit för nära.
 
 För att vara exakt: efter ändringen tar det
-1000 gånger en `delay` av en millisekund -dvs en sekund!-
-för lysioden att släcka.
+1000 gånger en `delay` på en millisekund - dvs. en sekund! -
+för lysdioden att slockna.
 
-## 30.4. Vad gör saker 2?
+## 30.4. Vad gör saker? Del 2
 
-Letar efter följande radet:
+Leta efter följande rad:
 
 ```c++
 delay(1);  
 ```
 
-Andrar den till:
+Ändra den till:
 
 ```c++
 delay(10);  
@@ -113,14 +113,14 @@ Vad är annorlunda nu?
 
 ### 30.4. Svar
 
-Det tar (10 gånger) längra för lysdioden att släcka efter
-en föremål har kommt för nära.
+Det tar (10 gånger) längre tid för lysdioden att slockna efter
+att ett föremål har kommit för nära.
 
 För att vara exakt: efter ändringen tar det
-100 gånger en `delay` av 10 millisekund -dvs en sekund!-
-för lysioden att släcka.
+100 gånger en `delay` på 10 millisekunder - dvs. en sekund! -
+för lysdioden att slockna.
 
 ## 30.5. Slutuppgift
 
-Andrär koden så att det tar fyra sekunder för lysdioden att släcka
-efter en föremål har kommt för nära.
+Ändra koden så att det tar fyra sekunder för lysdioden att slockna
+efter att ett föremål har kommit för nära.

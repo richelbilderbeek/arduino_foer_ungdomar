@@ -1,6 +1,6 @@
-# Lektion 31: Användning av neopixels
+# Lektion 31: Användning av NeoPixels
 
-Under den här lektion gör vi Blink med NeoPixels.
+Under den här lektionen gör vi Blink med NeoPixels.
 
 ![FLORAbrella, ett paraply med NeoPixels](florabrella-led-umbrella-with-ne.jpg)
 
@@ -10,7 +10,7 @@ Under den här lektion gör vi Blink med NeoPixels.
 
 ## 31.1. Att installera biblioteket
 
-Försöker att ladda upp följande kod till Arduinon:
+Försök att ladda upp följande kod till Arduinon:
 
 ```c++
 #include <Adafruit_NeoPixel.h>
@@ -40,23 +40,23 @@ void loop()
 }
 ```
 
-![Smiley med fluga](EmojiBowtie.png) | Detta är koden likadant lektion 1
+![Smiley med fluga](EmojiBowtie.png) | Den här koden liknar koden i lektion 1
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-Kankse du får ett felmelding,
+Kanske får du ett felmeddelande,
 `Adafruit_Neopixel.h: no such file or directory`:
 
-![Felmelding `Adafruit_Neopixel.h: no such file or directory`](library_missing.png)
+![Felmeddelande `Adafruit_Neopixel.h: no such file or directory`](library_missing.png)
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`#include <Adafruit_NeoPixel.h>`|Ladda biblioteket för att använda neopixlar
+`#include <Adafruit_NeoPixel.h>`|'Ladda biblioteket för att använda NeoPixlar'
 
 \pagebreak
 
-Lösningen är att installera biblioteket för att använda neopixlar.
+Lösningen är att installera biblioteket för att använda NeoPixlar.
 
 Klicka på 'Tools | Manage libraries':
 
@@ -64,8 +64,8 @@ Klicka på 'Tools | Manage libraries':
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :--------------:|:----------------------------------------:
-Tools           | verktyg
-Manage libraries| Arbeta med bibliotekar
+Tools           | Verktyg
+Manage libraries| Hantera bibliotek
 
 \pagebreak
 
@@ -73,7 +73,7 @@ Leta efter 'Adafruit NeoPixel' och klicka på 'Install':
 
 ![Leta efter 'Adafruit NeoPixel' och klicka på 'Install'](install_library.png)
 
-Ladda up koden. Nu bör den funkar!
+Ladda upp koden. Nu bör den funka!
 
 \pagebreak
 
@@ -106,42 +106,42 @@ Steg|Hur det ser ut
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`Adafruit_NeoPixel pixlar = Adafruit_NeoPixel(...)`|'Bästa dator, skapa en NeoPixel objekt'
+`Adafruit_NeoPixel pixlar = Adafruit_NeoPixel(...)`|'Kära dator, skapa ett NeoPixel-objekt'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`Adafruit_NeoPixel(antal_pixlar, ..., ....)`|'Mina NeoPixlar har så mycket lysioder'
+`Adafruit_NeoPixel(antal_pixlar, ..., ....)`|'Mina NeoPixlar har så här många lysdioder'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`Adafruit_NeoPixel(..., stift_neopixlar, ...)`|'Mina NeoPixlar är kopplat till Arduinon med den här stift'
+`Adafruit_NeoPixel(..., stift_neopixlar, ...)`|'Mina NeoPixlar är kopplade till Arduinon med det här stiftet'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`Adafruit_NeoPixel(..., ..., NEO_GRB + NEO_KHZ800)`|'Mina NeoPixlar är den här typ'
+`Adafruit_NeoPixel(..., ..., NEO_GRB + NEO_KHZ800)`|'Mina NeoPixlar är av den här typen'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`pixlar.begin()`|'Bästa dator, låt Arduino och NeoPixlar känna varann'
+`pixlar.begin()`|'Kära dator, låt Arduinon och NeoPixlarna lära känna varandra'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`pixlar.setPixelColor(0, ...)`|'Bästa dator, sätt färgen av den nollde lysdioden'
+`pixlar.setPixelColor(0, ...)`|'Kära dator, ställ in färgen på den nollte lysdioden'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`Adafruit_NeoPixel::Color(32, 0, 0)`|'Bästa dator, färgen är rod'
+`Adafruit_NeoPixel::Color(32, 0, 0)`|'Kära dator, färgen är röd'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:------------------------------------------------:
-`pixlar.show()`|'Bästa dator, låt lysdioderna visa sina färger.'
+`pixlar.show()`|'Kära dator, låt lysdioderna visa sina färger.'
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Har du glömt här ljusfärger smälta sammans? Se figuret nedåt
+![Smiley med solglasögon](EmojiSunglasses.png) | Har du glömt hur ljusfärger blandas? Se figuren nedan
 :-------------:|:----------------------------------------:
 
 ![Färgcirkeln](faergcirkel.png)
 
-> Färgcirkeln. Här kan du ser att gul är en blandning av röd och grön.
+> Färgcirkeln. Här kan du se att gult är en blandning av rött och grönt.
 
 Färg  |Röd|Grön|Blå
 ------|---|----|----
@@ -153,12 +153,12 @@ Blå   |0  |0   |32
 
 ## 31.3. Att blinka två lysdioder
 
-I koden nu blinkar den första lysdiod.
+Nu blinkar den första lysdioden i koden.
 
-Ändra koden nu så, att den andra lysdioden lyser
-grön när den röda lysdioden är släckt.
+Ändra nu koden så att den andra lysdioden lyser
+grönt när den röda lysdioden är släckt.
 
-Steg|Hur det ska ser ut
+Steg|Hur det ska se ut
 ----|--------------------------------------------------
 1   |![:red_circle:](EmojiRedCircle.png) ![:black_circle:](EmojiBlackCircle.png)
 2   |![:black_circle:](EmojiBlackCircle.png) ![:green_circle:](EmojiGreenCircle.png)
@@ -201,11 +201,11 @@ void loop()
 
 ## 31.4. Att blinka tre lysdioder
 
-I koden nu blinkar den först två lysioder.
+Nu blinkar de två första lysdioderna i koden.
 
-Ändra koden nu så, att en tredje lysdioden lyser i blåt.
+Ändra nu koden så att en tredje lysdiod lyser blått.
 
-Steg|Hur det ska ser ut
+Steg|Hur det ska se ut
 ----|--------------------------------------------------
 1   |![:red_circle:](EmojiRedCircle.png) ![:black_circle:](EmojiBlackCircle.png) ![:black_circle:](EmojiBlackCircle.png)
 2   |![:black_circle:](EmojiBlackCircle.png) ![:green_circle:](EmojiGreenCircle.png) ![:black_circle:](EmojiBlackCircle.png)
@@ -254,9 +254,9 @@ void loop()
 
 \pagebreak
 
-## 31.5. Att lysa mer pixlar
+## 31.5. Att tända fler pixlar
 
-Koden här nere lysar alla pixlar gradvis.
+Koden här nedanför tänder alla pixlar en i taget.
 
 ```c++
 #include <Adafruit_NeoPixel.h>
@@ -285,13 +285,13 @@ void loop()
 }
 ```
 
-Andra koden att den gör lysdioderna blåa istället.
+Ändra koden så att den gör lysdioderna blå i stället.
 
 \pagebreak
 
 ### 31.5. Svar
 
-Dett finns bara en skillnad:
+Det finns bara en skillnad:
 
 ```c++
 pixlar.setPixelColor(vilken_led, Adafruit_NeoPixel::Color(32, 0, 0));
@@ -303,15 +303,15 @@ blir
 pixlar.setPixelColor(vilken_led, Adafruit_NeoPixel::Color(0, 0, 32));
 ```
 
-## 31.6. Blå är med
+## 31.6. Blått är med
 
-Använd nu inte ett blaa väde på `32`, utan av `vilken_led`. Vad ser du?
+Använd nu inte värdet `32` för blått, utan `vilken_led`. Vad ser du?
 
 \pagebreak
 
 ### 31.6. Svar
 
-Koden blir ändrat från ...
+Koden ändras från ...
 
 ```c++
 pixlar.setPixelColor(vilken_led, Adafruit_NeoPixel::Color(0, 0, 32));
@@ -323,7 +323,7 @@ till den här:
 pixlar.setPixelColor(vilken_led, Adafruit_NeoPixel::Color(0, 0, vilken_led));
 ```
 
-För att där koden blir för långt, man skriver detta på flera rad:
+Eftersom koden blir för lång skriver man den på flera rader:
 
 ```c++
 pixlar.setPixelColor(
@@ -332,17 +332,17 @@ pixlar.setPixelColor(
 );
 ```
 
-Du ser nu att lysdioderna lyser från mörkt blå till mer och mer ljusblå.
+Du ser nu att lysdioderna lyser från mörkblått till mer och mer ljusblått.
 
-## 31.7. Röd är med
+## 31.7. Rött är med
 
-Använd nu inte ett röd vaerde på `0`, utan av `32 - vilken_led`. Vad ser du?
+Använd nu inte värdet `0` för rött, utan `32 - vilken_led`. Vad ser du?
 
 \pagebreak
 
 ### 31.7. Svar
 
-Koden blir från:
+Koden ändras från:
 
 ```c++
 pixlar.setPixelColor(
@@ -360,15 +360,15 @@ pixlar.setPixelColor(
 );
 ```
 
-Du ser nu att den blåa del av ljuset fortfarande blir lysare.
-Men nu också ser du att den röda del av ljuset börjar ljusröd och
-blir mer och mer mörkrart.
-Tillsammans heter färgen magenta.
+Du ser nu att den blå delen av ljuset fortfarande blir starkare.
+Men nu ser du också att den röda delen av ljuset börjar starkt
+och blir svagare och svagare.
+Tillsammans blir färgen magenta.
 
-## 31.8. Röd ökar
+## 31.8. Rött ökar
 
-Istället för att alltid göra `vilken_led` högre,
-vi kan också göra det med en ny variabel: `roed_vaerde`.
+I stället för att alltid använda `vilken_led`
+kan vi också använda en ny variabel: `roed_vaerde`.
 Skapa en ny variabel, av typen "int", med namnet `roed_vaerde` och initialvärdet noll.
 Använd `roed_vaerde` där
 du bestämmer det röda värdet på en lysdiod.
@@ -378,8 +378,8 @@ Låt `roed_vaerde` öka med 1 varje gång.
 
 ### 31.8. Svar
 
-För att lägga till variablen `roed_vaerde`,
-koden blir från
+För att lägga till variabeln `roed_vaerde`
+ändras koden från
 
 
 ```c++
@@ -393,7 +393,7 @@ int vilken_led = 0;
 int roed_vaerde = 0;
 ```
 
-För att använda den, från ...
+För att använda den, ändra från ...
 
 ```c++
 pixlar.setPixelColor(
@@ -411,7 +411,7 @@ pixlar.setPixelColor(
 );
 ```
 
-For att öka rödvärdet, ändra koden från ...
+För att öka rödvärdet, ändra koden från ...
 
 ```c++
 vilken_led = vilken_led + 1;
@@ -424,21 +424,21 @@ vilken_led = vilken_led + 1;
 roed_vaerde = roed_vaerde + 1;
 ```
 
-## 31.9. Blå minskar
+## 31.9. Blått minskar
 
-Istället för att alltid göra `vilken_led` högre,
-vi kan också göra det med en ny variabel: `blaa_vaerde`.
+I stället för att alltid använda `vilken_led`
+kan vi också använda en ny variabel: `blaa_vaerde`.
 Skapa en ny variabel, av typen `int`, med namnet `blaa_vaerde` och initialvärdet 32.
-Använd `blaa_vaerde` där du bestämmer det blåa värdet på en lysdiod.
+Använd `blaa_vaerde` där du bestämmer det blå värdet på en lysdiod.
 Låt `blaa_vaerde` minska med 1 varje gång.
 
 \pagebreak
 
 ### 31.9. Svar
 
-För att lägga till variablen `blaa_vaerde`
+För att lägga till variabeln `blaa_vaerde`
 med initialvärdet `32`,
-koden blir från ...
+ändras koden från ...
 
 
 ```c++
@@ -453,7 +453,7 @@ int blaa_vaerde = 32;
 ```
 
 
-För att använda den, från ...
+För att använda den, ändra från ...
 
 ```c++
 pixlar.setPixelColor(
@@ -471,7 +471,7 @@ pixlar.setPixelColor(
 );
 ```
 
-For att minska blåvärdet, ändra koden från ...
+För att minska blåvärdet, ändra koden från ...
 
 ```c++
 roed_vaerde = roed_vaerde + 1;
@@ -486,15 +486,15 @@ blaa_vaerde = blaa_vaerde - 1;
 
 ## 31.10. Pixlar loopar
 
-Vår maskin gör nu igenom all lysdioder bara en gång.
+Vårt program går nu igenom alla lysdioder bara en gång.
 Använd en `if`-sats: om `vilken_led` är större än `antal_pixlar`,
-så ska `vilken_led` blir noll igen.
+så ska `vilken_led` bli noll igen.
 
 \pagebreak
 
 ### 31.10. Svar
 
-Koden blär ändrat från ...
+Koden ändras från ...
 
 ```c++
 if (vilken_led > antal_pixlar) vilken_led = 0;
@@ -507,17 +507,17 @@ blaa_vaerde = blaa_vaerde - 1;
 if (vilken_led > antal_pixlar) vilken_led = 0;
 ```
 
-## 31.11. Röd loopar
+## 31.11. Rött loopar
 
-I vårt program nu överstiger röttvärdet 32.
-Använd en `if`-sats: om dett röda värdet är större än 32,
-att dett röda värdet blir noll.
+I vårt program blir rödvärdet nu större än 32.
+Använd en `if`-sats: om det röda värdet är större än 32,
+så ska det röda värdet bli noll.
 
 \pagebreak
 
 ### Svar
 
-Koden blir från ...
+Koden ändras från ...
 
 ```c++
 if (vilken_led > antal_pixlar) vilken_led = 0;
@@ -530,18 +530,18 @@ if (vilken_led > antal_pixlar) vilken_led = 0;
 if (roed_vaerde > 32) roed_vaerde = 0;
 ```
 
-## 31.12. Blå loopar
+## 31.12. Blått loopar
 
-I vårt program nu gåt blåttvärdet under noll,
-även om det gör ingenting i praktiken.
-Använd en `if`-sats: om dett blåa värdet är mindre än noll,
-att dett blåa värdet blir 32.
+I vårt program går blåvärdet nu under noll,
+även om det inte gör något i praktiken.
+Använd en `if`-sats: om det blå värdet är mindre än noll,
+så ska det blå värdet bli 32.
 
 \pagebreak
 
 ### 31.12. Svar
 
-Koden blir från ...
+Koden ändras från ...
 
 ```c++
 if (roed_vaerde > 32) roed_vaerde = 0;
@@ -558,8 +558,8 @@ if (blaa_vaerde < 0) blaa_vaerde = 32;
 
 Skapa en ny variabel `groent_vaerde`, som bestämmer det gröna värdet
 för lysdioderna.
-Den här får hela tiden gå med två (istället för ett).
-Om detta värdet är över 32, måste den blir noll igen.
+Det ska hela tiden öka med två (i stället för med ett).
+Om värdet är över 32 måste det bli noll igen.
 
 <!--
 

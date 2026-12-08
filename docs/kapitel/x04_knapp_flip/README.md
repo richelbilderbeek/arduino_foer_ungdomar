@@ -56,8 +56,8 @@ void loop()
 boolean ar_pa = false;
 ```
 
-I början av `loop`, använd ett `if` för att se om knappen är
-nedtryckt. Om så är fallet, ställ in `ar_pa` till `true`:
+Använd en `if`-sats i början av `loop` för att se om knappen är
+nedtryckt. Om så är fallet, sätt `ar_pa` till `true`:
 
 ```c++
 if (/* knappen är nedtryckt */)
@@ -66,17 +66,17 @@ if (/* knappen är nedtryckt */)
 }
 ```
 
-Efter det första `if` i `loop`, använd ett andra `if` för att se om `ar_pa`
-är lika med `true`. Om ja, slå på LEDen. Om inte, stäng av LEDen.
+Använd efter den första `if`-satsen i `loop` en andra `if`-sats för att se om `ar_pa`
+är lika med `true`. Om ja, slå på LED:en. Om inte, stäng av LED:en.
 
 ```c++
 if (ar_pa == true)
 {
-  // slå på LEDen
+  // slå på LED:en
 }
 else
 {
-  // stäng av LEDen
+  // stäng av LED:en
 }
 ```
 
@@ -111,7 +111,7 @@ void loop()
 }
 ```
 
-När du trycker på knappen lyser LEDen för alltid.
+När du trycker på knappen lyser LED:en för alltid.
 
 \pagebreak
 
@@ -119,12 +119,12 @@ När du trycker på knappen lyser LEDen för alltid.
 
 Vi ska nu programmera att:
 
-- När du trycker på knappen tänds LEDen och förblir tänd
-- När du sedan trycker på knappen igen kommer LEDen att släckas och förbli släckt
-- När du sedan trycker på knappen igen kommer LEDen att tändas och förbli tänd
+- När du trycker på knappen tänds LED:en och förblir tänd
+- När du sedan trycker på knappen igen kommer LED:en att släckas och förbli släckt
+- När du sedan trycker på knappen igen kommer LED:en att tändas och förbli tänd
 - Och så vidare
 
-Justera `if` som kontrollerar om knappen trycks ned:
+Justera den `if`-sats som kontrollerar om knappen trycks ned:
 
 ```c++
 if (digitalRead(knapp_stift) == HIGH)
@@ -171,10 +171,10 @@ void loop()
 }
 ```
 
-![Smiley med fluga](EmojiBowtie.png) | När du trycker på knappen dimrar LEDen. När du släpper knappen kommer LEDen antingen att vara tänd eller släckt för alltid
+![Smiley med fluga](EmojiBowtie.png) | När du trycker på knappen lyser LED:en svagt. När du släpper knappen kommer LED:en antingen att vara tänd eller släckt för alltid
 :-------------:|:----------------------------------------:
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Detta beror på att Arduino snabbt och ofta tänder och släcker ljuset
+![Smiley med solglasögon](EmojiSunglasses.png) | Det beror på att Arduinon snabbt och ofta tänder och släcker ljuset
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -182,14 +182,14 @@ void loop()
 ## 4.6. Knappflipp: Finjustering av knappfunktionen, uppgift 2
 
 Låt oss finjustera knappen:
-När knappen trycks ned, låt Arduino vänta 200 millisekunder innan den kör igång loopen igen.
+När knappen trycks ned, låt Arduinon vänta 200 millisekunder innan den kör igång loopen igen.
 
 \pagebreak
 
 ## 4.7. Knappflipp: Finjustering av knappfunktionen, lösning
 
-När knappen trycks ned, lägg till en `delay(200);`-regel inuti `if`.
-Detta kan göras före eller efter `if`-satserna med `ar_pa`.
+När knappen trycks ned, lägg till en rad `delay(200);` inuti `if`-satsen.
+Det kan göras före eller efter `if`-satserna med `ar_pa`.
 
 ```c++
 // ...
@@ -212,13 +212,12 @@ void loop()
 
 \pagebreak
 
-## 4.8. Knappflipp: Uppgift 3, styr två LEDar
+## 4.8. Knappflipp: Uppgift 3, styr två LED:er
 
-Vi kommer att ansluta en andra LED. Du kan byta LED genom att trycka på knappen
-mellan LEDarna.
+Vi ska ansluta en andra LED. Du kan byta mellan LED:erna genom att trycka på knappen.
 
 - Anslut en andra grön LED till stift 12
-- I koden, ändra längst upp:
+- Ändra längst upp i koden:
 
 ```c++
 // led_stift är bortkopplat
@@ -229,8 +228,8 @@ const int led_stift_gron = /* stift numret */;
 int vilken_led_pa = 1;
 ```
 
-- Se till att de två LEDarna och knappen hittas i koden, i `setup`.
-- I koden, i `loop`, ändra funktionen på knappen:
+- Se till att de två LED:erna och knappen ställs in i koden, i `setup`.
+- Ändra hur knappen fungerar i `loop` i koden:
 
 ```c++
 if (/* knappen är nedtryckt */)
@@ -245,24 +244,24 @@ if (/* knappen är nedtryckt */)
 }
 ```
 
-- I koden, i `loop`, reagerar nu på 'vilken_led_pa':
+- Låt koden i `loop` nu reagera på 'vilken_led_pa':
 
 ```c++
 if (vilken_led_pa == 1)
 {
-  // Tänder röda LEDen, släcker gröna LEDen
+  // Tänder röda LED:en, släcker gröna LED:en
 }
 if (vilken_led_pa == 2)
 {
-  // Släcker röda LEDen, tänder gröna LEDen,
+  // Släcker röda LED:en, tänder gröna LED:en,
 }
 ```
 
 \pagebreak
 
-## 4.9. Knappflipp: Styr två LEDar, lösning
+## 4.9. Knappflipp: Styr två LED:er, lösning
 
-![4.9 Knappflipp: styr två LEDar: lösning](04_knapp_flip_2_zoom.png)
+![4.9 Knappflipp: styr två LED:er, lösning](04_knapp_flip_2_zoom.png)
 
 \pagebreak
 
@@ -305,8 +304,8 @@ void loop()
 }
 ```
 
-## 4.10. Knappflipp: avsluta uppgift
+## 4.10. Knappflipp: Slutuppgift
 
-Vi kommer att ansluta en tredje LED. Du kan byta genom att trycka på knappen
-från första, till andra, till tredje LED.
+Vi ska ansluta en tredje LED. Genom att trycka på knappen kan du byta
+från den första till den andra och till den tredje LED:en.
 

@@ -1,24 +1,24 @@
-# Lektion 20: 1-pin-7-motstånd-i-serien-piano
+# Lektion 20: Piano med 1 stift och 7 motstånd i serie
 
-I den här lektionen ska vi göra ett piano som bara behöver en stift och 8 motstånd.
+I den här lektionen ska vi bygga ett piano som bara behöver ett stift och 8 motstånd.
 
 ![Med den här bråkserien kan du beräkna pi](20_leibniz.png)
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | pi är ett känt tal mellan tre och fyra
 :-------------:|:----------------------------------------:
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det har inget med pianon att göra...
+![Smiley med solglasögon](EmojiSunglasses.png) | Det har inget med piano att göra...
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## Lektion 20: 1-stift-7-motstånd-i-serien-piano: Uppgift 1
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 1
 
-Bygg 'Uppdrag 1':
+Bygg 'Uppgift 1':
 
-![Lektion 20: 1-Pin-7-Resistors-In-Series-Piano: Uppgift 1](20_1.png)
+![Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 1](20_1.png)
 
-Sätt den här koden på din Arduino:
+Ladda upp den här koden till din Arduino:
 
 ```c++
 const int speaker_pin = 8;
@@ -39,15 +39,15 @@ void loop()
 
 ```
 
-- Vilket värde får Arduino när man trycker på knappen?
-- Vilket värde får Arduino om knappen inte trycks in?
+- Vilket värde får Arduinon när man trycker på knappen?
+- Vilket värde får Arduinon när knappen inte är nedtryckt?
 
 \pagebreak
 
-## Lektion 20: 1-Pin-7-Resistors-I-Series-Piano: Lösning 1
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Lösning 1
 
 När du trycker på knappen får du värdet 0.
-Om knappen inte trycks in får du värdet 1023.
+När knappen inte är nedtryckt får du värdet 1023.
 
 ![Bild](20_1_aan.png)
 
@@ -55,21 +55,21 @@ Om knappen inte trycks in får du värdet 1023.
 
 ![Bild](20_1_uit.png)
 
-> Om knappen inte trycks in
+> När knappen inte är nedtryckt
 
 \pagebreak
 
-## Lektion 20: 1-Pin-7-Resistors-In-Series-Piano: Uppgift 2
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 2
 
-När knappen trycks ned, gör piezopip i 250 millisekunder med en frekvens på 175 Hertz.
-I slutet av "loop", låt Arduino vänta i 1 millisekund.
+När knappen trycks ned ska piezon pipa i 250 millisekunder med en frekvens på 175 Hertz.
+Låt Arduinon vänta i 1 millisekund i slutet av `loop`.
 
-![Smiley med fluga](EmojiBowtie.png) | Om du inte kommer ihåg detta, kolla föregående lektion!
+![Smiley med fluga](EmojiBowtie.png) | Om du inte kommer ihåg hur man gör, kolla föregående lektion!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## Lektion 20: 1-stift-7-motstånd-i-serien-piano: Lösning 2
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Lösning 2
 
 ```c++
 const int speaker_pin = 8;
@@ -94,22 +94,22 @@ void loop()
 }
 ```
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Åh ja, det var så det fick bli!
+![Smiley med solglasögon](EmojiSunglasses.png) | Åh ja, det var så man gjorde!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## Lektion 20: 1-Pin-7-Resistors-In-Series-Piano: Uppgift 3
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 3
 
 Bygg följande:
 
-![Lektion 20: 1-Pin-7-Resistors-In-Series-Piano: Uppgift 3](20_2.png)
+![Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 3](20_2.png)
 
-Programmera den andra knappen för att skapa en 196 Hertz-ton.
+Programmera den andra knappen så att den ger en ton på 196 Hertz.
 
 \pagebreak
 
-## Lektion 20: 1-Pin-7-Resistors-I-Series-Piano: Lösning 3
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Lösning 3
 
 ```c++
 const int speaker_pin = 8;
@@ -141,7 +141,7 @@ void loop()
 
 \pagebreak
 
-## Lektion 20: 1-stift-7-motstånd-i-serien-piano: Uppgift 4
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 4
 
 Bygg följande:
 
@@ -149,11 +149,11 @@ Bygg följande:
 
 > Uppgift 4
 
-Programmera den tredje knappen för att skapa en ton på 220 Hertz.
+Programmera den tredje knappen så att den ger en ton på 220 Hertz.
 
 \pagebreak
 
-## Lektion 20: 1-Pin-7-Resistors-I-Series-Piano: Lösning 4
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Lösning 4
 
 ```c++
 const int speaker_pin = 8;
@@ -190,11 +190,11 @@ void loop()
 
 \pagebreak
 
-## Lektion 20: 1-Pin-7-Resistors-In-Series-Piano: Uppgift 5
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 5
 
 Bygg nu en fjärde knapp själv.
 
-Programmera den fjärde knappen för att skapa en ton på 247 Hertz.
+Programmera den fjärde knappen så att den ger en ton på 247 Hertz.
 
 ![En NES-kontroller har också 4 knappar](20_nes_controller.jpeg)
 
@@ -202,9 +202,9 @@ Programmera den fjärde knappen för att skapa en ton på 247 Hertz.
 
 \pagebreak
 
-## Lektion 20: 1-stift-7-motstånd-i-serien-piano: Lösning 5
+## Lektion 20: Piano med 1 stift och 7 motstånd i serie: Lösning 5
 
-![Lektion 20: 1-Pin-7-Resistors-In-Series-Piano: Uppgift 5](20_4.png)
+![Lektion 20: Piano med 1 stift och 7 motstånd i serie: Uppgift 5](20_4.png)
 
 ```c++
 const int speaker_pin = 8;
@@ -232,9 +232,9 @@ void loop()
 
 ## Slutuppgift
 
-Komplettera pianot med sju knappar.
+Gör klart pianot med sju knappar.
 De sista tonerna är 262, 294 och 330 Hertz.
 
 ![Bild](20_amina_figarova.jpeg)
 
-> Amina Figarova behöver verkligen använder mer än sju fingrar
+> Amina Figarova behöver verkligen använda fler än sju fingrar

@@ -1,7 +1,7 @@
 # Lektion 2: Blink Blink Blink
 
 Den här lektionen kallas 'Blink Blink Blink',
-eftersom det är Blink lektionen, men med tre LEDs.
+eftersom det är Blink-lektionen, men med tre LED:er.
 
 ## 2.1: Blink Blink Blink: Blink
 
@@ -9,7 +9,7 @@ eftersom det är Blink lektionen, men med tre LEDs.
 
 \pagebreak
 
-Här är `Blink`s kod på ett annat sätt:
+Här är koden för `Blink`, skriven på ett annat sätt:
 
 ```c++
 const int led_stift = 13;
@@ -38,14 +38,14 @@ void loop()
 
 ## 2.2: Blink Blink Blink: Uppgift 1
 
-Anslut Blinkkretsen (ser uppåt) till stift 12
+Anslut Blink-kretsen (se ovan) till stift 12
 och ändra koden så att den blinkar.
 
 \pagebreak
 
 ## 2.3: Blink Blink Blink: Lösning 1
 
-![Blinka med LED på 12](02_blink_blink_blink_blink_pa_12.png)
+![Blinka med en LED på stift 12](02_blink_blink_blink_blink_pa_12.png)
 
 Du behöver bara ändra en rad:
 
@@ -65,11 +65,11 @@ void loop()
 
 ## 2.4: Blink Blink Blink: Uppgift 2
 
-Skapa en ny variabel för väntetiden, kallad `vantetid`, själv.
-`vantetid` är ett heltal med initialt värde `1000`.
+Skapa själv en ny variabel för väntetiden, som heter `vantetid`.
+`vantetid` är ett heltal med startvärdet `1000`.
 Använd `vantetid` som värde i `delay`.
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Smart! Om du läser `vantetid` vet du vad det är till för. Vid `1000` vet du inte det
+![Smiley med solglasögon](EmojiSunglasses.png) | Smart! Om du läser `vantetid` vet du vad det är till för. När du läser `1000` vet du inte det
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -94,25 +94,25 @@ void loop()
 }
 ```
 
-![Smiley med fluga](EmojiBowtie.png)| `// ... [nåt]` betyder 'koden du redan har där som handlar om vad som står inom hårdparentes'
+![Smiley med fluga](EmojiBowtie.png)| `// ... [något]` betyder 'koden du redan har där, som handlar om det som står inom hakparentesen'
 :-------------:|:----------------------------------------:
 
-## 2.6: Blink Blink Blink: Ansluter Blink Blink Blink
+## 2.6: Blink Blink Blink: Anslut Blink Blink Blink
 
 Nu är det dags att ansluta `Blink Blink Blink`:
 
 ![BlinkBlinkBlink](02_blink_blink_blink.png)
 
-- Koppla ur USB-kabeln från datorn, så att Arduino inte längre har ström
+- Koppla ur USB-kabeln från datorn, så att Arduinon inte längre har ström
 - Bygg kretsen enligt bilden
 
 \pagebreak
 
 ## 2.7: Blink Blink Blink: Uppgift 3
 
-Koppla in `Blink Blink Blink`kretsen.
-Byt namn på variabeln `led_stift` till `led_stift_1`.
-och se till att det har rätt startvärde.
+Koppla in `Blink Blink Blink`-kretsen.
+Byt namn på variabeln `led_stift` till `led_stift_1`
+och se till att den har rätt startvärde.
 
 \pagebreak
 
@@ -144,16 +144,16 @@ void loop()
 ## 2.9: Blink Blink Blink: Uppgift 4
 
 Skapa en ny variabel `led_stift_2`.
-Få först den första LEDen att tändas och släckas,
-få sedan den andra LEDen tändas och släckas efter den första.
+Få först den första LED:en att tändas och släckas,
+och få sedan den andra LED:en att tändas och släckas efter den första.
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Sättet att skriva, med "_" i stället för mellanslag t.ex. 'led_stift_2' kallas 'snake case': 'snake' är engelska för orm
+![Smiley med solglasögon](EmojiSunglasses.png) | Sättet att skriva med "_" i stället för mellanslag, t.ex. 'led_stift_2', kallas 'snake case': 'snake' är engelska för orm
 :-------------:|:----------------------------------------:
 
-![Smiley med fluga](EmojiBowtie.png) | Skulle du skriva `pinLed2`, heter det 'camel case': 'camel' är engelska för kamel
+![Smiley med fluga](EmojiBowtie.png) | Om du skriver `pinLed2` heter det 'camel case': 'camel' är engelska för kamel
 :-------------:|:----------------------------------------:
 
-![Bild](EmojiComputer.png) | Jag tänker båda är lika bra
+![Bild](EmojiComputer.png) | Jag tycker att båda är lika bra
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -189,7 +189,7 @@ void loop()
 ## 2.11: Blink Blink Blink: Uppgift 5
 
 Skapa en tredje variabel `led_stift_3`.
-Få nu alla lampor blinka samtidigt: alla på, sedan alla av.
+Få nu alla lampor att blinka samtidigt: alla på, sedan alla av.
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Det här är ganska mycket att skriva! Senare får du lära dig hur detta kan göras smartare
 :-------------:|:----------------------------------------:
@@ -226,7 +226,7 @@ void loop()
 
 ## 2.13: Blink Blink Blink: Slutuppgift
 
-Få nu LEDs lysa i ett 'Knight Rider-mönster': 1-2-3-2.
+Få nu LED:erna att lysa i ett 'Knight Rider-mönster': 1-2-3-2.
 Det måste alltid finnas exakt en LED som lyser.
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Knight Rider var en TV-serie med en talande bil.

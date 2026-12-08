@@ -15,14 +15,14 @@ Anslut en USB-kabel till din Arduino och till din dator.
 
 ## 1.2 Blink: Uppgift 1
 
-Koppla in Arduino.
+Koppla in Arduinon.
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Arduino har redan en lampa som du kan programmera.
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## 1.3 Blink: Startar Arduino IDE
+## 1.3 Blink: Starta Arduino IDE
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Vi programmerar Arduino med Arduino IDE
 :-------------:|:----------------------------------------:
@@ -33,16 +33,16 @@ Koppla in Arduino.
 Starta Arduino IDE genom att:
 
 - Klicka på genvägen på skrivbordet
-- Tryck på Windows-tangenten (nedre till vänster, mellan `Ctrl` och `Alt`). Typ
-   sedan `arduino` (små bokstäver) och sedan Enter
+- Tryck på Windows-tangenten (nere till vänster, mellan `Ctrl` och `Alt`). Skriv
+   sedan `arduino` (små bokstäver) och tryck på Enter
 
 ![Logotyp för Arduino IDE](1_blink_ide_logo.png)
 
-![Win tangent](1_win_tangent.jpg)
+![Windows-tangenten](1_win_tangent.jpg)
 
 \pagebreak
 
-Nu ser du Arduino IDEn:
+Nu ser du Arduino IDE:
 
 ![Arduino IDE](1_blink_ide.png)
 
@@ -78,7 +78,7 @@ void loop()
 :-------------:|:----------------------------------------:
 `void loop() { }`|'Kära dator, gör vad som än står inom måsvingarna hela tiden.'
 
-Skriv in koden i Arduino IDE och klicka på 'Upload' ('Ladda up').
+Skriv in koden i Arduino IDE och klicka på 'Upload' ('Ladda upp').
 
 ![Här kan du klicka på 'Upload'](1_blink_upload.png)
 
@@ -86,9 +86,9 @@ Skriv in koden i Arduino IDE och klicka på 'Upload' ('Ladda up').
 
 ## 1.5 Blink: Uppgift 2
 
-Få LEDen att blinka snabbt 10 gånger.
+Få LED:en att blinka 10 gånger snabbare.
 
-Tips: LED är nu 1000 millisekunder (1 sekund) på och 1000 millisekunder (1 sekund) av.
+Tips: LED:en är nu på i 1000 millisekunder (1 sekund) och av i 1000 millisekunder (1 sekund).
 
 \pagebreak
 
@@ -127,16 +127,16 @@ void loop()
 
 ## 1.7 Blink: Uppgift 3
 
-Få LEDen blinka så snabbt du kan. Vad ser du?
+Få LED:en att blinka så snabbt du kan. Vad ser du?
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det blir antagligen nåt du inte förväntade dig!
+![Smiley med solglasögon](EmojiSunglasses.png) | Det blir antagligen något du inte förväntade dig!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 1.8 Blink: Lösning 3
 
-Det finns fler lösningar, det här är en:
+Det finns flera lösningar, det här är en:
 
 ```c++
 void setup()
@@ -160,7 +160,7 @@ Du kommer inte längre att se lampan blinka.
 
 \pagebreak
 
-![Smiley med fluga](EmojiBowtie.png) | Ljuset blinkar, men våra ögon kan inte titta tillräckligt snabbt för att se det.
+![Smiley med fluga](EmojiBowtie.png) | Ljuset blinkar, men våra ögon kan inte uppfatta det tillräckligt snabbt för att se det.
 :-------------:|:----------------------------------------:
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
@@ -172,18 +172,18 @@ Du kommer inte längre att se lampan blinka.
 
 \pagebreak
 
-## 1.9 Blink: Anslut LED
+## 1.9 Blink: Anslut en LED
 
 Nu är det dags att bygga kretsen till Blink:
 
 ![Blink](1_blink.png)
 
-- Koppla ur USB-kabeln från datorn, så att Arduino inte längre har ström
-- Montera Blinkkretsen enligt bild
-- Montera tillbaka USB kabel till datorn
-- Om allt är bra kommer nu den röda LED att blinka tillsammans med LEDen på Arduinon.
+- Koppla ur USB-kabeln från datorn, så att Arduinon inte längre har ström
+- Montera Blink-kretsen enligt bilden
+- Sätt tillbaka USB-kabeln i datorn
+- Om allt är bra kommer nu den röda LED:en att blinka tillsammans med LED:en på Arduinon.
 
-![Smiley med fluga](EmojiBowtie.png) | Om LEDen inte lyser, vänd på den
+![Smiley med fluga](EmojiBowtie.png) | Om LED:en inte lyser, vänd på den
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -192,10 +192,10 @@ Nu är det dags att bygga kretsen till Blink:
 
 Anslut nu din LED till stift 12.
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det är en bra ide att använda stift 12 eller stift 13
+![Smiley med solglasögon](EmojiSunglasses.png) | Det är en bra idé att använda stift 12 eller stift 13
 :-------------:|:----------------------------------------:
 
-![Smiley med fluga](EmojiBowtie.png) | Använd inte stift 0 och 1 då de är speciella
+![Smiley med fluga](EmojiBowtie.png) | Använd inte stift 0 och 1, eftersom de är speciella
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -208,7 +208,7 @@ Anslut nu din LED till stift 12.
 
 ## 1.12 Blink: Uppgift 5
 
-Se nu till att LEDen på stift 12 börjar blinka dubbel så fort.
+Se nu till att LED:en på stift 12 börjar blinka dubbelt så fort.
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | LED är en förkortning av 'Light Emitting Diode'
 :-------------:|:----------------------------------------:
@@ -216,7 +216,7 @@ Se nu till att LEDen på stift 12 börjar blinka dubbel så fort.
 ![Smiley med fluga](EmojiBowtie.png) | Bra sagt! Bättre sent än aldrig!
 :-------------:|:----------------------------------------:
 
-![Smiley med fluga](EmojiBowtie.png) | LED betyder på svenska: 'Ljus givande diod'
+![Smiley med fluga](EmojiBowtie.png) | LED betyder på svenska: 'ljusemitterande diod', alltså lysdiod
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -240,8 +240,8 @@ void loop()
 
 ## 1.14 Blink: Slutuppgift
 
-Anslut LEDen till stift 11 och få den att blinka 2 gånger per sekund.
+Anslut LED:en till stift 11 och få den att blinka 2 gånger per sekund.
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Lyckades det? Visa detta för en vuxen för signatur!
+![Smiley med solglasögon](EmojiSunglasses.png) | Lyckades det? Visa det för en vuxen och få en underskrift!
 :-------------:|:----------------------------------------:
 

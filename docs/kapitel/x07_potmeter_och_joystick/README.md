@@ -1,6 +1,6 @@
 # Lektion 7: Potentiometer och joystick
 
-I den här lektionen kommer vi att använda en potentiometer,
+I den här lektionen ska vi använda en potentiometer,
 en joystick och en funktion som returnerar ett värde.
 
 ## 7.1 Potentiometer: anslut, uppgift
@@ -23,17 +23,17 @@ Höger ben     | GND
 
 ## 7.3 Potentiometer: start, uppgift
 
-- I `setup` startar den seriella monitorn vid 9600 baud
-- Skapa en variabel `vantetid` med ett värde på 100
-- Skapa en funktion `vanta_lite` som programmerar 'väntetid' i millisekunder
-   sen väntan
-- Skapa en funktion `visar_potmeter`, som tar ordet `potentiometer` till
-   seriella monitorkontroller
-- I `loop`, använd `visar_potmeter` och `vanta_lite`
+- Starta den seriella monitorn med 9600 baud i `setup`
+- Skapa en variabel `vantetid` med värdet 100
+- Skapa en funktion `vanta_lite` som väntar `vantetid`
+   millisekunder
+- Skapa en funktion `visar_potmeter`, som skickar ordet `potentiometer` till
+   den seriella monitorn
+- Använd `visar_potmeter` och `vanta_lite` i `loop`
 
 \pagebreak
 
-## 7.4 Potentiometer: uppstart, lösning
+## 7.4 Potentiometer: start, lösning
 
 ```c++
 const int vantatid = 100; //milliseconden
@@ -65,8 +65,8 @@ void loop()
 ## 7.5 Potentiometer: läs, uppgift
 
 - Skapa en variabel `potmeter_stift` med värdet `A0`.
-- I `setup`, ställ in `pinMode` för `potmeter_stift` till `INPUT`.
-- Lägg till denna funktion:
+- Ställ i `setup` in `pinMode` för `potmeter_stift` till `INPUT`.
+- Lägg till den här funktionen:
 
 ```
 int lasa_potmeter()
@@ -75,12 +75,12 @@ int lasa_potmeter()
 }
 ```
 
-- I `visar_potmeter` ersätt texten `"potentiometer"` med `lasa_potmeter()`
-- Ladda upp programmet och vrid potentiometern. Vilka siffror kommer ut?
+- Ersätt texten `"potentiometer"` i `visar_potmeter` med `lasa_potmeter()`
+- Ladda upp programmet och vrid på potentiometern. Vilka tal kommer ut?
 
 \pagebreak
 
-## 7.6 Potentiometer: avläsning, lösning
+## 7.6 Potentiometer: läs, lösning
 
 ```
 const int potmeter_stift = A0;
@@ -103,22 +103,22 @@ void visar_potmeter()
 }
 ```
 
-Siffrorna som kommer från `lasa_potmeter` är mellan noll och 1024.
+Talen som kommer från `lasa_potmeter` ligger mellan noll och 1023.
 
 \pagebreak
 
 ## 7.7 Potentiometer: styrning, uppgift
 
 - Anslut en LED till stift 11
-- Skapa en variabel 'led_stift' med rätt värde
-- I "setup", ställ in "pinMode" för "led_stift" till "OUTPUT".
-- I `visar_potmeter` lägg till denna rad:
+- Skapa en variabel `led_stift` med rätt värde
+- Ställ i `setup` in `pinMode` för `led_stift` till `OUTPUT`.
+- Lägg till den här raden i `visar_potmeter`:
 
 ```c++
 analogWrite(led_stift, lasa_potmeter());
 ```
 
-- Ladda upp och vrid potentiometern. Vad ser du?
+- Ladda upp och vrid på potentiometern. Vad ser du?
 
 \pagebreak
 
@@ -141,36 +141,36 @@ void visar_potmeter()
 }
 ```
 
-Om du vrider på potentiometern ser du att LEDen lyser fyra gånger
-sätter på.
+Om du vrider på potentiometern ser du att LED:en går från av till på
+fyra gånger.
 
 \pagebreak
 
 ## 7.9 Potentiometer: bra styrning, uppgift
 
-- Ändra följande kod...
+- Ändra följande kod ...
 
 ```c++
 analogWrite(led_stift, lasa_potmeter());
 ```
 
-... till detta:
+... till den här:
 
 ```c++
 analogWrite(led_stift, lasa_potmeter() / 4);
 ```
 
 - Vad ser du?
-- Vad tror du att `/` betyder? Tips: var ser du sådana här ränder?
+- Vad tror du att `/` betyder? Tips: var ser du sådana här snedstreck
    i matte?
 
 \pagebreak
 
 ## 7.10 Potentiometer: bra styrning, lösning
 
-- Du kan se att LEDen nu går från av till tänd när du slår på
-   potentiometern vrider sig
-- `/` betyder "delat med". Detta är samma indelningslinje som med
+- Du ser att LED:en nu går från av till tänd en gång när du vrider
+   på potentiometern
+- `/` betyder 'delat med'. Det är samma bråkstreck som i
    bråk och procent!
 
 \pagebreak
@@ -186,27 +186,27 @@ V        | A0
 H        | A1
 GND      | GND
 
-- Om du har anslutit denna rätt kan du nu styra LEDen med joysticken
+- Om du har kopplat rätt kan du nu styra LED:en med joysticken
 
 \pagebreak
 
-## 7.11 Potentiometer: anslut joystick, lösning
+## 7.12 Potentiometer: anslut joystick, lösning
 
 ![Bild](7_joystick.png)
 
 \pagebreak
 
-## 7.12 Potentiometer: läs joystick, uppgift
+## 7.13 Potentiometer: läs joystick, uppgift
 
-I koden ersätter du texten `potentiometer` med `joystick_vertical`.
-För att göra detta, använd 'Find' (CTRL-F eller 'Edit | Find') och
-använd 'Replace All' ("Ersätt alla").
+Ersätt texten `potentiometer` i koden med `joystick_vertical`.
+Använd 'Find' (CTRL-F eller 'Edit | Find') för det, och
+använd 'Replace All' ('Ersätt alla').
 
 ![Sök, klicka här på 'Ersätt alla'](7_edit_find.png)
 
 \pagebreak
 
-## 7.12 Potentiometer: läs joystick, lösning
+## 7.14 Potentiometer: läs joystick, lösning
 
 ```c++
 const int vertikal_joystick_stift = A0;
@@ -238,9 +238,9 @@ void loop()
 
 \pagebreak
 
-## 7.12 Potentiometer: slutuppgift
+## 7.15 Potentiometer: Slutuppgift
 
 - Anslut en andra LED
-- Denna andra LED ska reagera som den första LEDen, men som
+- Den andra LED:en ska reagera som den första LED:en, men när
    joysticken flyttas horisontellt
 

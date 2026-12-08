@@ -1,131 +1,131 @@
-# Lektion 10: Mätning av en vridmotstånd
+# Lektion 10: Mätning av ett vridmotstånd
 
-Under den här lektionen ska vi mäta en vridmotstånd!
+Under den här lektionen ska vi mäta ett vridmotstånd!
 
-## 10.1. Att mäta en vridmotstånd 1
+## 10.1. Att mäta ett vridmotstånd 1
 
-![10.1. Att mäta en vridmotstånd 1](maetning_av_en_vridmotstaand_1.png)
+![10.1. Att mäta ett vridmotstånd 1](maetning_av_en_vridmotstaand_1.png)
 
 \pagebreak
 
-Vrid vridknappen på multimetern till Ohm symbolen.
+Vrid vredet på multimetern till ohm-symbolen.
 Sätt på multimetern och koppla:
 
-- röda mätpinnen på den vänstra benen av vridmotstånden
-- svarta mätpinnen på den mittna benen av vridmotstånden
+- röda mätpinnen på det vänstra benet på vridmotståndet
+- svarta mätpinnen på det mittersta benet på vridmotståndet
 
-1. Vridar vridmotstånden till vänster (dws. emot klockan) till slutet. Vad visar mätningen?
+1. Vrid vridmotståndet till vänster (dvs. moturs) så långt det går. Vad visar mätningen?
 
-2. Vridar vridmotstånden till höger (dws. med klockan) till slutet. Vad visar mätningen?
+2. Vrid vridmotståndet till höger (dvs. medurs) så långt det går. Vad visar mätningen?
 
-3. Vridar vridmotstånden till vänster (dws. emot klockan) till slutet igen. Nu, vridar vridmotstånden till höger (dws med klockan) under mätningen. Vad visar mätningen?
+3. Vrid vridmotståndet till vänster (dvs. moturs) så långt det går igen. Vrid nu vridmotståndet till höger (dvs. medurs) under mätningen. Vad visar mätningen?
 
-4. Vridar vridmotstånden tillbaka till vänster (dws emot klockan) under mätningen. Vad visar mätningen?
+4. Vrid vridmotståndet tillbaka till vänster (dvs. moturs) under mätningen. Vad visar mätningen?
 
 \pagebreak
 
 ### 10.1. Svar
 
-Så här funkar vridmotståndet bra! Mätningar skull vara så här (om inte: fråga hjälp!):
+Så här funkar vridmotståndet bra! Mätningarna ska se ut så här (om inte: be om hjälp!):
 
-1. Om vridmotstånden är till mest vänster (dws. emot klockan) blir motståndet lågt,
-   till exempel noll eller ett Ohm
+1. Om vridmotståndet är vridet längst till vänster (dvs. moturs) blir motståndet lågt,
+   till exempel noll eller ett Ohm.
 
-2. Om vridmotstånden är till mest högra (dws. med klockan) blir motståndet högst,
-   till exempel tusen eller tiotusen Ohm. Värden beror på vridmotståndet.
+2. Om vridmotståndet är vridet längst till höger (dvs. medurs) blir motståndet som högst,
+   till exempel tusen eller tiotusen Ohm. Värdet beror på vridmotståndet.
 
-3. Under vridning till höger (dws med klockan) ska skärmen visar en ökning av värdet.
+3. När du vrider till höger (dvs. medurs) ska skärmen visa att värdet ökar.
 
-4. Under vridning till vänster (dws emot klockan) ska skärmen visar en nedring av värdet.
+4. När du vrider till vänster (dvs. moturs) ska skärmen visa att värdet minskar.
 
-## 10.2. Att mäta en vridmotstånd 2
+## 10.2. Att mäta ett vridmotstånd 2
 
-![10.2. Att mäta en vridmotstånd 2](maetning_av_en_vridmotstaand_2.png)
+![10.2. Att mäta ett vridmotstånd 2](maetning_av_en_vridmotstaand_2.png)
 
 \pagebreak
 
-Vrid vridmotstånden på multimetern till Ohm symbolen.
+Vrid vredet på multimetern till ohm-symbolen.
 Sätt på multimetern och koppla:
 
-- röda mätpinnen på den vänstra benen av vridmotstånden
-- svarta mätpinnen på den högra benen av vridmotstånden
+- röda mätpinnen på det vänstra benet på vridmotståndet
+- svarta mätpinnen på det högra benet på vridmotståndet
 
-1. Vridar vridmotstånden till vänster (dws. emot klockan) till slutet. Vad visar mätningen?
+1. Vrid vridmotståndet till vänster (dvs. moturs) så långt det går. Vad visar mätningen?
 
-2. Vridar vridmotstånden till höger (dws. med klockan) till slutet. Vad visar mätningen?
+2. Vrid vridmotståndet till höger (dvs. medurs) så långt det går. Vad visar mätningen?
 
-3. Vridar vridmotstånden till vänster (dws. emot klockan) till slutet igen. Nu, vridar vridmotstånden till höger (dws med klockan) under mätningen. Vad visar mätningen?
+3. Vrid vridmotståndet till vänster (dvs. moturs) så långt det går igen. Vrid nu vridmotståndet till höger (dvs. medurs) under mätningen. Vad visar mätningen?
 
-4. Vridar vridmotstånden tillbaka till vänster (dws emot klockan) under mätningen. Vad visar mätningen?
+4. Vrid vridmotståndet tillbaka till vänster (dvs. moturs) under mätningen. Vad visar mätningen?
 
 \pagebreak
 
 ### 10.2. Svar
 
-Vad du än gör, skärmet visar högsta värd du har hittat under före mätningen.
+Vad du än gör visar skärmen det högsta värdet du hittade i förra mätningen.
 
 Så här funkar vridmotståndet inte :-)
 
-## 10.3. Att mäta en vridmotstånd 3
+## 10.3. Att mäta ett vridmotstånd 3
 
-![10.3. Att mäta en vridmotstånd 3](maetning_av_en_vridmotstaand_3.png)
+![10.3. Att mäta ett vridmotstånd 3](maetning_av_en_vridmotstaand_3.png)
 
 \pagebreak
 
-Vrid vridmotstånden på multimetern till Ohm symbolen.
+Vrid vredet på multimetern till ohm-symbolen.
 Sätt på multimetern och koppla:
 
-- röda mätpinnen på den mittna benen av vridmotstånden
-- svarta mätpinnen på den högra benen av vridmotstånden
+- röda mätpinnen på det mittersta benet på vridmotståndet
+- svarta mätpinnen på det högra benet på vridmotståndet
 
-1. Vridar vridmotstånden till vänster (dws. emot klockan) till slutet. Vad visar mätningen?
+1. Vrid vridmotståndet till vänster (dvs. moturs) så långt det går. Vad visar mätningen?
 
-2. Vridar vridmotstånden till höger (dws. med klockan) till slutet. Vad visar mätningen?
+2. Vrid vridmotståndet till höger (dvs. medurs) så långt det går. Vad visar mätningen?
 
-3. Vridar vridmotstånden till vänster (dws. emot klockan) till slutet igen. Nu, vridar vridmotstånden till höger (dws med klockan) under mätningen. Vad visar mätningen?
+3. Vrid vridmotståndet till vänster (dvs. moturs) så långt det går igen. Vrid nu vridmotståndet till höger (dvs. medurs) under mätningen. Vad visar mätningen?
 
-4. Vridar vridmotstånden tillbaka till vänster (dws emot klockan) under mätningen. Vad visar mätningen?
+4. Vrid vridmotståndet tillbaka till vänster (dvs. moturs) under mätningen. Vad visar mätningen?
 
 \pagebreak
 
 ### 10.3. Svar
 
-Nu mäter du tvartomna värd av första mätningar:
+Nu mäter du de omvända värdena jämfört med den första mätningen:
 
-1. Om vridmotstånden är till mest vänster (dws. emot klockan) blir motståndet högst,
-   till exempel tusen eller tiotusen Ohm. Värden beror på vridmotståndet.
+1. Om vridmotståndet är vridet längst till vänster (dvs. moturs) blir motståndet som högst,
+   till exempel tusen eller tiotusen Ohm. Värdet beror på vridmotståndet.
 
-2. Om vridmotstånden är till mest högra (dws. med klockan) blir motståndet lågt,
-   till exempel noll eller ett Ohm
+2. Om vridmotståndet är vridet längst till höger (dvs. medurs) blir motståndet lågt,
+   till exempel noll eller ett Ohm.
 
-3. Under vridning till höger (dws med klockan) ska skärmen visar en nedring av värdet.
+3. När du vrider till höger (dvs. medurs) ska skärmen visa att värdet minskar.
 
-4. Under vridning till vänster (dws emot klockan) ska skärmen visar en ökning av värdet.
+4. När du vrider till vänster (dvs. moturs) ska skärmen visa att värdet ökar.
 
-Så här funkar vridmotståndet bra på en annat vis.
+Så här funkar vridmotståndet också bra, fast på ett annat sätt.
 
 \pagebreak
 
-## 10.4. Att mäta en vridmotstånd 4
+## 10.4. Att mäta ett vridmotstånd 4
 
-![10.4. Att mäta en vridmotstånd 4](maetning_av_en_vridmotstaand_4_annotated.png)
+![10.4. Att mäta ett vridmotstånd 4](maetning_av_en_vridmotstaand_4_annotated.png)
 
-- vrida vridmotståndet någonstans in mitten av vridning
-- mäta motstand mellan stift 1 och 2 av vridmotståndet
-- mäta motstand mellan stift 1 och 3 av vridmotståndet
-- mäta motstand mellan stift 2 och 3 av vridmotståndet
+- vrid vridmotståndet till någonstans i mitten
+- mät motståndet mellan stift 1 och 2 på vridmotståndet
+- mät motståndet mellan stift 1 och 3 på vridmotståndet
+- mät motståndet mellan stift 2 och 3 på vridmotståndet
 
-Vilka mätningar får du? Kan du hitta nån monster i mätningen?
-Vridar motstandet igen för att kontrollera dig själva!
+Vilka mätvärden får du? Kan du hitta något mönster i mätningarna?
+Vrid på vridmotståndet igen för att kontrollera dig själv!
 
 \pagebreak
 
 ### 10.4. Svar
 
-Mätet motstand mellan stift 1 och 3 av vridmotståndet är **summan**
-av den andra två!
+Det uppmätta motståndet mellan stift 1 och 3 på vridmotståndet är **summan**
+av de två andra!
 
-Nedåt finns fler exampler:
+Här är fler exempel:
 
 1 och 3|1 och 2|2 och 3
 -------|-------|-------
@@ -145,12 +145,12 @@ Hämta:
 
 Läs igenom slutuppgiften först, för du har 5 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
 Starta en timer och gör följande:
 
-- Steg 2: Visar när vridmotstånden funkar bra
+- Steg 2: Visa hur vridmotståndet ska kopplas för att funka bra
 
-- Steg 3: Visar när vridmotstånden är användt på fel sätt
+- Steg 3: Visa hur vridmotståndet används på fel sätt
 
-- Steg 4: Visar hur tre värd man kann mäta av en vridmotstånd forhålla sig med varann
+- Steg 4: Visa hur de tre värdena man kan mäta på ett vridmotstånd förhåller sig till varandra

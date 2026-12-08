@@ -4,7 +4,7 @@ Under den här lektionen ska vi ansluta flera lysdioder till en Arduino!
 
 ## 5.1. Kopplingsdäcket
 
-Vi använder ett kopplingsdäck för att ansluta grejer till Arduino.
+Vi använder ett kopplingsdäck för att ansluta grejer till en Arduino.
 
 Här ser vi ett:
 
@@ -41,12 +41,12 @@ Kolla på den här bilden:
 
 ![Krets 5.2](anslutning_av_flera_lysdioder_0.png)
 
-Den fyra långa horisontella raderna av hål kallas 'skenor'.
+De fyra långa horisontella raderna av hål kallas 'skenor'.
 
-- Två skenor levererar 5V spänning.
-   Ofta har de en röd linje brevid sig.
-- Två skenor fungerarar som jord eller GND.
-   Ofta har den en svart eller blå linje brevid sig
+- Två skenor ger 5 V spänning.
+   Ofta har de en röd linje bredvid sig.
+- Två skenor fungerar som jord eller GND.
+   Ofta har de en svart eller blå linje bredvid sig.
 
 Försök förklara:
 
@@ -65,10 +65,10 @@ gör så att kopplingsdäcket är kopplat till 5V spänning.
 Sladden mellan GND på Arduino och kopplingsdäcket
 gör så att kopplingsdäcket är kopplat till jord/GND.
 
-Sladden mellan 5V och skenorna gör så att båda skenorna kopplade dit har 5V spänning.
+Sladden mellan 5V-skenorna gör så att båda skenorna har 5 V spänning.
 
-Sladden mellan GND och skenorna gör
-så att båda skenorna kopplade dit är jordade.
+Sladden mellan GND-skenorna gör
+så att båda skenorna är jordade.
 
 ## 5.3. Krets 1: Anslut motstånden och lysdioden
 
@@ -76,11 +76,11 @@ Nu är det dags att bygga kretsen på riktigt:
 
 ![Krets 5.3](anslutning_av_flera_lysdioder_1.png)
 
-- Koppla ur USB-kabeln från datorn, så att Arduino inte längre har ström
-- Montera kretsen enligt bild
+- Koppla ur USB-kabeln från datorn, så att Arduinon inte längre har ström
+- Montera kretsen enligt bilden
 - Sätt tillbaka USB-kabeln i datorn
 
-![Smiley med fluga](EmojiBowtie.png) | Det böjda benet i ritningen symboliserar det längre benet på en lysdiod
+![Smiley med fluga](EmojiBowtie.png) | Det böjda benet på ritningen symboliserar det längre benet på en lysdiod
 :-------------:|:----------------------------------------:
 
 Lyser lysdioden? Bygg ihop kretsen och kontrollera!
@@ -89,8 +89,8 @@ Lyser lysdioden? Bygg ihop kretsen och kontrollera!
 
 ### 5.3. Svar
 
-Elen kan gå från `5V` till 5 voltsskena, igenom lysdioden och motståndet,
-till jordningsskena och fram till `GND`.
+Elen kan gå från `5V` till 5-voltsskenan, genom lysdioden och motståndet,
+till jordskenan och fram till `GND`.
 
 Så ja, det funkar! Om inte, fråga om hjälp!
 
@@ -110,7 +110,7 @@ Bygg ihop kretsen och kontrollera!
 
 ### 5.4. Svar
 
-Lysdioderna kommer båda att lysa, då båda har tillgång till `5V` och jord tack vare skenorna.
+Lysdioderna kommer båda att lysa, eftersom båda har tillgång till `5V` och jord tack vare skenorna.
 
 Så ja, det funkar! Om inte, fråga om hjälp!
 
@@ -122,14 +122,14 @@ Kolla på den här kretsen:
 
 Nu finns tre lysdioder!
 
-Tror du att nya lysdioden kommer att lysa? Varför?
+Tror du att den nya lysdioden kommer att lysa? Varför?
 Bygg ihop kretsen och kontrollera!
 
 \pagebreak
 
 ### 5.5. Svar
 
-Lysdioderna kommer alla tre att lysa, för att varje
+Lysdioderna kommer alla tre att lysa, eftersom varje
 har tillgång till `5V` och jord tack vare skenorna.
 
 Så ja, det funkar! Om inte, fråga om hjälp!
@@ -140,16 +140,16 @@ Material som krävs:
 
 - 1 dator
 - 1 Arduino
-- 1 USB sladd
+- 1 USB-sladd
 - 1 kopplingsdäck
-- 7 1.000 Ohm motstånd
+- 7 motstånd på 1 000 Ohm
 - 7 lysdioder
 - lagom många sladdar
 
-Läs hela slutuppgiften noga först, efter det har du 10 minuter.
+Läs hela slutuppgiften noga först, sedan har du 10 minuter på dig.
 
-- Steg 1: Fråga någon för att examinera. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att examinera dig. Den personen får inte hjälpa dig.
 
 Starta en timer på 10 minuter och gör följande:
 
-- Steg 2: Får 7 lysdioder att lysa
+- Steg 2: Få 7 lysdioder att lysa

@@ -1,6 +1,6 @@
 # Programmering av en robotarm
 
-Under den här lektionen ska vi programmera denna coola robotarm
+Under den här lektionen ska vi programmera den här coola robotarmen
 
 ![Robotarm](robotarm.jpg)
 
@@ -15,7 +15,7 @@ Koden nedan är helt fungerande för att styra robotarmen, varje potentiometer r
 
 Varje servo har ett spann som man måste vara inom för att servona inte ska köra utanför sitt arbetsområde, det ungefärliga spannet för varje servo är kommenterat i koden och inlagt i mapfunktionen.
 Potentiometrarna är "omvända", det vill säga att om du vrider dem max medsols så returnerar de 0 och max motsols så visar de 1023.
-Lycka till att erövra världen med din robotarm!
+Lycka till med att erövra världen med din robotarm!
 
 ## Arduinokod för robotarmen
 

@@ -3,8 +3,8 @@
 
 ![Bok 4](framsida_4.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-------------------------
-10 |Mätning av en vridmotstånd
-11 |Anslutning av en vridmotstånd
-12 |Användning av en vridmotstånd
+10 |Mätning av ett vridmotstånd
+11 |Anslutning av ett vridmotstånd
+12 |Användning av ett vridmotstånd

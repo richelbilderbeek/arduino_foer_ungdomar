@@ -1,19 +1,19 @@
 # Kapitel
 
-Här är alla kapitel av Arduinokursen.
+Här är alla kapitel i Arduinokursen.
 
 ## Lektionskort 1: Bas
 
-Under den här lektionerna lära vi oss saker för att förstå hur Arduino
-och elektronik och relaterade machiner (multimeter, oscilloskop,
-signalgenerator) funkar. Varje komponent har en kapittel för att
-at ansluta dem utan programmering, en kapittel för att mäta hur den
-funkar, och en kapittel för att använda den med Arduino.
+Under de här lektionerna lär vi oss saker för att förstå hur Arduino,
+elektronik och tillhörande instrument (multimeter, oscilloskop,
+signalgenerator) funkar. Varje komponent har ett kapitel om
+hur man ansluter den utan programmering, ett kapitel om hur man mäter hur den
+funkar, och ett kapitel om hur man använder den med Arduino.
 
 Kpt|Beskrivning
 ---|---------------------------------------------------------------
 .  |**Bok 0**: Arduino
-0  |[Installera Arduino IDEn](00_installera_arduino_iden/README.md)
+0  |[Installera Arduino IDE](00_installera_arduino_iden/README.md)
 .  |**Bok 1**: lysdiod 1
 1  |[Användning av den inbyggda lysdioden](01_anvaendning_av_den_inbyggda_lysdioden/README.md)
 2  |[Användning av en multimeter](02_anvaendning_av_en_multimeter/README.md)
@@ -27,9 +27,9 @@ Kpt|Beskrivning
 8  |[Anslutning av en knapp](08_anslutning_av_en_knapp/README.md)
 9  |[Användning av en knapp](09_anvaendning_av_en_knapp/README.md)
 .  |**Bok 4**: vridmotstånd
-10 |[Mätning av en vridmotstånd](10_maetning_av_en_vridmotstaand/README.md)
-11 |[Anslutning av en vridmotstånd](11_anslutning_av_en_vridmotstaand/README.md)
-12 |[Användning av en vridmotstånd](12_anvaendning_av_en_vridmotstaand/README.md)
+10 |[Mätning av ett vridmotstånd](10_maetning_av_en_vridmotstaand/README.md)
+11 |[Anslutning av ett vridmotstånd](11_anslutning_av_en_vridmotstaand/README.md)
+12 |[Användning av ett vridmotstånd](12_anvaendning_av_en_vridmotstaand/README.md)
 .  |**Bok 5**: joystick
 13 |[Mätning av en joystick](13_maetning_av_en_joystick/README.md)
 14 |[Anslutning av en joystick](14_anslutning_av_en_joystick/README.md)
@@ -45,26 +45,26 @@ Kpt|Beskrivning
 
 ## Lektionskort 2: Avancerat
 
-Under den här lektionerna blandar vi ihop nya komponenter
-med den some vi redan känner.
+Under de här lektionerna blandar vi nya komponenter
+med dem som vi redan känner till.
 
 Kpt|Beskrivning
 ---|---------------------------------------------------------------
-.  |**Bok 8**: Relais
+.  |**Bok 8**: Relä
 22 |[Mätning av ett relä](22_maetning_av_ett_relae/README.md)
 23 |[Anslutning av ett relä](23_anslutning_av_ett_relae/README.md)
 24 |[Användning av ett relä](24_anvaendning_av_ett_relae/README.md)
-.  |**Bok 9**: DC motor
-25 |[Mätning av en DC motor](25_maetning_av_en_dc_motor/README.md)
-26 |[Anslutning av en DC motor](26_anslutning_av_en_dc_motor/README.md)
-27 |[Användning av en DC motor](27_anvaendning_av_en_dc_motor/README.md)
+.  |**Bok 9**: DC-motor
+25 |[Mätning av en DC-motor](25_maetning_av_en_dc_motor/README.md)
+26 |[Anslutning av en DC-motor](26_anslutning_av_en_dc_motor/README.md)
+27 |[Användning av en DC-motor](27_anvaendning_av_en_dc_motor/README.md)
 .  |**Bok 10**: Avståndssensor
 28 |[Mätning av en avståndssensor](28_maetning_av_en_avstaandssensor/README.md)
 29 |[Anslutning av en avståndssensor](29_anslutning_av_en_avstaandssensor/README.md)
 30 |[Användning av en avståndssensor](30_anvaendning_av_en_avstaandssensor/README.md)
-.  |**Bok 11**: Neo pixels och stegmotor
-31 |[Användning av neopixels](31_anvaendning_av_neopixels/README.md)
-32 |[Användning av fler neopixels](32_anvaendning_av_fler_neopixels/README.md)
+.  |**Bok 11**: NeoPixels och stegmotor
+31 |[Användning av NeoPixels](31_anvaendning_av_neopixels/README.md)
+32 |[Användning av fler NeoPixels](32_anvaendning_av_fler_neopixels/README.md)
 33 |[Användning av en stegmotor](33_anvaendning_av_en_stegmotor/README.md)
 .  |**Bok 12**: Kapacitiv knapp
 34 |[Mätning av en kapacitiv knapp](34_maetning_av_en_kapacitiv_knapp/README.md)
@@ -73,8 +73,8 @@ Kpt|Beskrivning
 .  |**Bok 13**: LCD: point to point
 37 |[Användning av en LCD](37_anvaendning_av_en_lcd/README.md)
 38 |[Mätning av en LCD](38_maetning_av_en_lcd/README.md)
-39 |[Att löda en Arduino shield](39_att_loeda_en_arduino_shield/README.md)
-.  |**Bok 14**: Ditt eget maskin
+39 |[Att löda en Arduino-shield](39_att_loeda_en_arduino_shield/README.md)
+.  |**Bok 14**: Din egen maskin
 40 |[Arduino som ISP](40_arduino_som_isp/README.md)
 41 |[Bare-bone Arduino](41_bare_bone_arduino/README.md)
 42 |[Att löda en bare-bone Arduino](42_att_loeda_en_bare_bone_arduino/README.md)
@@ -84,10 +84,10 @@ Kpt|Beskrivning
 .  |**Bok 99**
 997|[Multimeter](multimeter/README.md)
 
-## Lektionskort X: Avancerad
+## Lektionskort X: Avancerat
 
-Under den här lektionerna blandar vi ihop nya komponenter
-med den some vi redan känner.
+Under de här lektionerna blandar vi nya komponenter
+med dem som vi redan känner till.
 
 Kpt|Beskrivning
 ---|---------------------------------------------------------------
@@ -113,7 +113,7 @@ Kpt|Beskrivning
 19 |[Knapp som minns om den är tryckt](x19_knapp_som_minns_om_den_aer_tryckt/README.md)
 20 |[Knapp som minns om den är tryckt länge](x20_knapp_som_minns_om_den_aer_tryckt_laenge/README.md)
 
-## Lektionskort 3: Avanceradere
+## Lektionskort 3: Mer avancerat
 
 Kpt|Beskrivning
 ---|---------------------------------------------------------------
@@ -129,11 +129,11 @@ Kpt|Beskrivning
 25 |[Theremin med joystick](x25_theremin_joystick/README.md)
 .  | **Bok 7**
 25 |Kapacitiv sensor 1: ett
-26 |[Kapacitiv sensor 2: två seperata](kapacitiv_sensor_2/README.md)
+26 |[Kapacitiv sensor 2: två separata](kapacitiv_sensor_2/README.md)
 27 |[Kapacitiv sensor 3: två kopplade](kapacitiv_sensor_3/README.md)
 28 |Kapacitiv sensor 4: tre kopplade för Arduino Invaders
 .  | **Bok 8**
-29 |[7 segment display](sju_segment_display/README.md)
+29 |[7-segmentsdisplay](sju_segment_display/README.md)
 31 |[LCD 2](LCD2/README.md)
 32 |[LCD 3](LCD3/README.md)
 
@@ -146,7 +146,7 @@ Kpt|Beskrivning
 34 |[RFID 2](RFID2/README.md)
 34 |[Arduino till Processing](arduino_till_processing/README.md)
 .  | **Bok 10**
-37 |Skiftregister 1: en skiftregister
-38 |Skiftregister 2: två skiftregistrar
-.  | **Boek 11**
+37 |Skiftregister 1: ett skiftregister
+38 |Skiftregister 2: två skiftregister
+.  | **Bok 11**
 35 |[Vagn som undviker hinder](vagn_som_undviker_hinder/README.md)

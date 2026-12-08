@@ -1,15 +1,15 @@
 # Lektion 14: Anslutning av en joystick
 
-Under den här lektionen ska vi ansluta en joystick till en RGB lysdiod!
+Under den här lektionen ska vi ansluta en joystick till en RGB-lysdiod!
 
-## 14.1. Att koppla en joystick till en RGB ljusdiod
+## 14.1. Att koppla en joystick till en RGB-lysdiod
 
-![Schemat av kopplingen](anslutning_av_en_joystick_naiv.png)
+![Kopplingsschemat](anslutning_av_en_joystick_naiv.png)
 
-> Schemat av kopplingen
+> Kopplingsschemat
 
-Koppla tillsammans som schemat och koppla Arduino till en dator.
-Det längsta benet på RGB ljusdioden ska kopplas till GND.
+Koppla ihop enligt schemat och anslut Arduinon till en dator.
+Det längsta benet på RGB-lysdioden ska kopplas till GND.
 
 - Vad tror du kommer att hända?
 - Om du använder joysticken, vad händer i verkligheten?
@@ -20,70 +20,70 @@ Det längsta benet på RGB ljusdioden ska kopplas till GND.
 
 ### 14.1. Svar
 
-Rörandet på joysicken gör vad man kan föreställa sig:
-du ska ser att ljusdioder byter färg mellan röd, grön och en
-blanding av båda.
+Att röra på joysticken gör det man kan föreställa sig:
+du ska se att lysdioden byter färg mellan rött, grönt och en
+blandning av båda.
 
 Om du trycker på joysticken händer ingenting.
-Det är för att knappen i joysticken funkar på ett annat sätt.
+Det beror på att knappen i joysticken funkar på ett annat sätt.
 
-## 14.2. Att koppla en joystick till en RGB ljusdiod, igen
+## 14.2. Att koppla en joystick till en RGB-lysdiod, igen
 
-![Schemat av kopplingen](anslutning_av_en_joystick_smart.png)
+![Kopplingsschemat](anslutning_av_en_joystick_smart.png)
 
-> Schemat av kopplingen
+> Kopplingsschemat
 
-Bygg om strömkretsen till den här bilden.
+Bygg om kretsen enligt den här bilden.
 
-Funkar knappen av joysticken nu?
+Funkar joystickens knapp nu?
 
 \pagebreak
 
 ### 14.2. Svar
 
-Japp, nu funkar knappen av joysticken.
+Japp, nu funkar joystickens knapp.
 
-## 14.3. Hur funkar knappen av joysticken?
+## 14.3. Hur funkar joystickens knapp?
 
-Kolla på den här bild:
+Kolla på den här bilden:
 
 ![Anslutning av en joystick](anslutning_av_en_joystick_knapp_annotated.png)
 
-> Allt el kommer igenom sladd 1.
-> Där väljer den den väg med lågsta motstånd.
-> Om knapper är tryckt, sladd 2 har lågsta motstånd:
-> el kan går genom knappen utan problem.
-> Om knapper är inte tryckt, sladd 3 har lågsta motstånd:
-> el kan inte genom knappen längre.
+> All el kommer in genom sladd 1.
+> Där väljer den vägen med lägst motstånd.
+> Om knappen är nedtryckt har sladd 2 lägst motstånd:
+> el kan gå genom knappen utan problem.
+> Om knappen inte är nedtryckt har sladd 3 lägst motstånd:
+> el kan inte längre gå genom knappen.
 
 \pagebreak
 
-Här kann du ser motstånd mellan SW (av joysticken)
-och GND (av joysticken), beroende om joysticken är tryckt:
+Här kan du se motståndet mellan SW (på joysticken)
+och GND (på joysticken), beroende på om joysticken är nedtryckt:
 
-Tryckt?|Motstånd mellan GND och SW
+Nedtryckt?|Motstånd mellan GND och SW
 -------|--------------------------
-Nej    |Stor
-Ja     |Låg
+Nej       |Stort
+Ja        |Litet
 
-El föredra vägen med minsta motstånd.
-Om knappen är tryckt, är vägen med minsta motstånd igenom ljusdioden.
-Om knappen är ej tryckt, är vägen med minsta motstånd igenom joysticken.
+El väljer vägen med minst motstånd.
+Om knappen är nedtryckt går vägen med minst motstånd genom lysdioden.
+Om knappen inte är nedtryckt går vägen med minst motstånd genom joysticken.
 
 Gör:
 
-- Tar ur joystick (eller tar en andra)
-- kontrollera den här berättelse med en multimeter
+- Ta ut joysticken (eller ta en annan)
+- Kontrollera den här förklaringen med en multimeter
 
 \pagebreak
 
 ### 14.3. Svar
 
-Om du mäter motståndet mellan GND (av joysticken) och SW (av joysticken),
-mäter du:
+Om du mäter motståndet mellan GND (på joysticken) och SW (på joysticken)
+får du:
 
-- om knapper är tryckt: en lite värd, typ 0,5 Ohm
-- om knapper är ej tryckt: 'Inf' eller en hög värd
+- om knappen är nedtryckt: ett litet värde, typ 0,5 Ohm
+- om knappen inte är nedtryckt: 'Inf' eller ett högt värde
 
 ## 14.4. Slutuppgift
 
@@ -91,10 +91,10 @@ Ta bort alla sladdar.
 
 Läs igenom slutuppgiften först, för du har 10 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
 Starta en timer och gör följande:
 
-- Steg 2: Koppla allt tillsammans igen
-- Steg 3: Visar att joystick funkar: båda om du vrider och om du trycker på knappen
-- Steg 4: Berätta hur elen gå igenom kretsen om du trycker knappen eller ej
+- Steg 2: Koppla ihop allt igen
+- Steg 3: Visa att joysticken funkar, både när du vrider på den och när du trycker på knappen
+- Steg 4: Berätta hur elen går genom kretsen när du trycker på knappen och när du inte gör det

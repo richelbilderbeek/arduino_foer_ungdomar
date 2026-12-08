@@ -1,7 +1,7 @@
 # 16. Fler servomotorer
 
 I den här lektionen ska vi koppla ihop fler servomotorer.
-Vi behöver också batterier för detta
+Vi behöver också batterier för det.
 
 ## 16.1 Batteridriven servomotor med seriell monitor
 
@@ -11,10 +11,10 @@ Anslut en servomotor till batteriet enligt bilden 'Servomotor på batteri med se
 
 ![Servomotor på batteri med seriell monitor](3_meer_servo_motoren_1.png)
 
-![Smiley med fluga](EmojiBowtie.png) | Glöm inte att ansluta GND på batterierna till GND på Arduino.
+![Smiley med fluga](EmojiBowtie.png) | Glöm inte att ansluta batteriernas GND till Arduinons GND.
 :-----------------:|:---------------------- ------- :
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Kom ihåg att det finns en lucka i mitten av de långa linjerna
+![Smiley med solglasögon](EmojiSunglasses.png) | Kom ihåg att det finns ett avbrott i mitten av de långa skenorna
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -45,12 +45,12 @@ void loop()
 }
 ```
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Glömt vad den kod gjorde? Kollar sista lektion!
+![Smiley med solglasögon](EmojiSunglasses.png) | Glömt vad den här koden gjorde? Kolla förra lektionen!
 :-------------:|:----------------------------------------:
 
 ## 16.1.3 Uppgift 1
 
-Ta reda på servots lägsta och högsta värde
+Ta reda på servons lägsta och högsta värde.
 
 \pagebreak
 
@@ -62,7 +62,7 @@ Ha, det kan du ta reda på själv :-)
 
 ### 16.2.1 Anslut
 
-Koppla nu in en tryckknapp, såsom figuren 'Servomotor på batteri med knapp'.
+Koppla nu in en tryckknapp, som i figuren 'Servomotor på batteri med knapp'.
 
 ![Servomotor på batteri med knapp](3_meer_servo_motoren_2.png)
 
@@ -70,7 +70,7 @@ Koppla nu in en tryckknapp, såsom figuren 'Servomotor på batteri med knapp'.
 
 ### 16.2.2 Kod
 
-Denna kod låter servo svara på knappen:
+Den här koden låter servon reagera på knappen:
 
 ```c++
 #include <Servo.h>
@@ -99,7 +99,7 @@ void loop()
 
 ### 16.2.3 Uppgift 1
 
-- Justera koden så att servo rör sig perfekt
+- Justera koden så att servon rör sig perfekt
 
 \pagebreak
 
@@ -107,31 +107,31 @@ void loop()
 
 Samma kod, förutom:
 
-- 45:an har ersatts av servos minimivärde
-- 135:an har ersatts av servos maximala värde
+- 45:an har ersatts av servons minimivärde
+- 135:an har ersatts av servons maximivärde
 
 ## 16.3 Batteridrivna servomotorer med knapp
 
 ### 16.3.1 Anslut
 
-Anslut nu en extra servomotor, som figuren 'Servomotorer på batteri med knapp'.
+Anslut nu en extra servomotor, som i figuren 'Servomotorer på batteri med knapp'.
 
 ![Servomotorer på batteri med knapp](3_meer_servo_motoren_3.png)
 
-### 16.3.2 Övning 2
+### 16.3.2 Uppgift 2
 
- 1. Ta reda på det minsta och högsta värdet på den nya servo
- 2. Ändra koden så att båda servon rör sig perfekt *motsatt*.
-    Så när knappen släpps är en servo inställd på minimum och den andra på maximum.
-    När knappen trycks in växlar den
+ 1. Ta reda på det lägsta och högsta värdet för den nya servon
+ 2. Ändra koden så att båda servona rör sig perfekt *motsatt*.
+    Alltså: när knappen släpps är den ena servon inställd på minimum och den andra på maximum.
+    När knappen trycks in byter de plats
 
 \pagebreak
 
 ### 16.3.3 Lösningar 2
 
- 1. Detta kan göras genom att använda den första koden igen.
-    Du kan justera stiftet på servo i koden,
-    eller sätt in servot tillfälligt i stiftet på den första servo
+ 1. Det kan göras genom att använda den första koden igen.
+    Du kan ändra servons stift i koden,
+    eller tillfälligt koppla in den nya servon på den första servons stift
  2. Se den här koden:
 
 ```c++
@@ -166,9 +166,9 @@ void loop()
 ## 16.4 Slutuppgift
 
 Anslut nu en andra knapp.
-När den första knappen trycks in ska den första servo gå till maximalt läge.
-Om *även* den andra knappen trycks in bör den andra servo gå till maximalt läge.
+När den första knappen trycks in ska den första servon gå till maximalt läge.
+Om *även* den andra knappen trycks in ska den andra servon gå till maximalt läge.
 
-![Smiley med fluga](EmojiBowtie.png) | Tips: använd ett `if` i ett `if`.
+![Smiley med fluga](EmojiBowtie.png) | Tips: använd en `if` inuti en `if`.
 :-------------:|:----------------------------------------:
 

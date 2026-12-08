@@ -1,48 +1,48 @@
 # Lektion 37: Användning av en LCD
 
-En LCD är en del för att visa något, som bokstäver och symboler.
+En LCD är en komponent som visar saker, som bokstäver och symboler.
 LCD är en förkortning av 'Liquid Crystal Display',
-som är engelska för 'flytande kristal skärm'.
+som är engelska för 'flytande kristall-skärm'.
 
 ![ArduinoInvaders är ett spel som fungerar med en LCD](ArduinoInvaders.jpg)
 
 \pagebreak
 
-## 37.1 Anslut LCD
+## 37.1 Anslut en LCD
 
-Anslut en LCD som här:
+Anslut en LCD så här:
 
-![Ansluter LCD-väg 1](anvaendning_av_en_lcd_schematic.png)
+![Anslutning av en LCD](anvaendning_av_en_lcd_schematic.png)
 
-- Den röda sladd, såklart, går till 5V
+- Den röda sladden går förstås till 5V
 
-Vridmotstånded är för att justera kontrasten på LCD schärmet.
-
-\pagebreak
-
-### 37.2. Installera `LiquidCrystal` biblioteket
-
-Installera `LiquidCrystal` biblioteket:
-
-Klick på 'Sketch | Include library | Manage libraries'.
-
-![Klick på 'Sketch | Include library | Manage libraries'.](anvaendning_av_en_lcd_manage_libraries.png)
+Vridmotståndet används för att justera kontrasten på LCD-skärmen.
 
 \pagebreak
 
-Skriv `LiquidCrystal` is sök-boxen (i toppen-högert hörnet) och klick
-på 'Install'
+### 37.2. Installera biblioteket `LiquidCrystal`
 
-![Skriv `LiquidCrystal` is sök-boxen och klick på 'Install'](anvaendning_av_en_lcd_install_liquidcrystal.png)
+Installera biblioteket `LiquidCrystal`:
 
-### 37.3. programmera en LCD
+Klicka på 'Sketch | Include library | Manage libraries'.
 
-Efter att du har installerat `LiquidCrystal` biblioteket,
-finns många exempelprogram i Arduino IDE, under `File | Exempel | LiquidCrystal`.
+![Klicka på 'Sketch | Include library | Manage libraries'.](anvaendning_av_en_lcd_manage_libraries.png)
 
 \pagebreak
 
-Kör den enklaste: `File | Exempel | LiquidCrystal | HelloWorld`:
+Skriv `LiquidCrystal` i sökrutan (i det övre högra hörnet) och klicka
+på 'Install'.
+
+![Skriv `LiquidCrystal` i sökrutan och klicka på 'Install'](anvaendning_av_en_lcd_install_liquidcrystal.png)
+
+### 37.3. Att programmera en LCD
+
+När du har installerat biblioteket `LiquidCrystal`
+finns det många exempelprogram i Arduino IDE, under `File | Examples | LiquidCrystal`.
+
+\pagebreak
+
+Kör det enklaste: `File | Examples | LiquidCrystal | HelloWorld`:
 
 ```c++
 #include <LiquidCrystal.h>
@@ -60,20 +60,20 @@ void loop() {
 }
 ```
 
-Detta gör att du kan få text på skärmen.
+Det här gör att du kan få text på skärmen.
 
-![Smiley med fluga](EmojiBowtie.png) | Det här är en så kallad 'Hello World' program
+![Smiley med fluga](EmojiBowtie.png) | Det här är ett så kallat 'Hello World'-program
 :-------------:|:----------------------------------------:
 
-![Smiley med solglasögon](EmojiSunglasses.png) | En 'Hello World' program är användt för att testa om saker funkar
+![Smiley med solglasögon](EmojiSunglasses.png) | Ett 'Hello World'-program används för att testa om saker funkar
 :-------------:|:----------------------------------------:
 
 
 \pagebreak
 
-## 37.4. En egen karaktär
+## 37.4. Ett eget tecken
 
-En svårare exampel är `File | Exempel | LiquidCrystal | CustomCharacter`:
+Ett svårare exempel är `File | Examples | LiquidCrystal | CustomCharacter`:
 
 ```c++
 #include <LiquidCrystal.h>
@@ -120,10 +120,10 @@ void setup() {
 void loop() {}
 ```
 
-Detta gör att du kan få dina egna figurer på skärmen.
+Det här gör att du kan få dina egna figurer på skärmen.
 
 ## 37.5 Slutuppgift
 
-- Får en Arduino och LCD att funkar
-- Skapar en program med en text och en enen karaktär
+- Få en Arduino och en LCD att funka
+- Skriv ett program med en text och ett eget tecken
 

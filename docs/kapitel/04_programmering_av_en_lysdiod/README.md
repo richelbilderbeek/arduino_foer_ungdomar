@@ -8,29 +8,29 @@ Anslut en Arduino, lysdiod och motstånd så här:
 
 ![4.1. Krets](programmering_av_en_lysdiod_5v.png)
 
-Avänd 5V hålet av Arduino. Funkar detta?
+Använd 5V-hålet på Arduinon. Funkar detta?
 
 \pagebreak
 
 ### 4.1. Svar
 
-Absolut skulle det funka!
-Glöm inte att det längre benet av lysdioden ska vara
-kopplat till `5V` hålet på Arduino.
+Absolut, det ska funka!
+Glöm inte att det längre benet på lysdioden ska vara
+kopplat till `5V`-hålet på Arduinon.
 
 Om det inte funkar än, fråga om hjälp!
 
 ## 4.2. Anslutning till hål 13
 
-Arduinohålet kallat `5V` är alltid igång: den ger alltid en fem volt spänning.
-Vad som är coolt med Arduino är att det är möjligt att programmera dem.
-Här ska vi använda hål `13` som vi kan programmera att ge spännning eller ej.
+Arduinohålet som heter `5V` är alltid igång: det ger alltid en spänning på fem volt.
+Det coola med en Arduino är att det går att programmera den.
+Här ska vi använda hål `13`, som vi kan programmera att ge spänning eller inte.
 
 Anslut en Arduino, lysdiod och motstånd så här:
 
 ![4.2. Krets](programmering_av_en_lysdiod_13.png)
 
-Nu är lysdioden kopplad till hålet `13` på Arduino.
+Nu är lysdioden kopplad till hålet `13` på Arduinon.
 
 Funkar detta?
 
@@ -38,11 +38,11 @@ Funkar detta?
 
 ### 4.2. Svar
 
-Det vet vi inte än! Det beror på om det finns ett program i Arduinon som använder hålet `13`. Bara fortsätt!
+Det vet vi inte än! Det beror på om det finns ett program i Arduinon som använder hålet `13`. Fortsätt bara!
 
 ## 4.3. Vårt första program
 
-Starta Arduino IDEn och använd dig av denna kod:
+Starta Arduino IDE och använd den här koden:
 
 ```c++
 void setup()
@@ -79,7 +79,7 @@ void loop()
 :-------------:|:----------------------------------------:
 `delay(1000);`|'Vänta i 1000 millisekunder'
 
-Skriv in koden i Arduino IDE och klicka på 'Upload' ('Ladda up').
+Skriv in koden i Arduino IDE och klicka på 'Upload' ('Ladda upp').
 
 Funkar det? Vad gör lysdioden? Vad gör den inbyggda lysdioden?
 
@@ -87,14 +87,14 @@ Funkar det? Vad gör lysdioden? Vad gör den inbyggda lysdioden?
 
 ### 4.3. Svar
 
-Det ska absolut funka! Både lysdioden och den inbyggda lysdioden ska lysa
-samtidigt. Båda ska slås av och på varje sekund.
+Det ska absolut funka! Både lysdioden och den inbyggda lysdioden ska tändas
+samtidigt. Båda ska slås på och av varje sekund.
 
 ## 4.4. Uppgift 2
 
-Få LEDen att blinka snabbt 10 gånger.
+Få LED:en att blinka 10 gånger snabbare.
 
-Tips: LED är nu 1000 millisekunder (1 sekund) på och 1000 millisekunder (1 sekund) av.
+Tips: LED:en är nu på i 1000 millisekunder (1 sekund) och av i 1000 millisekunder (1 sekund).
 
 \pagebreak
 
@@ -117,16 +117,16 @@ void loop()
 
 ## 4.5. Uppgift 3
 
-Få LEDen att blinka så snabbt du kan. Vad ser du?
+Få LED:en att blinka så snabbt du kan. Vad ser du?
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det blir antagligen nåt du inte förväntade dig!
+![Smiley med solglasögon](EmojiSunglasses.png) | Det blir antagligen något du inte förväntade dig!
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ### 4.5. Svar
 
-Det finns fler lösningar, det här är en:
+Det finns flera lösningar, det här är en:
 
 ```c++
 void setup()
@@ -164,16 +164,16 @@ Du kommer inte längre att se lampan blinka.
 
 ## 4.6. Uppgift 4
 
-Anslut nu lysdioden till Arduino stift `12`.
+Anslut nu lysdioden till Arduinons stift `12`.
 
 ![4.6. Krets](programmering_av_en_lysdiod_12.png)
 
 \pagebreak
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det är en bra ide att använda stift 12 eller stift 13
+![Smiley med solglasögon](EmojiSunglasses.png) | Det är en bra idé att använda stift 12 eller stift 13
 :-------------:|:----------------------------------------:
 
-![Smiley med fluga](EmojiBowtie.png) | Använd inte stift 0 och 1 då de är speciella
+![Smiley med fluga](EmojiBowtie.png) | Använd inte stift 0 och 1, eftersom de är speciella
 :-------------:|:----------------------------------------:
 
 Vad gör lysdioden? Vad gör den inbyggda lysdioden?
@@ -183,13 +183,13 @@ Vad gör lysdioden? Vad gör den inbyggda lysdioden?
 ### 4.6. Svar
 
 Lysdioden gör (antagligen!) ingenting,
-för det finns inte spänning på stift 12!
+för det finns ingen spänning på stift 12!
 Den inbyggda lysdioden blinkar som vanligt.
 
 ## 4.7. Uppgift 5
 
 Ändra programmet så att lysdioden på stift 12 används.
-Tip: ändra `13` till `12` för tre gånger.
+Tips: ändra `13` till `12` på tre ställen.
 
 \pagebreak
 
@@ -210,7 +210,7 @@ void loop()
 }
 ```
 
-## 4.8. Uppgift 5
+## 4.8. Uppgift 6
 
 Se nu till att lysdioden på stift 12 börjar blinka dubbelt så fort.
 
@@ -239,22 +239,22 @@ Material som krävs:
 
 - 1 dator
 - 1 Arduino
-- 1 USB sladd
+- 1 USB-sladd
 - 1 kopplingsdäck
-- 1 1.000 Ohm motstånd
+- 1 motstånd på 1 000 Ohm
 - 1 lysdiod
 - 3 sladdar
 
-På dator: har koden redo!
+På datorn: ha koden redo!
 
-Läs hela slutuppgiften noga först, efter det har du 5 minuter.
+Läs hela slutuppgiften noga först, sedan har du 5 minuter på dig.
 
-- Steg 1: Be någon om hjälp för att examinera.
+- Steg 1: Be någon att examinera dig.
 
 Starta en timer med 5 min och gör följande:
 
-- Steg 2: Få lysdioden att lysa på `5V` hålet
+- Steg 2: Få lysdioden att lysa med `5V`-hålet
 
-- Steg 3: Examinerare väljer ett slumpmässigt hål med nummer mellan 2 och 11
-  (så 2 och 11 är också tilllåtna).
-  Du ska få lysdioden att blinka vid det valda hålet.
+- Steg 3: Examinatorn väljer ett slumpmässigt hål med ett nummer mellan 2 och 11
+  (2 och 11 är också tillåtna).
+  Du ska få lysdioden att blinka med det valda hålet.

@@ -4,7 +4,7 @@ Under den här lektionen ska vi ansluta en lysdiod till en Arduino!
 
 ## 3.1. Kopplingsdäcket
 
-Vi använder ett kopplingsdäck för att ansluta grejer till Arduino.
+Vi använder ett kopplingsdäck för att ansluta grejer till en Arduino.
 
 Här ser vi ett:
 
@@ -14,7 +14,7 @@ Här ser vi ett:
 
 Och här är baksidan av samma kopplingsdäck:
 
-![Backsidan av kopplingsdäcket](anslutning_av_en_lysdiod_breadboard_backside.jpg)
+![Baksidan av kopplingsdäcket](anslutning_av_en_lysdiod_breadboard_backside.jpg)
 
 <!-- Bild från https://sti2d.ecolelamache.org/les_breadboard.html -->
 
@@ -54,28 +54,28 @@ Nu är det dags att bygga kretsen på riktigt:
 
 ![3.3. Anslut motstånden och lysdioden](anslutning_av_en_lysdiod_1.png)
 
-- Koppla ur USB-kabeln från datorn, så att Arduino inte längre har ström
-- Montera kretsen enligt bild:
+- Koppla ur USB-kabeln från datorn, så att Arduinon inte längre har ström
+- Montera kretsen enligt bilden:
 
     - Koppla en röd sladd från 5V-hålet till hålet högst upp till vänster
       i kopplingsdäcket
     - Koppla in det långa benet på lysdioden **två** hål nedanför röda sladden
       i kopplingsdäcket.
-      Det ska finnas en tomt hål mellan det långa benet på lysdioden och
+      Det ska finnas ett tomt hål mellan det långa benet på lysdioden och
       den röda sladden i kopplingsdäcket.
     - Sätt det korta benet på lysdioden i hålet till höger om det långa benet
-    - Koppla in sidan med brun rand på ett motstånd ett hål ovanför det korta
+    - Koppla in sidan med brun rand på motståndet ett hål ovanför det korta
       benet på lysdioden
-    - Koppla in sidan med guldig rand på ett motstånd fyra hål till höger om
-      motståndet med brun rand.
-      Det ska finnas tre tomma hål mellan båda sidorna av motstånden i
+    - Koppla in sidan med guldrand på motståndet fyra hål till höger om
+      sidan med brun rand.
+      Det ska finnas tre tomma hål mellan motståndets båda sidor i
       kopplingsdäcket.
-    - Koppla in en svart sladd ett hål ovanför sidan med guldig rand på
-      motståndet till GND-hålet i Arduino
+    - Koppla en svart sladd från ett hål ovanför sidan med guldrand på
+      motståndet till GND-hålet på Arduinon
 
 - Sätt tillbaka USB-kabeln i datorn
 
-![Smiley med fluga](EmojiBowtie.png) | Det böjda benet i ritningen symboliserar det längre benet på en lysdiod
+![Smiley med fluga](EmojiBowtie.png) | Det böjda benet på ritningen symboliserar det längre benet på en lysdiod
 :-------------:|:----------------------------------------:
 
 Lyser lysdioden?
@@ -84,7 +84,7 @@ Lyser lysdioden?
 
 ### 3.3. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
 Så ja, det funkar!
 
 Om inte, fråga om hjälp!
@@ -106,8 +106,8 @@ Bygg ihop kretsen och kontrollera!
 
 ### 3.4. Svar
 
-Lysdioden ska inte lysa, för att riktningen på lysdioden är fel.
-Därför kan elen inte gå från `5V` till `GND` igenom lysdioden och motståndet.
+Lysdioden ska inte lysa, eftersom riktningen på lysdioden är fel.
+Därför kan elen inte gå från `5V` till `GND` genom lysdioden och motståndet.
 
 Det långa benet på en lysdiod ska vara kopplat till 5V.
 
@@ -126,8 +126,8 @@ Bygg ihop kretsen och kontrollera!
 
 ### 3.5. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
-Så ja, lysdioden ska lysa, då riktningen av motståndet inte spelar någon roll.
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
+Så ja, lysdioden ska lysa, eftersom riktningen på motståndet inte spelar någon roll.
 
 ## 3.6. Krets 4
 
@@ -144,11 +144,11 @@ Bygg ihop kretsen och kontrollera!
 
 ### 3.6. Svar
 
-Lysdioden ska inte lysa, för att riktningen av lysdioden är fel.
-Därför kan elen inte gå från `5V` till `GND` igenom lysdioden och motståndet.
+Lysdioden ska inte lysa, eftersom riktningen på lysdioden är fel.
+Därför kan elen inte gå från `5V` till `GND` genom lysdioden och motståndet.
 
-Det långa benet av en lysdiod ska vara kopplat till 5V.
-Riktningen av motståndet är inte viktigt.
+Det långa benet på en lysdiod ska vara kopplat till 5V.
+Riktningen på motståndet är inte viktig.
 
 ## 3.7. Krets 5
 
@@ -165,7 +165,7 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.7. Svar
 
-Lysdioden ska inte lysa, för el kan inte gå igenom lysdioden:
+Lysdioden ska inte lysa, för el kan inte gå genom lysdioden:
 den röda sladden är inte kopplad till lysdioden alls!
 
 ## 3.8. Krets 6
@@ -183,7 +183,7 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.8. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
 Så ja, det fungerar! Det är inte viktigt hur mycket till höger/vänster
 på kopplingsdäcket man jobbar.
 
@@ -202,8 +202,8 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.9. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
-Så ja, det skulle funka! Det är inte viktigt hur många hål (eller avsaknad av)
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
+Så ja, det funkar! Det spelar ingen roll hur många hål (om några)
 det finns mellan benen på lysdioden.
 
 ## 3.10. Krets 8
@@ -221,8 +221,8 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.10. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
-Så ja, det ska funka! En komponent kan kopplas mellan den övre och nedre delen på ett koppplingsdäck.
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
+Så ja, det ska funka! En komponent kan kopplas mellan den övre och nedre delen på ett kopplingsdäck.
 
 ## 3.11. Krets 9
 
@@ -256,8 +256,8 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.12. Svar
 
-Lysdioden ska inte lysa, för att riktningen på lysdioden är fel.
-Därför kan elen inte gå från `5V` till `GND` igenom lysdioden och motståndet.
+Lysdioden ska inte lysa, eftersom riktningen på lysdioden är fel.
+Därför kan elen inte gå från `5V` till `GND` genom lysdioden och motståndet.
 
 Det långa benet på lysdioden skall vara kopplat till 5V.
 
@@ -276,11 +276,11 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.13. Svar
 
-Lysdioden ska inte lysa, för att riktningen av lysdioden är fel.
-Därför kan elen inte gå från `5V` till `GND` igenom lysdioden och motståndet.
+Lysdioden ska inte lysa, eftersom riktningen på lysdioden är fel.
+Därför kan elen inte gå från `5V` till `GND` genom lysdioden och motståndet.
 Att motståndet är kopplat framför gör ingen skillnad.
 
-Det långa benet av en lysdiod skall vara kopplat till 5V.
+Det långa benet på en lysdiod skall vara kopplat till 5V.
 
 ## 3.14. Krets 12
 
@@ -295,8 +295,8 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.14. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
-Så ja, den funkar!
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
+Så ja, det funkar!
 
 ## 3.15. Krets 13
 
@@ -314,8 +314,8 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.15. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
-Så ja, den funkar!
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
+Så ja, det funkar!
 
 ## 3.16. Krets 14
 
@@ -332,9 +332,9 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.16. Svar
 
-Elen kan gå från `5V` till `GND` igenom lysdioden och motståndet!
-Så ja, den funkar!
-Var motståndet är i kretsen spelar ingen roll
+Elen kan gå från `5V` till `GND` genom lysdioden och motståndet!
+Så ja, det funkar!
+Var motståndet sitter i kretsen spelar ingen roll.
 
 ## 3.17. Krets 15
 
@@ -349,22 +349,22 @@ Bygg upp kretsen och kontrollera!
 
 ### 3.17. Svar
 
-Lysdioden ska inte lysa, för att riktningen av lysdioden är fel.
-Därför kan elen inte gå från `5V` till `GND` igenom lysdioden och motståndet.
+Lysdioden ska inte lysa, eftersom riktningen på lysdioden är fel.
+Därför kan elen inte gå från `5V` till `GND` genom lysdioden och motståndet.
 
-Det långa benet av en lysdiod skall vara kopplat till 5V.
+Det långa benet på en lysdiod skall vara kopplat till 5V.
 
 ## 3.18. Slutuppgift
 
 Läs igenom slutuppgiften först, för du har 15 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
 Starta en timer och gör följande:
 
 Upprepa fem gånger:
 
-- Steg 2: Examinerare väljer en ritning fråm den här lektionen och gömmer svaret.
+- Steg 2: Examinatorn väljer en ritning från den här lektionen och gömmer svaret.
   Hen frågar om du tror att kretsen kommer att fungera,
   och du svarar ja eller nej.
   Bygg upp kretsen för att kontrollera ditt svar.

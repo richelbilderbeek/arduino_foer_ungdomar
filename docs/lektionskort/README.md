@@ -1,13 +1,13 @@
-# Lektionkort
+# Lektionskort
 
-Den här är lektionskort vi använder:
+Det här är lektionskorten vi använder:
 
 <!-- markdownlint-disable MD013 --><!-- Table rows must be put on one line, hence 80 chars is unavoidable -->
 
 Dokument för att ändra                    |Dokument för att skriva ut
 ------------------------------------------|------------------------------------------
-[Lektionkort 1 (.odt)](lektionskort_1.odt)|[Lektionkort 1 (.pdf)](lektionskort_1.pdf)
-[Lektionkort 2 (.odt)](lektionskort_2.odt)|[Lektionkort 2 (.pdf)](lektionskort_2.pdf)
+[Lektionskort 1 (.odt)](lektionskort_1.odt)|[Lektionskort 1 (.pdf)](lektionskort_1.pdf)
+[Lektionskort 2 (.odt)](lektionskort_2.odt)|[Lektionskort 2 (.pdf)](lektionskort_2.pdf)
 
 <!-- markdownlint-enable MD013 -->
 

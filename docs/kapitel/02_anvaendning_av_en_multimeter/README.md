@@ -2,7 +2,7 @@
 
 Under den här lektionen ska vi använda en multimeter.
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Ingen spaning, ingen aning!
+![Smiley med solglasögon](EmojiSunglasses.png) | Ingen spänning, ingen aning!
 :-------------:|:----------------------------------------:
 
 ## 2.1. Mätning av inget motstånd
@@ -11,15 +11,15 @@ Under den här lektionen ska vi använda en multimeter.
 
 Leta efter en multimeter.
 
-Om du har en multimeter som behöver att ha kablar kopplades till:
+Om du har en multimeter som behöver ha kablar inkopplade:
 
-- letar efter två tillhörande mätkablar: en röd och en svart.
-- koppla in den röda mätkabeln i det röda hålet på multimeternsom
-  har ett V och en Ohm symbol ovanför sig.
+- leta efter två tillhörande mätkablar: en röd och en svart.
+- koppla in den röda mätkabeln i det röda hålet på multimetern som
+  har ett V och en ohm-symbol ovanför sig.
 - koppla in den svarta mätkabeln i det svarta hålet på multimetern
   som har ordet 'COM' ovanför sig.
 
-Vrid knappen på multimetern till Ohm symbolen.
+Vrid knappen på multimetern till ohm-symbolen.
 
 Sätt på multimetern och håll ihop den röda och svarta mätpinnen.
 Vad visar mätningen?
@@ -30,10 +30,10 @@ Vad visar mätningen?
 
 Skärmen ska visa ett motstånd på 0 Ohm.
 
-Ett motstånd på 0 Ohm betyder att det inte finns någonting emellan mätpunkterna.
+Ett motstånd på 0 Ohm betyder att det inte finns någonting mellan mätpunkterna.
 Det stämmer: el kan gå från ena mätpunkten till den andra utan motstånd.
 
-![Smiley med fluga](EmojiBowtie.png) | En motstånd på 0 Ohm kallas också för kortslutning!
+![Smiley med fluga](EmojiBowtie.png) | Ett motstånd på 0 Ohm kallas också för kortslutning!
 :-------------:|:----------------------------------------:
 
 ## 2.2. Mätning av oändligt motstånd
@@ -45,41 +45,41 @@ Vad visar mätningen?
 
 ### 2.2. Svar
 
-Skärmen skulle visat 'Inf' eller 'OL'. 'Inf' är an förkortning av 'Infinity',
-som är engelska för oändligt.
+Skärmen ska visa 'Inf' eller 'OL'. 'Inf' är en förkortning av 'Infinity',
+som är engelska för oändlighet.
 
 Det betyder att det finns oändligt mycket motstånd mellan mätpinnarna.
-Det stämmer: el kan gå från ena mätpinnen till den andra med mycket motstånd!
+Det stämmer: el kan inte gå från ena mätpinnen till den andra, för motståndet är för stort!
 Det är svårt för el att gå igenom luften!
 
-![Smiley med fluga](EmojiBowtie.png) | Ett oändligt motstånd indikerar strömavbrott.
+![Smiley med fluga](EmojiBowtie.png) | Ett oändligt motstånd betyder att kretsen är bruten.
 :-------------:|:----------------------------------------:
 
-## 2.3. Mätning av ett tusenohms motstånd
+## 2.3. Mätning av ett tusenohmsmotstånd
 
-![Mätning av ett tusenohms motstånd](anvaendning_av_en_multimeter_1000_1.png)
+![Mätning av ett tusenohmsmotstånd](anvaendning_av_en_multimeter_1000_1.png)
 
 Leta efter ett 1000 ohms motstånd.
-Det har ränder i brunt, svart, röd och guld, i den ordningen.
+Det har ränder i brunt, svart, rött och guld, i den ordningen.
 
 Sätt på multimetern och koppla:
 
-- röda mätpinnen till motståndet på sidan med en brunt rand
+- röda mätpinnen till motståndet på sidan med brun rand
 - svarta mätpinnen till andra sidan av motståndet
 
 Vad visar mätningen?
 
 ### 2.3. Svar
 
-Värdena skulle vara mellan 950 och 1050 Ohm! (du måste multiplicera det multimetern visar med 1000 ibland)
+Värdet ska vara mellan 950 och 1050 Ohm! (Ibland måste du multiplicera det multimetern visar med 1000.)
 Motstånd är inte perfekta, så det stämmer!
 
 ![Smiley med fluga](EmojiBowtie.png) | Motstånd är inte perfekta!
 :-------------:|:----------------------------------------:
 
-## 2.4. Mätning av ett tusenohms motstånd i andra riktningen
+## 2.4. Mätning av ett tusenohmsmotstånd i andra riktningen
 
-![Mätning av ett tusenohms motstånd i andra riktningen](anvaendning_av_en_multimeter_1000_2.png)
+![Mätning av ett tusenohmsmotstånd i andra riktningen](anvaendning_av_en_multimeter_1000_2.png)
 
 Vänd på motståndet och mät motståndet igen:
 
@@ -92,17 +92,17 @@ Vad visar mätningen?
 
 ### 2.4. Svar
 
-Värdena skulle vara mellan 950 och 1050 Ohm!
+Värdet ska vara mellan 950 och 1050 Ohm!
 Riktningen på motståndet spelar ingen roll.
 
 ![Smiley med fluga](EmojiBowtie.png) | Riktningen på motståndet spelar ingen roll!
 :-------------:|:----------------------------------------:
 
-## 2.5. Mätning av ett tiotusenohms motstånd
+## 2.5. Mätning av ett tiotusenohmsmotstånd
 
-![Mätning av ett tiotusenohms motstånd](anvaendning_av_en_multimeter_10000_1.png)
+![Mätning av ett tiotusenohmsmotstånd](anvaendning_av_en_multimeter_10000_1.png)
 
-Leta efter ett **tio**-tusen Ohms motstånd.
+Leta efter ett **tio**tusen ohms motstånd.
 Det har ränder i brunt, svart, **orange** och guld, i den ordningen.
 
 Sätt på multimetern och koppla:
@@ -116,19 +116,19 @@ Vad visar mätningen?
 
 ### 2.5. Svar
 
-Värdena skulle vara mellan 9 500 och 10 500 Ohm!
+Värdet ska vara mellan 9 500 och 10 500 Ohm!
 Motstånd är inte perfekta, så det stämmer!
 
 ![Smiley med fluga](EmojiBowtie.png) | Motstånd är inte perfekta!
 :-------------:|:----------------------------------------:
 
-## 2.6. Mätning av ett tiotusenohms motstånd i andra riktning
+## 2.6. Mätning av ett tiotusenohmsmotstånd i andra riktningen
 
-![Mätning av ett tiotusenohms motstånd i andra riktning](anvaendning_av_en_multimeter_10000_2.png)
+![Mätning av ett tiotusenohmsmotstånd i andra riktningen](anvaendning_av_en_multimeter_10000_2.png)
 
 Vänd på motståndet och mät motståndet igen:
 
-- röda mätpinnen på motståndet, på sidan med guldigt band
+- röda mätpinnen på motståndet, på sidan med guldrand
 - svarta mätpinnen på andra sidan av motståndet
 
 Vad visar mätningen?
@@ -137,8 +137,8 @@ Vad visar mätningen?
 
 ### 2.6. Svar
 
-Värdena skulle vara mellan 9 500 och 10 500 Ohm!
-Igen, riktningen på motståndet spelar ingen roll.
+Värdet ska vara mellan 9 500 och 10 500 Ohm!
+Återigen: riktningen på motståndet spelar ingen roll.
 
 ![Smiley med fluga](EmojiBowtie.png) | Riktningen på motståndet spelar ingen roll!
 :-------------:|:----------------------------------------:
@@ -179,7 +179,7 @@ Skärmen visar hur många volt lysdioden behöver, ungefär mellan 1,5 och 3 vol
 
 Det är möjligt att lysdioden lyser litegrann!
 
-![Smiley med fluga](EmojiBowtie.png) | Exakta värdet hos en lysdiod spelar inte så stor roll
+![Smiley med fluga](EmojiBowtie.png) | Det exakta värdet hos en lysdiod spelar inte så stor roll
 :-------------:|:----------------------------------------:
 
 ## 2.8. Extra uppgift: Mätning av en lysdiod i andra riktningen
@@ -218,14 +218,14 @@ Hämta:
 
 Läs igenom slutuppgiften först, för du har 5 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
 Starta en timer och gör följande:
 
-- Steg 2: Visa exakta motståndet för ett 1.000 Ohms motstånd
+- Steg 2: Visa det exakta motståndet för ett 1 000 ohms motstånd
 
-- Steg 3: Visa exakta motståndet för ett 10.000 Ohms motstånd
+- Steg 3: Visa det exakta motståndet för ett 10 000 ohms motstånd
 
-- Steg 4: Visa exakta motståndet för det slumpmässigt valda motståndet
+- Steg 4: Visa det exakta motståndet för det slumpmässigt valda motståndet
 
 - (Extra, om multimetern har ett diodtestläge. Steg 5: Bevisa att riktningen på en lysdiod är antingen viktig eller oviktig)

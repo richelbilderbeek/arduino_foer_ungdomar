@@ -3,7 +3,7 @@
 
 ![Bok 1](framsida_1.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|---
 1|Blink
 2|Blink Blink Blink

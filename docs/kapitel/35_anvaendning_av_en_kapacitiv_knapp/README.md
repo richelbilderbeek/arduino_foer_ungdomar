@@ -1,28 +1,28 @@
 # Lektion 35: Användning av en kapacitiv knapp
 
-En kapacitiv knapp är en inte en vanligt knapp,
-men en koppling för att trycka utan mekaniska delar.
+En kapacitiv knapp är inte en vanlig knapp,
+utan en koppling som man kan trycka på utan mekaniska delar.
 
 Under den här lektionen använder vi en.
 
 ## 35.1 Att installera biblioteket
 
-Vi behöver en bibliotek (dvs kod skriven av andra)
-kallad `CapacitiveSensor`.
+Vi behöver ett bibliotek (dvs. kod skriven av andra)
+som heter `CapacitiveSensor`.
 
-Kanske du har redan installerat den:
-i Arduino IDEn, gå till `Examples`.
+Kanske har du redan installerat det:
+gå till `Examples` i Arduino IDE.
 Om du ser `CapacitiveSensor`, är biblioteket redan installerat!
 
-![Om du ser `CapacitiveSensor`, är biblioteket redan installerat! ](anvaendning_av_en_kapacitiv_knapp_examples.png)
+![Om du ser `CapacitiveSensor` är biblioteket redan installerat!](anvaendning_av_en_kapacitiv_knapp_examples.png)
 
 \pagebreak
 
-Om `CapacitiveSensor` är inte installerat, gör så här:
+Om `CapacitiveSensor` inte är installerat gör du så här:
 
-- Klicka i Arduino IDEn på `Sketch | Import Library | Manage libraries`
+- Klicka på `Sketch | Import Library | Manage libraries` i Arduino IDE
 
-![Klicka i Arduino IDEn på `Sketch | Import Library | Manage libraries`](anvaendning_av_en_kapacitiv_knapp_manage_libraries.png)
+![Klicka på `Sketch | Import Library | Manage libraries` i Arduino IDE](anvaendning_av_en_kapacitiv_knapp_manage_libraries.png)
 
 \pagebreak
 
@@ -46,18 +46,18 @@ Om `CapacitiveSensor` är inte installerat, gör så här:
 
 ## 35.2. Att använda en kapacitiv knapp
 
-Koppla ett Arduino till två motstånd.
-Motständerna måste var 1 million Ohm (1 MOhm)
-och 1 tusen Ohm (1 kOhm).
+Koppla en Arduino till två motstånd.
+Motstånden ska vara på 1 miljon Ohm (1 MOhm)
+och tusen Ohm (1 kOhm).
 
-![Stroomschema](anvaendning_av_en_kapacitiv_knapp_schematic.png)
+![Kopplingsschema](anvaendning_av_en_kapacitiv_knapp_schematic.png)
 
-Emellan motstånderna, har en sladd eller något annat som kan
+Mellan motstånden sätter du en sladd eller något annat som kan
 leda el (aluminiumfolie är kanon!).
 
 \pagebreak
 
-Ladd upp följande kod till Arduino:
+Ladda upp följande kod till Arduinon:
 
 ```c++
 #include <CapacitiveSensor.h>
@@ -80,48 +80,48 @@ void loop()
 }
 ```
 
-Vad visar den 'Serial Plotter'?
+Vad visar 'Serial Plotter'?
 
 \pagebreak
 
 ### 35.2. Svar
 
-Om allt är väl, visar den 'Serial Plotter' en värde som
-går uppåt om du är nära och some går nere om du är längre fram:
+Om allt är som det ska visar 'Serial Plotter' ett värde som
+går uppåt när du är nära och nedåt när du är längre bort:
 
-![Så bör det ser ut](anvaendning_av_en_kapacitiv_knapp_serial_plotter.png)
+![Så här bör det se ut](anvaendning_av_en_kapacitiv_knapp_serial_plotter.png)
 
 Det coola är att du inte behöver röra något! Bara att vara nära räcker!
 
-## 35.3. Att tweaka
+## 35.3. Att finjustera
 
-Antagligen ser din grafik annorlunda ut.
+Antagligen ser din graf annorlunda ut.
 
-Det finns några nätt att förbättra beteende av din krets:
+Det finns några sätt att förbättra hur din krets beter sig:
 
-## 35.3.1. Tryck på resetknappen på Arduino och gå borta
+## 35.3.1. Tryck på resetknappen på Arduinon och gå därifrån
 
-Om du tryck på resetknappen på Arduino,
-kalibrerar Arduinon.
-Om du snabbt gå borta efter du trycker,
-kann dett finnas en möjligt förbättring.
+Om du trycker på resetknappen på Arduinon
+kalibrerar Arduinon sig.
+Om du snabbt går därifrån efter att du har tryckt
+kan det bli bättre.
 
-## 35.3.2. Använder en aluminiumfolie
+## 35.3.2. Använd aluminiumfolie
 
-Att koppla sladden i mitten till en aluminiumfolie är en möjligt förbättring.
+Att koppla sladden i mitten till en bit aluminiumfolie kan förbättra resultatet.
 
-![Använder en aluminiumfolie](anvaendning_av_en_kapacitiv_knapp_2.jpg)
+![Med aluminiumfolie](anvaendning_av_en_kapacitiv_knapp_2.jpg)
 
 \pagebreak
 
-## 35.3.3. Använder en större motstånd
+## 35.3.3. Använd ett större motstånd
 
-Istället av en 1 MOhm motstånd, använder en som är än större,
-t.ex. 100 MOhm (brun, svart, violet, guld),
-är en möjligt förbättring.
+Att använda ett ännu större motstånd i stället för 1 MOhm,
+t.ex. 100 MOhm (brunt, svart, violett, guld),
+kan förbättra resultatet.
 
 ## 35.4. Slutuppgift
 
-- Lägga till en lysdiod. Skriv kod som gör något med den kapacitativa sensorn.
-  Det behöver inte vara för tufft, t.ex. att lysdiod brinner
-  5 sekunder efter en person har nått sig.
+- Lägg till en lysdiod. Skriv kod som gör något med den kapacitiva sensorn.
+  Det behöver inte vara för svårt, t.ex. att lysdioden lyser
+  i 5 sekunder efter att en person har kommit nära.

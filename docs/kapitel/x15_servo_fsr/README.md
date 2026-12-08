@@ -1,8 +1,8 @@
 # 15. FSR med servo
 
-I den här lektionen kommer vi att styra en servo med en FSR.
+I den här lektionen ska vi styra en servo med en FSR.
 
-## 15.1 Ansluter FSR utan servo
+## 15.1 Anslut en FSR utan servo
 
 Först ansluter vi bara en FSR:
 
@@ -10,14 +10,14 @@ Först ansluter vi bara en FSR:
 
 > FSR
 
-![Smiley med fluga](EmojiBowtie.png) | Finns det ingen FSR? använd sedan en LDR
+![Smiley med fluga](EmojiBowtie.png) | Finns det ingen FSR? Använd då en LDR
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
-## 15.2 Kod: läs FSR med seriell monitor
+## 15.2 Kod: läs av FSR:en med den seriella monitorn
 
-Med denna kod mäter vi värdet på FSR:
+Med den här koden mäter vi FSR:ens värde:
 
 ```c++
 void setup()
@@ -36,30 +36,30 @@ void loop()
 ![Smiley med solglasögon](EmojiSunglasses.png) | Har du glömt vad det här gör? Se lektion `9. LDR`
 :-------------:|:----------------------------------------:
 
-## 15.3 Kommandon 1
+## 15.3 Uppgifter 1
 
- 1. Ladda upp programmet. I Arduino IDE, klicka på "Serial Monitor" uppe till höger. Vad ser du?
- 2. Tryck på FSR med fingrarna (eller, med en LDR: håll fingret över LDR)
+ 1. Ladda upp programmet. Klicka på 'Serial Monitor' uppe till höger i Arduino IDE. Vad ser du?
+ 2. Tryck på FSR:en med fingrarna (eller, med en LDR: håll fingret över LDR:en)
       medan du tittar på den seriella monitorn. Vad ser du?
  3. Ändra `Serial.println` till `Serial.print`. Vad ser du?
  4. Ändra texten `Serial.begin(9600)` till `Serial.begin(4800)`. Vad ser du? Varför?
- 5. Ta bort kabeln till `A0`. Ja, ta bort kabeln mellan `A0` och LDR.
+ 5. Ta bort sladden till `A0`. Ja, ta bort sladden mellan `A0` och LDR:en.
       Titta på den seriella monitorn. Vad ser du?
 
 \pagebreak
 
 ## 15.4 Lösningar 1
 
- 1. Du kommer att se ett tal från noll till 1024, beroende på värdet på FSR
- 2. Du ändrar siffrorna
- 3. Alla nummer kommer efter varandra
- 4. Nu visar den seriella monitorn oläsbar text. Detta beror på att Arduino är långsammare att texta
-      skicka till din dator (4800), sedan läser din dator texten (9600)
- 5. Nu kommer du att se siffran ändras slumpmässigt. Detta kallas en flytande ingång
+ 1. Du ser ett tal från noll till 1023, beroende på FSR:ens värde
+ 2. Talen ändras
+ 3. Alla tal kommer efter varandra på samma rad
+ 4. Nu visar den seriella monitorn oläsbar text. Det beror på att Arduinon skickar texten långsammare
+      till din dator (4800) än din dator läser texten (9600)
+ 5. Nu ser du att talet ändras slumpmässigt. Det kallas en flytande ingång
 
-## 15.5 Ansluter FSR med servo
+## 15.5 Anslut en FSR med servo
 
-Nu kopplar vi även in en servo. Om du vill fuska: se figuren 'Ansluter FSR med servo'.
+Nu kopplar vi även in en servo. Om du vill fuska: se figuren 'Anslut FSR med servo'.
 
 ![Anslut FSR med servo](4_FSR_met_servo.png)
 
@@ -67,11 +67,11 @@ Nu kopplar vi även in en servo. Om du vill fuska: se figuren 'Ansluter FSR med 
 
 \pagebreak
 
-### 15.6 Svar till FSR
+### 15.6 Reagera på FSR:en
 
-Nu ska vi få servo att svara på FSR:
+Nu ska vi få servon att reagera på FSR:en:
 
-Använd denna kod:
+Använd den här koden:
 
 ```c++
 #include <Servo.h>
@@ -99,5 +99,5 @@ void loop()
 
 ### 15.7 Slutuppgift
 
-Se till att servo svarar perfekt på FSR.
-Du måste själv räkna ut lägsta och högsta värde.
+Se till att servon reagerar perfekt på FSR:en.
+Du måste själv ta reda på det lägsta och högsta värdet.

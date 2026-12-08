@@ -1,13 +1,13 @@
-# Lekgtion 5: Blink 4
+# Lektion 5: Blink 4
 
-I dessa läs använder vi 4 lysdioder och funktioner
+I den här lektionen använder vi 4 lysdioder och funktioner.
 
 ## 5.1 Uppgift
 
-- Gör en koppling med 2 LEDs, varje LED skulle ha en egen motstånd från 1000 Ohm
-- Slut den 1:e LED på stift 2
-- Slut den 2:e LED på stift 3
-- Ladda upp denna kod:
+- Gör en koppling med 2 LED:er, där varje LED har ett eget motstånd på 1000 Ohm
+- Anslut den första LED:en till stift 2
+- Anslut den andra LED:en till stift 3
+- Ladda upp den här koden:
 
 ```c++
 const int stift_led_1 = 2;
@@ -43,7 +43,7 @@ void loop()
 
 Vi skriver vår första funktion!
 
-- Lägg till en kod tå, ovan `loop`:
+- Lägg till den här koden ovanför `loop`:
 
 ```c++
 void vanta_lite()
@@ -52,7 +52,7 @@ void vanta_lite()
 }
 ```
 
-- I `loop`, ersätt två gånger `delay(vantetid);` genom `vanta_lite();`
+- Ersätt de två `delay(vantetid);` i `loop` med `vanta_lite();`
 
 \pagebreak
 
@@ -85,8 +85,8 @@ void loop()
 ## 5.5 `ljuser_bara_led_1`, uppgift
 
 - Skriv en funktion, `ljuser_bara_led_1`,
-   för att säkerställa att enbart LED 1 märket (ofta:
-   LED 2 måste ut)
+   som ser till att bara LED 1 lyser (med andra ord:
+   LED 2 måste vara släckt)
 - Använd `ljuser_bara_led_1` i `loop`
 
 \pagebreak
@@ -110,8 +110,8 @@ void loop()
 ## 5.7 `ljuser_bara_led_2`, uppgift
 
 - Skriv en funktion, `ljuser_bara_led_2`,
-   för att säkerställa att enbart LED 2 märket (ofta:
-   LED 1 måste ut)
+   som ser till att bara LED 2 lyser (med andra ord:
+   LED 1 måste vara släckt)
 - Använd `ljuser_bara_led_2` i `loop`
 
 \pagebreak
@@ -134,13 +134,13 @@ void loop()
 
 ## 5.9 `ljuser_bara_led_3`, uppgift
 
-- Bygg upp en tredje LED-lampa på stift 4
-- Gör en ny variabel `stift_led_3` för denna LED
+- Bygg in en tredje LED på stift 4
+- Skapa en ny variabel `stift_led_3` för den här LED:en
 - Skriv en funktion, `ljuser_bara_led_3`,
-   för att säkerställa att enbart LED 3 ljuser (pa annan sätt:
-   lysdioder 1 och 2 måste vara avstängad)
+   som ser till att bara LED 3 lyser (med andra ord:
+   lysdiod 1 och 2 måste vara släckta)
 - Använd `ljuser_bara_led_3` i `loop`
-- I `loop`, låt först enbart LED 1 lysa, vänta lite,
+- Låt i `loop` först bara LED 1 lysa, vänta lite,
    låt bara LED 2 lysa, vänta lite,
    låt bara LED 3 lysa, vänta lite
 
@@ -188,15 +188,15 @@ void loop()
 \pagebreak
 
 
-## 5.11 slutuppgift
+## 5.11 Slutuppgift
 
-- Slut en fyra LEDje till, på stift 5
-- Gör en ny variabel `stift_led_4` för denna LED
+- Anslut en fjärde LED, till stift 5
+- Skapa en ny variabel `stift_led_4` för den här LED:en
 - Skriv en funktion, `ljuser_bara_led_4`,
-   för att säkerställa att enbart LED 4 märket (på annat sätt:
-   Lysdioder 1 och 2 och 3 måste vara ut)
+   som ser till att bara LED 4 lyser (med andra ord:
+   lysdiod 1, 2 och 3 måste vara släckta)
 - Använd `ljuser_bara_led_4` i `loop`
-- I `loop`, gör ett Nightrider-mönster:
-   lamporna måste gå i 1-2-3-4-3-2.
-   Det måste alltid finnas exakt ett ljus som brinner.
+- Gör ett Knight Rider-mönster i `loop`:
+   lamporna ska tändas i ordningen 1-2-3-4-3-2.
+   Det måste alltid finnas exakt en lampa som lyser.
 

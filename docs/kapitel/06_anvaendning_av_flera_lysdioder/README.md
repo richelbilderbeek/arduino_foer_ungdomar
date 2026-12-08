@@ -59,7 +59,7 @@ Bygg om till den här kretsen:
 
 ![6.3. Elkrets](anvaendning_av_flera_lysdioder_1.png)
 
-Lysdioden till vänster skall blinka. Om inte, fråga om hjälp!
+Lysdioden till vänster ska blinka. Om inte, fråga om hjälp!
 
 \pagebreak
 
@@ -69,7 +69,7 @@ Bygg om till den här kretsen:
 
 ![6.4. Elkrets](anvaendning_av_flera_lysdioder_2.png)
 
-De två lysdioderna till vänster skall blinka. Om inte, fråga om hjälp!
+De två lysdioderna till vänster ska blinka. Om inte, fråga om hjälp!
 
 \pagebreak
 
@@ -79,7 +79,7 @@ Bygg om till den här kretsen:
 
 ![6.5. Elkrets](anvaendning_av_flera_lysdioder_3.png)
 
-Den tre lysdioderna skall blinka. Om inte, fråga om hjälp!
+De tre lysdioderna ska blinka. Om inte, fråga om hjälp!
 
 \pagebreak
 
@@ -115,20 +115,20 @@ Vad ser du?
 
 ### 6.6. Svar
 
-Mönstret upprepar:
+Mönstret upprepas:
 
 - lysdioderna i 11 och 12 lyser
 - en sekund händer ingenting
-- lysdioden i 13 lyser, lysdioden i 11 släcker
+- lysdioden i 13 tänds, lysdioden i 11 slocknar
 - en sekund händer ingenting
-- lysdioden i 12 och i 13 släcker
+- lysdioderna i 12 och 13 slocknar
 - en sekund händer ingenting
 
-## 6.7. Knight Rider mönstret
+## 6.7. Knight Rider-mönstret
 
-Förbered kod:
+Förbered koden:
 
-Få nu LEDs lysa i ett 'Knight Rider-mönster': 1-2-3-2.
+Få nu LED:erna att lysa i ett 'Knight Rider-mönster': 1-2-3-2.
 Det ska alltid vara exakt en LED som lyser.
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Knight Rider var en TV-serie med en talande bil.
@@ -173,18 +173,18 @@ Material som krävs:
 
 - 1 dator
 - 1 Arduino
-- 1 USB sladd
+- 1 USB-sladd
 - 1 kopplingsdäck
-- 3 1.000 Ohm motstånd
+- 3 motstånd på 1 000 Ohm
 - 3 lysdioder
 - lagom många sladdar
 
-På datorn: har koden redo!
+På datorn: ha koden redo!
 
-Läs slutuppgiften först, efter det har du 10 minuter på dig.
+Läs slutuppgiften först, sedan har du 10 minuter på dig.
 
-- Steg 1: Fråga någon för att examinera. Personen får inte hjälpa dig!
+- Steg 1: Be någon att examinera dig. Personen får inte hjälpa dig!
 
 Starta en timer och gör följande:
 
-- Steg 2: Bygg upp kretsen från början, ladda upp koden och visa Knight Rider mönstret!
+- Steg 2: Bygg upp kretsen från början, ladda upp koden och visa Knight Rider-mönstret!

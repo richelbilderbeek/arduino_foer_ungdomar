@@ -22,12 +22,12 @@ till exempel DC-motorer.
 
 Under den här lektionen **mäter** vi hur det fungerar.
 
-Vi använder ett 4-relä kort: ett kretskort som har fyra reläer.
-Så här ser ett 4-relä kort ut:
+Vi använder ett 4-reläkort: ett kretskort som har fyra reläer.
+Så här ser ett 4-reläkort ut:
 
-![Ett 4-relä kort](22_maetning_av_en_relais_relais_1.png)
+![Ett 4-reläkort](22_maetning_av_en_relais_relais_1.png)
 
-![Ett 4-relä kort](22_maetning_av_en_relais_relais_2.png)
+![Ett 4-reläkort](22_maetning_av_en_relais_relais_2.png)
 
 \pagebreak
 
@@ -40,7 +40,7 @@ som i den här figuren:
 
 ![22.1. Förbereda multimetern](22_maetning_av_en_relais_multimeter_r_0.png)
 
-Vad bör du mäta om multimetern fungerar väl?
+Vad bör du mäta om multimetern fungerar som den ska?
 Varför är det så?
 Vad kan du göra om multimetern ger fel värde?
 
@@ -49,7 +49,7 @@ Vad kan du göra om multimetern ger fel värde?
 ### 22.1. Svar
 
 Du bör mäta noll Ohm.
-Det är så för att det inte finns något (elektriskt)
+Det beror på att det inte finns något (elektriskt)
 motstånd mellan mätpennorna när de är mot varandra.
 
 Om multimetern visar fel värde betyder det ofta:
@@ -109,7 +109,7 @@ Vad är motståndet? Vad betyder det?
 
 ### 22.4. Svar
 
-Motståndet är oändligt Ohm.
+Motståndet är oändligt.
 Det betyder att el inte kan strömma mellan ingång 2 och 3.
 
 ## 22.5. Mät mellan 1 och 3
@@ -125,10 +125,10 @@ Vad är motståndet? Vad betyder det?
 
 ### 22.5. Svar
 
-Motståndet är oändligt Ohm.
+Motståndet är oändligt.
 Det betyder att el inte kan strömma mellan ingång 1 och 3.
 
-Här är en översikt av vad vi har mätt nu:
+Här är en översikt över vad vi har mätt hittills:
 
 Stift|Stift|Motstånd
 -----|-----|--------
@@ -138,11 +138,11 @@ Stift|Stift|Motstånd
 
 ## 22.6. Sätt på ett relä
 
-Koppla `GND` på Arduino med `IN1` på reläkortet.
+Koppla `GND` på Arduinon till `IN1` på reläkortet.
 
 Vad ser och hör du när du gör det?
 
-![Koppla `GND` på Arduino med `IN1` på reläkortet](22_maetning_av_en_relais_connect_gnd.png)
+![Koppla `GND` på Arduinon till `IN1` på reläkortet](22_maetning_av_en_relais_connect_gnd.png)
 
 \pagebreak
 

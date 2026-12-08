@@ -1,7 +1,7 @@
 # Lektion 1: Programmering av den inbyggda lysdioden
 
 Under den här lektionen ska vi programmera den inbyggda lysdioden
-i Arduino.
+i Arduinon.
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | Arduino har redan en lampa som du kan programmera.
 :-------------:|:----------------------------------------:
@@ -36,7 +36,7 @@ Starta Arduino IDE genom att:
 
 \pagebreak
 
-Nu ser du Arduino IDEn:
+Nu ser du Arduino IDE:
 
 ![Arduino IDE](anvaendning_av_den_inbyggda_lysdioden_ide.png)
 
@@ -47,7 +47,7 @@ Nu ser du Arduino IDEn:
 
 ## 1.3. Vårt första program
 
-Här är kod för Arduino:
+Här är kod för Arduinon:
 
 ```c++
 void setup()
@@ -66,7 +66,7 @@ void loop()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`void setup() { }`|'Kära dator, gör allt inom måsvingarna i början av programmet'
+`void setup() { }`|'Kära dator, gör allt inom måsvingarna i början av programmet.'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
@@ -74,15 +74,15 @@ void loop()
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`pinMode(13, OUTPUT);`|'Se till att spänning kan komma ut ur stift 13'
+`pinMode(13, OUTPUT);`|'Se till att spänning kan komma ut ur stift 13.'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`digitalWrite(13, HIGH);`|'Sätt spänning på stift 13'
+`digitalWrite(13, HIGH);`|'Sätt spänning på stift 13.'
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`delay(1000);`|'Vänta 1000 millisekunder'
+`delay(1000);`|'Vänta 1000 millisekunder.'
 
 Skriv in koden i Arduino IDE och klicka på 'Upload' ('Ladda upp').
 
@@ -119,7 +119,7 @@ void loop()
 
 Få LED:en att blinka så snabbt du kan. Vad ser du?
 
-![Smiley med solglasögon](EmojiSunglasses.png) | Det blir antagligen nåt du inte förväntade dig!
+![Smiley med solglasögon](EmojiSunglasses.png) | Det blir antagligen något du inte förväntade dig!
 :-------------:|:----------------------------------------:
 
 \pagebreak
@@ -155,7 +155,7 @@ Du kommer inte längre att kunna se lampan blinka.
 
 ![Dator](EmojiComputer.png) | ![Smiley](EmojiSmiley.png)
 :-------------:|:----------------------------------------:
-`digitalWrite(13, LOW);`|'Ingen spänning på stift 13'
+`digitalWrite(13, LOW);`|'Ingen spänning på stift 13.'
 
 ![Smiley med fluga](EmojiBowtie.png) | Också bra: `delay(0);` eller ta bort raderna med `delay` helt.
 :-------------:|:----------------------------------------:
@@ -172,13 +172,13 @@ Hämta:
 
 Läs igenom slutuppgiften först, för du har 5 minuter på dig.
 
-1. Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+1. Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
-2. Stäng av datorn helt. Starta datorn. Starta timern när Arduino IDE har startat
+2. Stäng av datorn helt. Starta datorn. Starta timern när Arduino IDE har startat.
 
 3. Få lysdioden att blinka varje sekund,
-   dvs lysdioden är på i 1 sekund och av i 1 sekund.
+   dvs. lysdioden är på i 1 sekund och av i 1 sekund.
    Du får använda kod som redan finns!
 
 4. Få lysdioden att blinka så snabbt som möjligt.
-   Förklara varför vi inte kan se det
+   Förklara varför vi inte kan se det.

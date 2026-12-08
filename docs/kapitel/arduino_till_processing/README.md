@@ -1,29 +1,29 @@
-# 90. Arduino och bearbetning
+# 90. Arduino och Processing
 
-I lektionen kommer vi att lära oss hur en Arduino
-låt oss prata med Processing.
+I den här lektionen ska vi lära oss hur en Arduino
+kan prata med Processing.
 
-Detta görs i två steg:
+Det görs i två steg:
 
-- Arduino måste prata med din dator
-- Bearbetning måste göra något med detta föredrag
+- Arduinon måste prata med din dator
+- Processing måste göra något med det som sägs
 
-## 90.1. Få Arduino att prata
+## 90.1. Få Arduinon att prata
 
-Vi kommer att få Arduino att säga vad som står
-är från en potentiometer.
+Vi ska få Arduinon att berätta vilket läge
+en potentiometer står i.
 
 Så här ansluter du potentiometern:
 
-![Anslut potentiometer](Potmeter.png)
+![Anslut en potentiometer](Potmeter.png)
 
-Dessa är kopplingarna:
+Det här är kopplingarna:
 
 - `5V`: stiftet på fem volt måste gå till ena sidan av potentiometern
-- `GND`: jorden måste flytta till andra sidan av potentiometern
-- `A0`: beroende på potentiometerns position kommer det att finnas noll till fem volt på `A0`
+- `GND`: jord måste gå till andra sidan av potentiometern
+- `A0`: beroende på potentiometerns läge kommer det att finnas mellan noll och fem volt på `A0`
 
-Detta är koden för din Arduino:
+Det här är koden till din Arduino:
 
 ```c++
 void setup()
@@ -39,34 +39,34 @@ void loop()
 }
 ```
 
-Meningen "prata med datorn" är inte längre tillräckligt exakt.
-Bättre att säga att Arduino skickar karaktärer via
-seriekabeln (i det här fallet: via din USB-kabel).
+Att säga 'prata med datorn' är inte längre exakt nog.
+Det är bättre att säga att Arduinon skickar tecken via
+den seriella kabeln (i det här fallet: via din USB-kabel).
 
-Detta är vad koden gör:
+Så här gör koden:
 
-- `void setup() {}`: `setup`-funktionen är en funktion som görs en gång vid uppstart. Det som händer är mellan hängslen
-- `Serial.begin(9600)`: Arduino skickar 9600 tecken per sekund genom seriekabeln
-- `void loop() {}`: `loop`-funktionen är en funktion som körs hela tiden efter uppstart. Det som händer är mellan hängslen
-- `Serial.write(analogRead(A0) / 4)`: Jag gör detta i bitar:
-    - `Serial.write()`: skicka ett tecken till seriekabeln
-    - `analogRead(A0)`: mäter spänningen på stift `A0`. En spänning på 5 volt blir siffran `1023`
-    - `analogRead(A0) / 4`: Mät spänningen på stift `A0` och dividera den med fyra. En spänning på 5 volt blir ett nummer "255", detta är ett praktiskt nummer att använda i bearbetning
-    - `Serial.write(analogRead(A0) / 4)`: mät spänningen på stiftet `A0`, dividera den med fyra och skicka den siffran genom seriekabeln
+- `void setup() {}`: funktionen `setup` körs en gång vid start. Det som händer står inom måsvingarna
+- `Serial.begin(9600)`: Arduinon skickar 9600 bitar per sekund genom den seriella kabeln
+- `void loop() {}`: funktionen `loop` körs hela tiden efter start. Det som händer står inom måsvingarna
+- `Serial.write(analogRead(A0) / 4)`: vi delar upp det i delar:
+    - `Serial.write()`: skicka ett tecken till den seriella kabeln
+    - `analogRead(A0)`: mät spänningen på stift `A0`. En spänning på 5 volt blir talet `1023`
+    - `analogRead(A0) / 4`: mät spänningen på stift `A0` och dela den med fyra. En spänning på 5 volt blir talet `255`, vilket är ett praktiskt tal att använda i Processing
+    - `Serial.write(analogRead(A0) / 4)`: mät spänningen på stift `A0`, dela den med fyra och skicka talet genom den seriella kabeln
 - `delay(10)`: vänta tio millisekunder
 
 ## 90.2. Uppgifter
 
-- Stäng flödesschemat som bilden
-- Sätt koden på din Arduino
-- Kör koden och klicka på knappen `Serial Monitor` längst upp till höger. Vad ser du? Se till att Arduino skickar initialen till ditt förnamn
-- Om du inte ser något, kontrollera om numret längst ner till höger på den seriella monitorn är inställt på `9600`!
+- Koppla kretsen som på bilden
+- Ladda upp koden till din Arduino
+- Kör koden och klicka på knappen `Serial Monitor` längst upp till höger. Vad ser du? Se till att Arduinon skickar initialen i ditt förnamn
+- Om du inte ser något, kontrollera att talet längst ner till höger i den seriella monitorn är inställt på `9600`!
 
-## 90.3. Får bearbetning att lyssna
+## 90.3. Få Processing att lyssna
 
-Om du inte har Processing ännu, ladda ner den [här!](https://processing.org/download)
+Om du inte har Processing ännu kan du ladda ner det [här!](https://processing.org/download)
 
-Detta är koden för bearbetning:
+Det här är koden till Processing:
 
 ```processing
 import processing.serial.*;
@@ -93,29 +93,29 @@ void draw()
 }
 ```
 
-Bearbetning läser vad som kommer in på serieporten.
+Processing läser det som kommer in på den seriella porten.
 
-Detta är vad koden gör:
+Så här gör koden:
 
 - `import processing.serial.*;` : hämta all kod som behövs för att prata med en seriell port
 - `Serial port` : skapa en ny seriell port och kalla den `port`
-- `void setup(){}` : `setup`-funktionen är en funktion som görs en gång vid uppstart. Vad som händer är mellan de lockiga parenteserna
-- `size(500, 500);` : skapa en skärm med en storlek på 500 gånger 500 pixlar
-- `println(Serial.list());` : skriver ut en lista över alla seriella portar till konsolen (den svarta delen längst ner i bearbetningsmiljön)
-- `port = new Serial(this, Serial.list()[0], 9600);` : Jag gör detta i bitar:
-- `port = new Serial()` : gör `port` till en ny seriell port...
-- `detta,` : ...används i den här filen...
-- `Serial.list()[0],` : ...och den första på listan över serieportar är (vanligtvis är detta Arduino, annars måste du ändra siffran `0`)...
-- `9600`: och tar emot 9600 tecken per sekund
-- `void draw() {}`: `draw`-funktionen är en funktion som görs hela tiden efter start. Vad som händer är mellan de lockiga parenteserna
-- `while(port.available() > 0) {}` : gör det som står inom parentes endast när något kommer in på serieporten
+- `void setup(){}` : funktionen `setup` körs en gång vid start. Det som händer står inom måsvingarna
+- `size(500, 500);` : skapa ett fönster med storleken 500 gånger 500 pixlar
+- `println(Serial.list());` : skriv ut en lista över alla seriella portar i konsolen (den svarta delen längst ner i Processing)
+- `port = new Serial(this, Serial.list()[0], 9600);` : vi delar upp det i delar:
+- `port = new Serial()` : gör `port` till en ny seriell port ...
+- `this,` : ... som används i den här filen ...
+- `Serial.list()[0],` : ... och som är den första i listan över seriella portar (oftast är det Arduinon, annars måste du ändra talet `0`) ...
+- `9600`: ... och som tar emot 9600 bitar per sekund
+- `void draw() {}`: funktionen `draw` körs hela tiden efter start. Det som händer står inom måsvingarna
+- `while(port.available() > 0) {}` : gör det som står inom måsvingarna bara när något kommer in på den seriella porten
 - `int number` : skapa ett heltal som heter `number`
-- `= port.read();` : skapa `nummer` det som kommer in på serieporten
-- `background(number);` : läs `number` som en grå nyans och gör det till bakgrundsfärgen. Vid 0 är bakgrunden svart, vid 255 är den vit
+- `= port.read();` : ge `number` värdet av det som kommer in på den seriella porten
+- `background(number);` : tolka `number` som en gråton och gör den till bakgrundsfärg. Vid 0 är bakgrunden svart, vid 255 är den vit
 
 ## 90.4. Uppgifter
 
-- Lägg koden i Processing
+- Klistra in koden i Processing
 - Kör din kod genom att trycka på play-knappen längst upp till vänster
 - Vrid potentiometern, vad ser du?
-- Vad skulle hända om du inte delade `analogRead(A0)` med fyra i Arduino-koden? Försök!
+- Vad skulle hända om du inte delade `analogRead(A0)` med fyra i Arduino-koden? Prova!

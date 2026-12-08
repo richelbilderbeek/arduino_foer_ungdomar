@@ -25,9 +25,9 @@ wget -N --no-if-modified-since https://raw.githubusercontent.com/uppsala-makersp
 cp docs/kapitel/00_installera_arduino_iden/README.md docs/kapitel/00_installera_arduino_iden/generated_sv.md
 sed -i '/^---$/,/^---$/d' docs/kapitel/00_installera_arduino_iden/generated_sv.md
 Rscript scripts/replace_rel_url_by_abs_url.R docs/kapitel/00_installera_arduino_iden/generated_sv.md https://richelbilderbeek.github.io/arduino_foer_ungdomar/kapitel/00_installera_arduino_iden/
-sed -i 's/^# .*$/# Att installera Arduino IDEn/g' docs/kapitel/00_installera_arduino_iden/generated_sv.md
+sed -i 's/^# .*$/# Att installera Arduino IDE/g' docs/kapitel/00_installera_arduino_iden/generated_sv.md
 
 cp docs/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/README.md docs/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/generated_sv.md
 sed -i '/^---$/,/^---$/d' docs/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/generated_sv.md
 Rscript scripts/replace_rel_url_by_abs_url.R docs/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/generated_sv.md https://richelbilderbeek.github.io/arduino_foer_ungdomar/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/
-sed -i 's/^# .*$/# Din första Arduino program/g' docs/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/generated_sv.md
+sed -i 's/^# .*$/# Ditt första Arduino-program/g' docs/kapitel/01_anvaendning_av_den_inbyggda_lysdioden/generated_sv.md

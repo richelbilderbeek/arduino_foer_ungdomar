@@ -1,51 +1,51 @@
 # Lektion 41: Bare-bone Arduino
 
 Om du vill bygga maskiner på riktigt,
-du vill inte längre att en hela Arduino ska sitta i innerste av maskinen.
-Istället, du vill bara använda det som är absolut nodvändigt.
-Den absolut minimumdel av en Arduino är kalled en 'bare-bone Arduino',
-en 'bara-ben Arduino'.
+vill du inte längre att en hel Arduino ska sitta inne i maskinen.
+I stället vill du bara använda det som är absolut nödvändigt.
+Den absolut minsta delen av en Arduino kallas en 'bare-bone Arduino',
+en 'skelett-Arduino'.
 
-## 41.1. Ansluting
+## 41.1. Anslutning
 
-Bygg den här elkretsen. Det finns ett anslutningschema på nästa sida också.
+Bygg den här kretsen. Det finns också ett kopplingsschema på nästa sida.
 
-![Bare bone Arduino anslutning](bare_bone_anslutning.png)
+![Anslutning av en bare-bone Arduino](bare_bone_anslutning.png)
 
-> Bare bone Arduino anslutning
+> Anslutning av en bare-bone Arduino
 
 \pagebreak
 
-Anslutningschemat:
+Kopplingsschemat:
 
 Från                             | Till
 ---------------------------------|--------------------------------
-Chip toppen 7:e                  | GND
-Chip toppen 8:e                  | 5V
-Chip toppen 9:e                  | 5V
-Chip botten 7:e                  | 5V
-Chip botten 8:e                  | GND
-Chip botten 9:e                  | Kristal (16 MHz) ena sida
-Chip botten 10:e                 | Kristal (16 MHz) andra sida
-Kristal (16 MHz) ena sida        | Kondensator 1 (22 pF) ena sida
-Kristal (16 MHz) andra sida      | Kondensator 2 (22 pF) ena sida
-Kondensator 1 (22 pF) andra sida | GND
-Kondensator 2 (22 pF) andra sida | GND
+Chip, översidan, 7:e             | GND
+Chip, översidan, 8:e             | 5V
+Chip, översidan, 9:e             | 5V
+Chip, undersidan, 7:e            | 5V
+Chip, undersidan, 8:e            | GND
+Chip, undersidan, 9:e            | Kristall (16 MHz) ena sidan
+Chip, undersidan, 10:e           | Kristall (16 MHz) andra sidan
+Kristall (16 MHz) ena sidan      | Kondensator 1 (22 pF) ena sidan
+Kristall (16 MHz) andra sidan    | Kondensator 2 (22 pF) ena sidan
+Kondensator 1 (22 pF) andra sidan| GND
+Kondensator 2 (22 pF) andra sidan| GND
 
 \pagebreak
-För att får 5 volt potential, använder eller en Arduino eller
-en stromförsörjning för en kopplingsdäck.
+För att få 5 volts spänning använder du antingen en Arduino eller
+en strömförsörjning för kopplingsdäck.
 
-Om du avänder en Arduino, koppla Arduinon till en dator och använder
-stiften `5V`för 5 volt och stiften `GND` för jord.
+Om du använder en Arduino kopplar du Arduinon till en dator och använder
+stiftet `5V` för 5 volt och stiftet `GND` för jord.
 
-Om du avänder en stromförsörjning för en
-kopplingsdäck, t.ex. Electro:kit's EKM008 (bild här nere),
-ser upp at `+` av försörjning är användt för 5 volt på kopplingsdäcket
-(och `-` måste blir användt för jord).
+Om du använder en strömförsörjning för
+kopplingsdäck, t.ex. Electro:kits EKM008 (bild här nedanför),
+se till att `+` på strömförsörjningen används för 5 volt på kopplingsdäcket
+(och att `-` används för jord).
 
-![[Electro:kit's EKM008 stromförsörjning](https://www.electrokit.com/en/stromforsorjning-for-kopplingsdack-3.3/5v-usb-c)](de53_EKM008-1.png)
+![[Electro:kits strömförsörjning EKM008](https://www.electrokit.com/en/stromforsorjning-for-kopplingsdack-3.3/5v-usb-c)](de53_EKM008-1.png)
 
-## 41.1. Slutuppgift
+## 41.2. Slutuppgift
 
-Koppla på en bare-bone Arduino och övertyger att den funkar.
+Koppla in en bare-bone Arduino och övertyga dig om att den funkar.

@@ -1,4 +1,4 @@
-# Boecker
+# Böcker
 
 ## Lektionskort 1
 

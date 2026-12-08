@@ -17,7 +17,7 @@ I den här lektionen låter vi Arduino ställa frågor till sig själv.
 
 ## 3.2. Knapp if ... else: Kod
 
-Här är koden för att få LEDen att tändas,
+Här är koden för att få LED:en att tändas,
 när knappen trycks in:
 
 ```c++
@@ -38,33 +38,33 @@ void loop()
 
 ![Dator](EmojiComputer.png)|`digitalRead(knapp_stift)`
 :-----------:|:----------------------------------------:
-![Smiley](EmojiSmiley.png) |'Ge mig `HIGH` om `knapp_stift` har spänning. Annars ge `LOW`'
+![Smiley](EmojiSmiley.png) |'Ge mig `HIGH` om `knapp_stift` har spänning. Ge mig annars `LOW`'
 
 ![Dator](EmojiComputer.png)|`digitalWrite(led_stift, digitalRead(knapp_stift))`
 :-----------:|:----------------------------------------:
-![Smiley](EmojiSmiley.png) |'Ger spänning till `led_stift` om `knapp_stift` har spänning'
+![Smiley](EmojiSmiley.png) |'Ge spänning till `led_stift` om `knapp_stift` har spänning'
 
 \pagebreak
 
 ## 3.3. Knapp if ... else: Fråga
 
-När du trycker på knappen, släcks eller tänds LEDen?
+När du trycker på knappen, släcks eller tänds LED:en?
 
 ![Smiley med fluga](EmojiBowtie.png) | 'Pull Down'-motståndet ser till att stift 2 är anslutet till GND när knappen inte trycks in
 :-------------:|:----------------------------------------:
 
-## 3.4. Knapp if ... else: Svara
+## 3.4. Knapp if ... else: Svar
 
-LEDen tänds när du trycker på knappen.
+LED:en tänds när du trycker på knappen.
 
-![Smiley med solglasögon](EmojiSunglasses.png) | LEDen tänds när du trycker på knappen
+![Smiley med solglasögon](EmojiSunglasses.png) | LED:en tänds när du trycker på knappen
 :-------------:|:----------------------------------------:
 
 \pagebreak
 
 ## 3.5. Knapp if ... else: `if`
 
-Med en `if`-sats kan du få Arduino att göra något,
+Med en `if`-sats kan du få Arduinon att göra något om ett villkor är uppfyllt,
 t.ex. så här:
 
 ```c++
@@ -78,13 +78,13 @@ else
 }
 ```
 
-Denna kod kontrollerar om det finns spänning på `knapp_stift`.
-Om ja, ge Arduino spänning på `led_stift`.
-Annars (`else`) stänger Arduino av spänningen på `led_stift`.
+Den här koden kontrollerar om det finns spänning på `knapp_stift`.
+Om ja, ger Arduinon spänning på `led_stift`.
+Annars (`else`) stänger Arduinon av spänningen på `led_stift`.
 
 ![Dator](EmojiComputer.png) |`if (digitalRead(knapp_stift) == HIGH) {}`
 :------------:|:------------------------------------------:
- ![Smiley](EmojiSmiley.png) |'Kära dator, om det finns spänning på `knapp_stift`, gör det inom parentes'
+ ![Smiley](EmojiSmiley.png) |'Kära dator, om det finns spänning på `knapp_stift`, gör det som står inom måsvingarna'
 
 
 ![Smiley med solglasögon](EmojiSunglasses.png) | `=` kan tolkas som "blir". "==" kan tolkas som "är det lika med?"
@@ -94,7 +94,7 @@ Annars (`else`) stänger Arduino av spänningen på `led_stift`.
 
 ## 3.6. Knapp if ... else: Uppgift 1
 
-Detta är exempelkoden, som inte är helt färdig:
+Det här är exempelkoden, som inte är helt färdig:
 
 ```c++
 void setup()
@@ -120,7 +120,7 @@ void loop()
 
 Ändra koden så att:
 
-- När du trycker på knappen tänds lampan
+- när du trycker på knappen tänds lampan
 - om du inte trycker på knappen förblir lampan släckt
 - använd variabler för att namnge stiften
 
@@ -161,12 +161,12 @@ void loop()
 
 Anslut en andra grön LED. Ändra koden så att:
 
-- när du trycker på knappen tänds den första LEDen och den andra LEDen släcks
-- om du inte trycker på knappen slocknar den första LEDen och den andra LEDen tänds
-- Namnge variabeln för stiftet på den röda LEDen `led_stift_rod`, för
-   grön LED `led_stift_gron`
+- när du trycker på knappen tänds den första LED:en och den andra LED:en släcks
+- när du inte trycker på knappen är den första LED:en släckt och den andra LED:en tänd
+- namnge variabeln för stiftet på den röda LED:en `led_stift_rod` och för den
+   gröna LED:en `led_stift_gron`
 
-![Smiley med solglasögon](EmojiSunglasses.png)| Du kan skriva flera rader inom måsvingarna i en `if` sats. Precis som mellan måsvingarna i `setup` och `loop`!
+![Smiley med solglasögon](EmojiSunglasses.png)| Du kan skriva flera rader inom måsvingarna i en `if`-sats. Precis som mellan måsvingarna i `setup` och `loop`!
 :-------------:|:----------------------------------------:
 
 ![Smiley med fluga](EmojiBowtie.png) | Glöm inte `else` ('annars')!
@@ -176,9 +176,9 @@ Anslut en andra grön LED. Ändra koden så att:
 
 ## 3.9. Knapp if ... else: Lösning 2
 
-Bild `Lösning för 'Knapp med två LEDer'` visar hur man ansluter detta.
+Bilden `Lösning för 'Knapp med två LED:er'` visar hur man ansluter det.
 
-![Lösning för 'Knapp med två LEDer'](3_knop_if_else_2.png)
+![Lösning för 'Knapp med två LED:er'](3_knop_if_else_2.png)
 
 \pagebreak
 
@@ -218,20 +218,20 @@ void loop()
 
 \pagebreak
 
-## 3.10. Knapp if ... else: slutuppgift
+## 3.10. Knapp if ... else: Slutuppgift
 
-![Avsluta uppdrag](3_knop_if_else_slutuppgift.png)
+![Slutuppgift](3_knop_if_else_slutuppgift.png)
 
 Anslut en andra knapp. Ändra koden så att
 
-- om du trycker på den första knappen tänds den första LEDen
-- om du släpper första knappen ska första LEDen slockna
-- om du trycker på den andra knappen slocknar den andra LEDen
-- om du inte trycker på den andra knappen tänds den andra LEDen
+- om du trycker på den första knappen tänds den första LED:en
+- om du släpper den första knappen ska den första LED:en slockna
+- om du trycker på den andra knappen slocknar den andra LED:en
+- om du inte trycker på den andra knappen tänds den andra LED:en
 
-![Smiley med solglasögon](EmojiSunglasses.png)| Du kan änvanda mer än en `if` sats
+![Smiley med solglasögon](EmojiSunglasses.png)| Du kan använda mer än en `if`-sats
 :-------------:|:----------------------------------------:
 
-![Smiley med fluga](EmojiBowtie.png) | För en andra knapp behöver du ett andra motstånd på tio tusen ohm
+![Smiley med fluga](EmojiBowtie.png) | För en andra knapp behöver du ett andra motstånd på tiotusen ohm
 :-------------:|:----------------------------------------:
 

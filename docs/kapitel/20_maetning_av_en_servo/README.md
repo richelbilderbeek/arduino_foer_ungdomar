@@ -2,26 +2,26 @@
 
 Under den här lektionen ska vi mäta en servo!
 
-## 20.1. Att mäta motståndet av en servo med en oscilloskop
+## 20.1. Att mäta en servo med ett oscilloskop
 
-Koppla en servo till en oscilloskop, så här:
+Koppla en servo till ett oscilloskop, så här:
 
-![Att mäta en servo med en oscilloskop](maetning_av_en_servo_anslutning.jpg)
+![Att mäta en servo med ett oscilloskop](maetning_av_en_servo_anslutning.jpg)
 
-Servor har sladdor av olika färger, här är vad dem betyder:
+Servon har sladdar i olika färger, så här betyder de:
 
-Färger     |Vad
+Färg       |Betydelse
 -----------|------
 Brun, svart|GND
 Röd        |5V
 Orange, gul|Signal
 
-- röda mätpinnen på den signalingång av servoen
-- svarta mätpinnen på den GND av servoen
+- röda mätpinnen på servons signalingång
+- svarta mätpinnen på servons GND
 
 \pagebreak
 
-Laddar upp följande kod på Arduinon:
+Ladda upp följande kod på Arduinon:
 
 ```c++
 #include <Servo.h>
@@ -48,7 +48,7 @@ Vad visar mätningen?
 
 ![Mätning för 180 grader](maetning_av_en_servo_180_annotated.png)
 
-![Frekvens ändrar sig](maetning_av_en_servo_frekwens_aendrar_sig.jpg)
+![Frekvensen ändras](maetning_av_en_servo_frekwens_aendrar_sig.jpg)
 
 \pagebreak
 
@@ -62,11 +62,11 @@ Hämta:
 
 Läs igenom slutuppgiften först, för du har 5 minuter på dig.
 
-- Steg 1: Fråga någon för att få göra provet. Den personen får inte hjälpa dig.
+- Steg 1: Be någon att hålla i provet. Den personen får inte hjälpa dig.
 
-- Steg 2: ta bort alla sladdar. Stäng av oscilloskopen.
+- Steg 2: Ta bort alla sladdar. Stäng av oscilloskopet.
 
 Starta en timer och gör följande:
 
-- Steg 3: Visar hur frekvens på oscilloskopen ändrar sig när Arduino skicker
-  en budskap till oscilloskopen.
+- Steg 3: Visa hur frekvensen på oscilloskopet ändras när Arduinon skickar
+  ett meddelande till servon.

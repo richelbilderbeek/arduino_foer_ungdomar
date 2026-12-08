@@ -3,7 +3,7 @@
 
 ![Bok 6: LDR, 2026-06-05](framsida_6.png)
 
-`#`|Beskriving
+`#`|Beskrivning
 ---|-----------------------
 16 |Mätning av en LDR
 17 |Anslutning av en LDR
