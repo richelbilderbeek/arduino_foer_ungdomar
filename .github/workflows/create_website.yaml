@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+  pull_request:
+
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -21,4 +26,12 @@ jobs:
         run: ./scripts/remove_all_pagebreaks.sh
 
       - name: Render HTML
-        run: mkdocs gh-deploy --force
+        run: zensical build --clean
+
+      - name: Deploy to gh-pages branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          force_orphan: true

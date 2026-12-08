@@ -1,10 +1,10 @@
 #!/bin/bash
 #
-# Deploys the MkDocs website locally.
+# Deploys the Zensical website locally.
 #
 # Usage:
 #
-#   ./scripts/deploy_mkdocs_website_locally.sh
+#   ./scripts/deploy_zensical_website_locally.sh
 
 if [[ "$PWD" =~ scripts$ ]]; then
     echo "FATAL ERROR."
@@ -13,9 +13,9 @@ if [[ "$PWD" =~ scripts$ ]]; then
     echo " "
     echo "Tip: like this"
     echo " "
-    echo "  ./scripts/deploy_mkdocs_website_locally.sh"
+    echo "  ./scripts/deploy_zensical_website_locally.sh"
     echo " "
     exit 42
 fi
 
-mkdocs serve --strict
+zensical serve
