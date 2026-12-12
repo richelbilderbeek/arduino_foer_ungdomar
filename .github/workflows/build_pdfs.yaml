@@ -1,0 +1,89 @@
+# Builds the books (A4) and booklets (A5) whose chapters changed,
+# then pushes the new PDFs to the repo.
+#
+# Only the books that use a changed file are built,
+# see 'docs/scripts/find_books_to_build.sh'.
+# Running this workflow by hand builds all books.
+name: Build PDFs
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+# Never build two times at the same time,
+# as both would push PDFs
+concurrency:
+  group: build_pdfs
+  cancel-in-progress: false
+
+jobs:
+  build_pdfs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Get the commit from before the push
+        if: github.event_name == 'push'
+        run: git fetch --depth=1 origin ${{ github.event.before }} || echo "Commit not found, all books will be built"
+
+      - name: Find the books to build
+        id: find_books
+        run: |
+          cd docs/scripts
+          if [ "${{ github.event_name }}" == "push" ]; then
+            book_names=$(./find_books_to_build.sh ${{ github.event.before }})
+          else
+            book_names=$(./find_books_to_build.sh)
+          fi
+          echo "Books to build: ${book_names}"
+          echo "book_names=$(echo ${book_names})" >> "$GITHUB_OUTPUT"
+
+      - name: Install pandoc, LaTeX, pdfunite and bookletimposer
+        if: steps.find_books.outputs.book_names != ''
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils bookletimposer
+
+      - name: Build the books
+        if: steps.find_books.outputs.book_names != ''
+        run: |
+          cd docs/scripts
+          for book_name in ${{ steps.find_books.outputs.book_names }}; do
+            echo "Building book ${book_name}"
+            # Books with a number get a new front page, with today's date
+            if [[ "${book_name}" =~ ^[0-9]+$ ]]; then
+              ./create_front_pages.sh "${book_name}" || exit 42
+            fi
+            ./create_book_${book_name}.sh || exit 43
+            test -f "../books/booklet_${book_name}.pdf" || exit 44
+          done
+
+      - name: Push the new PDFs
+        id: push_pdfs
+        if: steps.find_books.outputs.book_names != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/books/*.pdf
+          if git diff --cached --quiet; then
+            echo "No PDFs changed"
+            exit 0
+          fi
+          git commit -m "Build PDFs of book(s) ${{ steps.find_books.outputs.book_names }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # A push from a workflow does not start other workflows,
+      # so the website is updated here, to show the new PDFs
+      - name: Update the website
+        if: steps.push_pdfs.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run create_zensical_website.yaml --ref main

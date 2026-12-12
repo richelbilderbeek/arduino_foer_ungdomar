@@ -1,7 +1,7 @@
 # Adapted from https://zensical.org/docs/publish-your-site/#with-github-actions
 #
 # Builds the website on every push to main and every pull request.
-# Only a push to main deploys it.
+# Only a push to main, or starting it by hand on main, deploys it.
 name: Create Zensical website
 
 on:
@@ -9,6 +9,7 @@ on:
     branches:
       - main
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -33,7 +34,7 @@ jobs:
           path: site
 
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     needs: build
     environment:
       name: github-pages

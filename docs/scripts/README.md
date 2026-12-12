@@ -21,3 +21,4 @@ Name                                                 |Description
 [create_book_13.sh](create_book_10.sh)               |Creates book 13
 [create_book_14.sh](create_book_10.sh)               |Creates book 14
 [create_front_pages.sh](create_front_pages.sh)       |Creates the front pages
+[find_books_to_build.sh](find_books_to_build.sh)       |Finds the books to build again, used by CI
