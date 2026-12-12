@@ -2,7 +2,7 @@
 
 ## Var kan jag hitta böckerna?
 
-I mappen '[boecker](boecker/README.md)'.
+I mappen '[books](books/README.md)'.
 
 ## Finns det några kurser som använder dessa böcker?
 

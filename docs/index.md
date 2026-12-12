@@ -5,7 +5,7 @@
 
 Kurs 'Arduino för ungdomar'.
 
-- [böcker](boecker/README.md): ladda ner böckerna här i A4- eller A5-format
+- [böcker](books/README.md): ladda ner böckerna här i A4- eller A5-format
 - [kapitel](kapitel/README.md): det här är de enskilda kapitlen
 - [lektionskort](lektionskort/README.md): det här är lektionskorten
 - [scripts](scripts/README.md): det här är skripten som gör om kapitlen till böcker

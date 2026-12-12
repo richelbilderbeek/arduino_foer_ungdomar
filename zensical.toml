@@ -99,7 +99,7 @@ nav = [
       "kapitel/for_loop/README.md",
       "kapitel/tone/README.md",
   ] },
-  { "Böcker" = "boecker/README.md" },
+  { "Böcker" = "books/README.md" },
   { "Lektionskort" = "lektionskort/README.md" },
   { "Vanliga frågor" = "faq.md" },
   { "Misc" = [
@@ -118,7 +118,7 @@ nav = [
 not_in_nav = """
 scripts/build/*.md
 kapitel/x*
-kapitel/framsidor/framsida_*
+front_pages/front_page_*
 kapitel/BlinkSnelheid/README.md
 kapitel/tone/README.md
 reflections/2*
