@@ -21,4 +21,3 @@ Name                                                 |Description
 [create_book_13.sh](create_book_10.sh)               |Creates book 13
 [create_book_14.sh](create_book_10.sh)               |Creates book 14
 [create_front_pages.sh](create_front_pages.sh)       |Creates the front pages
-[front_page_header.tex](front_page_header.tex)       |Makes the front page title and subtitle big
