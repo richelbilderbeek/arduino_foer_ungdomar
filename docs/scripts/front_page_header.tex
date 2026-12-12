@@ -1,0 +1,13 @@
+% Makes the title and subtitle on the front pages big.
+% Used by create_front_pages.sh only, not by the books' content.
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-2ex \@plus -1ex \@minus -.2ex}%
+  {1.5ex \@plus .2ex}%
+  {\normalfont\fontsize{40}{48}\selectfont\bfseries\raggedright\hyphenpenalty=10000}}
+\makeatother
+% Shrink the cover image a bit, so that the bigger title,
+% the image and the table still fit on one page
+\makeatletter
+\def\maxheight{\ifdim\Gin@nat@height>0.5\textheight 0.5\textheight\else\Gin@nat@height\fi}
+\makeatother
