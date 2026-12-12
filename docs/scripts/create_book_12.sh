@@ -35,16 +35,16 @@ cd "${build_folder}" || exit 41
 # Code has highlights following the tango color scheme
 # Thinner margin of 0.5 inch
 # Do not cut code blocks
-pandoc README.md -o bok.pdf --toc --toc-depth=1 --highlight-style=arduino_book_style.theme -V geometry:margin=0.5in
+pandoc README.md -o book.pdf --toc --toc-depth=1 --highlight-style=arduino_book_style.theme -V geometry:margin=0.5in
 
-cp bok.pdf ../../boecker/bok_${book_number}_utan_framsida.pdf
+cp book.pdf ../../books/book_${book_number}_without_front_page.pdf
 
-cd ../../boecker || exit 42
-pdfunite framsida_${book_number}.pdf bok_${book_number}_utan_framsida.pdf bok_${book_number}.pdf
+cd ../../books || exit 42
+pdfunite book_front_page_${book_number}.pdf book_${book_number}_without_front_page.pdf book_${book_number}.pdf
 
 # Make booklet
-bookletimposer -a bok_${book_number}.pdf -o haefte_${book_number}.pdf
+bookletimposer -a book_${book_number}.pdf -o booklet_${book_number}.pdf
 
 # Cleanup
-rm bok_${book_number}_utan_framsida.pdf
+rm book_${book_number}_without_front_page.pdf
 
