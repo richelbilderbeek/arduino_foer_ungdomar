@@ -78,6 +78,10 @@ Kpt|Beskrivning
 40 |[Arduino som ISP](40_arduino_som_isp/README.md)
 41 |[Bare-bone Arduino](41_bare_bone_arduino/README.md)
 42 |[Att löda en bare-bone Arduino](42_att_loeda_en_bare_bone_arduino/README.md)
+.  |**Bok 15**: ESP32
+43 |[Mätning av en ESP32](43_maetning_av_en_esp32/README.md)
+44 |[Anslutning av en ESP32](44_anslutning_av_en_esp32/README.md)
+45 |[Användning av en ESP32](45_anvaendning_av_en_esp32/README.md)
 
 Kpt|Beskrivning
 ---|---------------------------------------------------------------

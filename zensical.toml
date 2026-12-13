@@ -66,6 +66,9 @@ nav = [
       "kapitel/40_arduino_som_isp/README.md",
       "kapitel/41_bare_bone_arduino/README.md",
       "kapitel/42_att_loeda_en_bare_bone_arduino/README.md",
+      "kapitel/43_maetning_av_en_esp32/README.md",
+      "kapitel/44_anslutning_av_en_esp32/README.md",
+      "kapitel/45_anvaendning_av_en_esp32/README.md",
   ] },
   { "Andra kapitel" = [
       "kapitel/arduino_till_processing/README.md",
