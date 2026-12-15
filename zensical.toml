@@ -19,6 +19,11 @@ edit_uri = "blob/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript = [
+  "javascripts/goatcounter.js",
+]
+
 nav = [
   { "Välkommen" = "index.md" },
   { "Kapitel" = [
