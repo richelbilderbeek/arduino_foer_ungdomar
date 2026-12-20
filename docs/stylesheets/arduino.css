@@ -183,3 +183,17 @@
 @media (prefers-reduced-motion: reduce) {
   .md-header__inner::after { animation: none; }
 }
+
+/* White letters on the dark footer */
+.md-footer,
+.md-footer__link,
+.md-footer__title,
+.md-footer__direction,
+.md-footer-meta,
+.md-footer-meta a,
+.md-copyright,
+.md-copyright a,
+html .md-footer-meta.md-typeset a:not(:focus, :hover),
+html .md-footer-meta.md-typeset a {
+  color: #fff;
+}
