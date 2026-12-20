@@ -24,6 +24,11 @@ extra_javascript = [
   "javascripts/goatcounter.js",
 ]
 
+# Arduino theme, see docs/stylesheets/arduino.css
+extra_css = [
+  "stylesheets/arduino.css",
+]
+
 nav = [
   { "Välkommen" = "index.md" },
   { "Kapitel" = [
