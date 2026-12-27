@@ -1,0 +1,102 @@
+# Creates the pages for the UMS guides, i.e. the 'generated' Markdown files
+# that are used by https://github.com/uppsala-makerspace/umstutorial ,
+# then pushes these to the repo if they changed.
+#
+# Runs when something changes that these pages can depend on,
+# or when started by hand.
+# For a pull request, the pages are created, but not pushed.
+name: Create UMS guide pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - 'scripts/**'
+      - .markdownlint.jsonc
+      - .github/workflows/create_ums_guide_pages.yaml
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'scripts/**'
+      - .markdownlint.jsonc
+      - .github/workflows/create_ums_guide_pages.yaml
+  workflow_dispatch:
+
+# The token can only read, so code run here cannot change this repository
+permissions:
+  contents: read
+
+# Never push two times at the same time
+concurrency:
+  group: create_ums_guide_pages_${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  create_pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
+        with:
+          use-public-rspm: true
+
+      - name: Install R packages
+        run: |
+          install.packages(c("httr2", "RCurl", "readr", "stringr", "testthat"))
+        shell: Rscript {0}
+        env:
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+
+      # With '-e', any error stops the script,
+      # so that half-finished pages are never pushed
+      - name: Create the pages
+        run: bash -e ./scripts/create_pages_for_umstutorial.sh
+
+      # Same as 'scripts/fix_markdown_style_errors.sh', for these pages only
+      - name: Fix the Markdown style of the pages
+        run: |
+          find docs -name '*generated*.md' -print0 | xargs -0 npx --yes markdownlint-cli@0.50.1 --config .markdownlint.jsonc --fix
+
+      - name: Show what changed
+        run: git diff --stat
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ums_guide_pages
+          path: docs/**/*generated*.md
+          if-no-files-found: error
+
+  # Only this job can write to the repository.
+  # It runs no scripts from this repository and installs no packages.
+  push_pages:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: create_pages
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ums_guide_pages
+          path: docs
+
+      # 'git pull --rebase', as 'Build PDFs' may have pushed in the meantime
+      - name: Push the changed pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ':(glob)docs/**/*generated*.md'
+          if git diff --cached --quiet; then
+            echo "No pages changed"
+            exit 0
+          fi
+          git commit -m "Create UMS guide pages"
+          git pull --rebase origin main
+          git push origin HEAD:main
